@@ -1,0 +1,22 @@
+README.md
+  h_c4faabe64bde4c 16
+index.html
+  h_c4faabe64bde4c 33
+js/app.js
+  h_c4faabe64bde4c 290-292,297,302,318,321,329-330
+js/data-chunks.js
+  h_c4faabe64bde4c 1-247
+js/data-exam.js
+  h_c4faabe64bde4c 99-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a87358c2e8dd87ac13284fd1e198586f134ae0bf",
+  "prompts": {},
+  "humans": {
+    "h_c4faabe64bde4c": {
+      "author": "Aikol Koikelov <aikol.koikelov@railsware.com>"
+    }
+  }
+}
