@@ -1,0 +1,36 @@
+README.md
+  h_c4faabe64bde4c 1-25
+css/style.css
+  h_c4faabe64bde4c 1-181
+index.html
+  h_c4faabe64bde4c 1-40
+js/app.js
+  h_c4faabe64bde4c 1-800
+js/data-exam.js
+  h_c4faabe64bde4c 1-105
+js/data-feed.js
+  h_c4faabe64bde4c 1-108
+js/data-grammar.js
+  h_c4faabe64bde4c 1-234
+js/data-interview.js
+  h_c4faabe64bde4c 1-185
+js/data-roleplay.js
+  h_c4faabe64bde4c 1-212
+js/data-tools.js
+  h_c4faabe64bde4c 1-138
+js/data-vocab.js
+  h_c4faabe64bde4c 1-256
+start.command
+  h_c4faabe64bde4c 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "59cd3d6d60af0bd7ee170326447c109a2e6b2712",
+  "prompts": {},
+  "humans": {
+    "h_c4faabe64bde4c": {
+      "author": "Aikol Koikelov <aikol.koikelov@railsware.com>"
+    }
+  }
+}
