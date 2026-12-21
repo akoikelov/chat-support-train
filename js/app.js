@@ -287,17 +287,19 @@ function phrases(p) {
 }
 let pp = null;
 function phrasePractice(sec) {
-  const pool = sec === "all" || !sec ? PHRASES.flatMap(s => s.items) : (PHRASES.find(s => s.id === sec) || PHRASES[0]).items;
+  const gch = sec && sec.startsWith("g:") ? (GRAMMAR.find(g => g.id === sec.slice(2)) || {}).chunks : null;
+  const pool = gch || (sec === "all" || !sec ? PHRASES.flatMap(s => s.items) : (PHRASES.find(s => s.id === sec) || PHRASES[0]).items);
+  const backL = gch ? `<a class="back" href="#/grammar/${sec.slice(2)}">← К теме</a>` : `<a class="back" href="#/phrases">← Фразы</a>`;
   if (!pp || pp.sec !== sec) pp = { sec, items: shuffle(pool).slice(0, 10), i: 0, scores: [] };
   if (pp.i >= pp.items.length) {
     const avg = Math.round(pp.scores.reduce((a, b) => a + b, 0) / pp.scores.length);
     S.phrasePractice[sec] = Math.max(S.phrasePractice[sec] || 0, avg); save();
-    $app.innerHTML = `<a class="back" href="#/phrases">← Фразы</a><h1>Результат: ${avg}%</h1><div class="${avg >= 70 ? "good" : "badbox"}">${avg >= 85 ? "Отлично! Вы хорошо знаете эти фразы." : avg >= 70 ? "Хорошо! Ещё немного практики." : "Повторите фразы (слушайте и проговаривайте) и попробуйте снова."}</div>
+    $app.innerHTML = `${backL}<h1>Результат: ${avg}%</h1><div class="${avg >= 70 ? "good" : "badbox"}">${avg >= 85 ? "Отлично! Вы хорошо знаете эти фразы." : avg >= 70 ? "Хорошо! Ещё немного практики." : "Повторите фразы (слушайте и проговаривайте) и попробуйте снова."}</div>
     <button class="btn primary" onclick="resetPP()">Ещё раз</button>`;
     pp = null; return;
   }
   const it = pp.items[pp.i];
-  $app.innerHTML = `<a class="back" href="#/phrases">← Фразы</a><h1>✍️ Перевод фраз</h1><p class="sub">Фраза ${pp.i + 1} из ${pp.items.length}. Переведите на английский (можно голосом). Небольшие отличия допускаются.</p>
+  $app.innerHTML = `${backL}<h1>✍️ Перевод фраз</h1><p class="sub">Фраза ${pp.i + 1} из ${pp.items.length}. Переведите на английский (можно голосом). Небольшие отличия допускаются.</p>
   <div class="card"><h3>${esc(it[1])}</h3><textarea id="ppa" rows="2" placeholder="Type in English..."></textarea>
   <div class="row" style="margin-top:8px"><button class="btn primary" id="ppcheck" onclick="ppCheck()">Проверить</button>${micBtn("ppa")}</div><div id="ppres"></div></div>`;
   const ta = document.getElementById("ppa"); ta.focus();
@@ -313,9 +315,10 @@ window.ppCheck = () => {
 
 // ================= ГРАММАТИКА =================
 function grammar(p) {
+  if (p[0] && p[1] === "chunks") return phrasePractice("g:" + p[0]);
   if (p[0]) return lesson(p[0]);
   $app.innerHTML = `<h1>🧩 Грамматика для поддержки</h1><p class="sub">Только то, что нужно в чате с клиентом. Каждая тема: объяснение по-русски, примеры и упражнения.</p>
-  <div class="grid">${GRAMMAR.map((g, i) => { const s = S.grammar[g.id]; return tile(`#/grammar/${g.id}`, ["1️⃣","2️⃣","3️⃣","4️⃣","5️⃣","6️⃣","7️⃣","8️⃣","9️⃣","🔟"][i], g.title, s !== undefined ? `Лучший результат: ${s}%` : esc(g.why), s || 0); }).join("")}</div>`;
+  <div class="grid">${GRAMMAR.map((g, i) => { const s = S.grammar[g.id]; return tile(`#/grammar/${g.id}`, (["1️⃣","2️⃣","3️⃣","4️⃣","5️⃣","6️⃣","7️⃣","8️⃣","9️⃣","🔟","🔗","🧱"][i] || "📘"), g.title, s !== undefined ? `Лучший результат: ${s}%` : esc(g.why), s || 0); }).join("")}</div>`;
 }
 function lesson(id) {
   const g = GRAMMAR.find(x => x.id === id); if (!g) return grammar([]);
@@ -323,6 +326,8 @@ function lesson(id) {
   $app.innerHTML = `<a class="back" href="#/grammar">← Все темы</a><h1>${esc(g.title)}</h1><p class="sub">🎯 ${esc(g.why)}</p>
   <div class="card">${g.theory}</div>
   <h2>Примеры</h2><div class="card">${g.examples.map(e => `<div class="list-item">${spk(e[0])}<div><div class="en">${esc(e[0])}</div><div class="ru">${esc(e[1])}</div></div></div>`).join("")}</div>
+  ${g.chunks ? `<h2>🧱 Устойчивые фразы</h2><p class="sub" style="margin-bottom:8px">Готовые «блоки» по этой теме. Учите их целиком и используйте в чате без изменений.</p><div class="card">${g.chunks.map(e => `<div class="list-item">${spk(e[0])}<div><div class="en">${esc(e[0])}</div><div class="ru">${esc(e[1])}</div></div></div>`).join("")}
+  <div class="row" style="margin-top:8px"><a class="btn small" href="#/grammar/${g.id}/chunks">✍️ Тренировать фразы (перевод RU→EN)</a></div></div>` : ""}
   <h2>Упражнения</h2><div class="card">${exercisesHTML(g.exercises, "gx")}
   <div class="row" style="margin-top:16px"><button class="btn primary" onclick="checkLesson('${g.id}')">Проверить</button>${next ? `<a class="btn" href="#/grammar/${next.id}">Следующая тема →</a>` : ""}</div><div id="gres"></div></div>`;
 }
