@@ -13,6 +13,8 @@ class ContentItem < ApplicationRecord
     "roleplay" => %w[id title level customer avatar situation steps],
     "helpdesk" => %w[tags groups macros articles],
     "ticket" => %w[id num level customer avatar email channel subject facts turns],
+    "shift" => %w[levels canned nudges confused leave hold],
+    "shift_chat" => %w[id customer avatar topic facts turns],
     "exam" => %w[grammar situations writing],
     "plan" => %w[week title goal days],
     "tools" => %w[platforms glossary teamPhrases tips quiz],

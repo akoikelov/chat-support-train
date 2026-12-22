@@ -3,9 +3,9 @@ import { api, ApiError } from '../lib/api'
 
 type Item = { id: number; kind: string; key: string; position: number; status: string; source: string; data: any; updated_at: string }
 type List = { total: number; page: number; per_page: number; counts: Record<string, number>; kinds: Record<string, number>; items: Item[] }
-const KINDS = ['vocab', 'phrases', 'grammar', 'interview', 'survival', 'upwork', 'roleplay', 'helpdesk', 'ticket', 'exam', 'plan', 'tools', 'feed_accounts', 'post']
-const KIND_RU: Record<string, string> = { vocab: 'Лексика', phrases: 'Фразы', grammar: 'Грамматика', interview: 'Вопросы интервью', survival: 'Фразы-спасатели', upwork: 'Upwork', roleplay: 'Ролевые чаты', helpdesk: 'Хелпдеск: шаблоны и база знаний', ticket: 'Хелпдеск: тикеты', exam: 'Экзамен', plan: 'План', tools: 'Программы', feed_accounts: 'Аккаунты ленты', post: 'Посты ленты' }
-const title = (i: Item) => (typeof i.data?.title === 'string' && i.data.title) || i.data?.subject || i.data?.q || i.data?.caption || (i.key === 'main' ? KIND_RU[i.kind] : i.key)
+const KINDS = ['vocab', 'phrases', 'grammar', 'interview', 'survival', 'upwork', 'roleplay', 'helpdesk', 'ticket', 'shift', 'shift_chat', 'exam', 'plan', 'tools', 'feed_accounts', 'post']
+const KIND_RU: Record<string, string> = { vocab: 'Лексика', phrases: 'Фразы', grammar: 'Грамматика', interview: 'Вопросы интервью', survival: 'Фразы-спасатели', upwork: 'Upwork', roleplay: 'Ролевые чаты', helpdesk: 'Хелпдеск: шаблоны и база знаний', ticket: 'Хелпдеск: тикеты', shift: 'Смена: уровни и фразы', shift_chat: 'Смена: чаты', exam: 'Экзамен', plan: 'План', tools: 'Программы', feed_accounts: 'Аккаунты ленты', post: 'Посты ленты' }
+const title = (i: Item) => (typeof i.data?.title === 'string' && i.data.title) || i.data?.subject || i.data?.topic || i.data?.q || i.data?.caption || (i.key === 'main' ? KIND_RU[i.kind] : i.key)
 
 function Stats() {
   const [s, setS] = useState<any>(null)

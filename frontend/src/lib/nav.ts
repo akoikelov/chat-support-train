@@ -4,6 +4,6 @@ export const MAIN: [id: string, icon: string, label: string][] = [
 ]
 export const SECTIONS: [id: string, label: string][] = [
   ['vocab', 'Лексика'], ['phrases', 'Фразы для чата'], ['grammar', 'Грамматика'], ['tools', 'Программы поддержки'],
-  ['helpdesk', 'Тренажёр хелпдеска'], ['roleplay', 'Ролевые чаты'], ['interview', 'Собеседование'], ['typing', 'Скорость печати'], ['upwork', 'Upwork'],
+  ['helpdesk', 'Тренажёр хелпдеска'], ['shift', 'Смена под давлением'], ['roleplay', 'Ролевые чаты'], ['interview', 'Собеседование'], ['typing', 'Скорость печати'], ['upwork', 'Upwork'],
   ['feed', 'Лента'], ['plan', 'План на 4 недели'], ['exam', 'Экзамен'],
 ]

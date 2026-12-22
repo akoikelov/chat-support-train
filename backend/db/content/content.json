@@ -89,15 +89,24 @@
      "customer": [
       {
        "ru": "У клиента есть вопрос.",
-       "en": "The customer has a question."
+       "en": "The customer has a question.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Я каждый день помогаю клиентам.",
-       "en": "I help customers every day. | Every day I help customers."
+       "en": "I help customers every day. | Every day I help customers.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Этот клиент ждёт ответа.",
        "en": "This customer is waiting for (an answer|a reply|a response).",
+       "g": [
+        "g3"
+       ],
        "note": "Ждать кого-то или что-то — wait for."
       }
      ],
@@ -105,201 +114,330 @@
       {
        "ru": "Я сотрудник поддержки.",
        "en": "I am a support agent.",
+       "g": [
+        "g1"
+       ],
        "note": "Перед профессией нужен артикль a: I am a support agent."
       },
       {
        "ru": "Сотрудник поддержки скоро вам ответит.",
-       "en": "A support agent will (reply to|answer) you soon."
+       "en": "A support agent will (reply to|answer) you soon.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Наши сотрудники поддержки работают онлайн.",
-       "en": "Our support agents work online."
+       "en": "Our support agents work online.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "support team": [
       {
        "ru": "Наша команда поддержки работает каждый день.",
-       "en": "Our support team works every day."
+       "en": "Our support team works every day.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Пожалуйста, свяжитесь с нашей командой поддержки.",
        "en": "Please contact our support team.",
+       "g": [
+        "g8"
+       ],
        "note": "После contact предлог не нужен: contact our team."
       },
       {
        "ru": "Я спрошу команду поддержки.",
-       "en": "I will ask the support team."
+       "en": "I will ask the support team.",
+       "g": [
+        "g6"
+       ]
       }
      ],
      "ticket": [
       {
        "ru": "Я создал(а) для вас тикет.",
-       "en": "I (have created|created) a ticket for you."
+       "en": "I (have created|created) a ticket for you.",
+       "g": [
+        "g5"
+       ]
       },
       {
        "ru": "Ваш тикет открыт.",
-       "en": "Your ticket is open."
+       "en": "Your ticket is open.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Какой у вас номер тикета?",
-       "en": "What is your ticket number?"
+       "en": "What is your ticket number?",
+       "g": [
+        "g2"
+       ]
       }
      ],
      "request": [
       {
        "ru": "Спасибо за ваш запрос.",
-       "en": "(Thank you|Thanks) for your request."
+       "en": "(Thank you|Thanks) for your request.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Мы получили ваш запрос.",
-       "en": "We (have received|received|have got|got) your request."
+       "en": "We (have received|received|have got|got) your request.",
+       "g": [
+        "g5"
+       ]
       },
       {
        "ru": "Я проверю ваш запрос сегодня.",
-       "en": "I will check your request today. | Today I will check your request."
+       "en": "I will check your request today. | Today I will check your request.",
+       "g": [
+        "g6"
+       ]
       }
      ],
      "issue": [
       {
        "ru": "Я помогу вам с этой проблемой.",
-       "en": "I will help you with this (issue|problem)."
+       "en": "I will help you with this (issue|problem).",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Мы знаем об этой проблеме.",
-       "en": "We know about this (issue|problem). | We are aware of this (issue|problem)."
+       "en": "We know about this (issue|problem). | We are aware of this (issue|problem).",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Проблема решена?",
-       "en": "Is the (issue|problem) (resolved|solved|fixed)?"
+       "en": "Is the (issue|problem) (resolved|solved|fixed)?",
+       "g": [
+        "g2",
+        "g9"
+       ]
       }
      ],
      "solution": [
       {
        "ru": "У меня есть решение.",
-       "en": "I have a solution. | I have got a solution."
+       "en": "I have a solution. | I have got a solution.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Мы ищем решение.",
        "en": "We are looking for a solution.",
+       "g": [
+        "g3"
+       ],
        "note": "Искать — look for. Действие идёт сейчас, поэтому are looking."
       },
       {
        "ru": "Это лучшее решение для вас.",
-       "en": "This is the best solution for you. | It is the best solution for you."
+       "en": "This is the best solution for you. | It is the best solution for you.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "feedback": [
       {
        "ru": "Спасибо за ваш отзыв.",
-       "en": "(Thank you|Thanks) for your feedback."
+       "en": "(Thank you|Thanks) for your feedback.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Ваш отзыв очень важен для нас.",
-       "en": "Your feedback is very important (to|for) us."
+       "en": "Your feedback is very important (to|for) us.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Я передам ваш отзыв команде.",
-       "en": "I will (share|pass) your feedback (with|to) the team. | I will send your feedback to the team. | I will pass on your feedback to the team."
+       "en": "I will (share|pass) your feedback (with|to) the team. | I will send your feedback to the team. | I will pass on your feedback to the team.",
+       "g": [
+        "g6"
+       ]
       }
      ],
      "shift": [
       {
        "ru": "Моя смена начинается в 9 утра.",
-       "en": "My shift starts at 9 (am|a.m.|in the morning|o'clock in the morning). | My shift begins at 9 (am|a.m.|in the morning)."
+       "en": "My shift starts at 9 (am|a.m.|in the morning|o'clock in the morning). | My shift begins at 9 (am|a.m.|in the morning).",
+       "g": [
+        "g1",
+        "g10"
+       ]
       },
       {
        "ru": "Я могу работать в ночную смену.",
-       "en": "I can work (the|a|) night shift. | I can work night shifts."
+       "en": "I can work (the|a|) night shift. | I can work night shifts.",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Моя смена закончилась час назад.",
        "en": "My shift (ended|finished) (an|one) hour ago.",
+       "g": [
+        "g4"
+       ],
        "note": "Есть ago (назад) — значит, Past Simple: ended."
       }
      ],
      "queue": [
       {
        "ru": "Вы следующий в очереди.",
-       "en": "You are next in the queue. | You are the next in the queue. | You are next in queue."
+       "en": "You are next in the queue. | You are the next in the queue. | You are next in queue.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "В очереди три клиента.",
        "en": "There are three customers in the queue. | Three customers are in the queue.",
+       "g": [
+        "g1"
+       ],
        "note": "«Где-то есть что-то» — There is / There are."
       },
       {
        "ru": "Очередь сегодня длинная.",
-       "en": "The queue is long today. | Today the queue is long."
+       "en": "The queue is long today. | Today the queue is long.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "response time": [
       {
        "ru": "Наше время ответа — два часа.",
-       "en": "Our response time is two hours."
+       "en": "Our response time is two hours.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Время ответа очень важно.",
-       "en": "Response time is very important. | The response time is very important."
+       "en": "Response time is very important. | The response time is very important.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Сегодня время ответа больше, чем обычно.",
-       "en": "(The|Our|) response time is longer than usual today. | Today (the|our|) response time is longer than usual."
+       "en": "(The|Our|) response time is longer than usual today. | Today (the|our|) response time is longer than usual.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "escalate": [
       {
        "ru": "Я передам эту проблему моему руководителю.",
-       "en": "I will escalate this (issue|problem) to my (supervisor|manager)."
+       "en": "I will escalate this (issue|problem) to my (supervisor|manager).",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Мне нужно передать ваш тикет выше.",
-       "en": "I need to escalate your ticket. | I have to escalate your ticket."
+       "en": "I need to escalate your ticket. | I have to escalate your ticket.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Я уже передал(а) ваш запрос выше.",
-       "en": "I (have already escalated|already escalated) your request."
+       "en": "I (have already escalated|already escalated) your request.",
+       "g": [
+        "g5"
+       ]
       }
      ],
      "supervisor": [
       {
        "ru": "Я спрошу своего руководителя.",
-       "en": "I will ask my supervisor."
+       "en": "I will ask my supervisor.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Могу я поговорить с руководителем?",
-       "en": "(Can|Could|May) I (speak|talk) (to|with) (a|the|your) supervisor?"
+       "en": "(Can|Could|May) I (speak|talk) (to|with) (a|the|your) supervisor?",
+       "g": [
+        "g2",
+        "g7"
+       ]
       },
       {
        "ru": "Мой руководитель свяжется с вами завтра.",
-       "en": "My supervisor will contact you tomorrow."
+       "en": "My supervisor will contact you tomorrow.",
+       "g": [
+        "g6"
+       ]
       }
      ],
      "policy": [
       {
        "ru": "Это наша политика возврата.",
-       "en": "This is our (refund|return) policy."
+       "en": "This is our (refund|return) policy.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Я объясню наши правила.",
-       "en": "I will explain our (policy|policies)."
+       "en": "I will explain our (policy|policies).",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "По нашим правилам, у вас есть 30 дней.",
-       "en": "According to our policy, you have 30 days. | Under our policy, you have 30 days. | By our policy, you have 30 days."
+       "en": "According to our policy, you have 30 days. | Under our policy, you have 30 days. | By our policy, you have 30 days.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "knowledge base": [
       {
        "ru": "Вы можете найти ответ в нашей базе знаний.",
-       "en": "You can find the answer in our knowledge base."
+       "en": "You can find the answer in our knowledge base.",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Пожалуйста, посмотрите нашу базу знаний.",
-       "en": "Please (check|see|look at|visit) our knowledge base."
+       "en": "Please (check|see|look at|visit) our knowledge base.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "В нашей базе знаний много статей.",
-       "en": "There are (many|a lot of|lots of) articles in our knowledge base. | Our knowledge base has (many|a lot of|lots of) articles."
+       "en": "There are (many|a lot of|lots of) articles in our knowledge base. | Our knowledge base has (many|a lot of|lots of) articles.",
+       "g": [
+        "g1"
+       ]
       }
      ]
     }
@@ -394,215 +532,457 @@
      "account": [
       {
        "ru": "Я вижу ваш аккаунт.",
-       "en": "I can see your account. | I see your account."
+       "en": "I can see your account. | I see your account.",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Я не могу войти в свой аккаунт.",
-       "en": "I cannot log (in to|into) my account. | I am not able to log (in to|into) my account."
+       "en": "I cannot log (in to|into) my account. | I am not able to log (in to|into) my account.",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Вы хотите удалить свой аккаунт?",
-       "en": "Do you want to delete your account? | Would you like to delete your account?"
+       "en": "Do you want to delete your account? | Would you like to delete your account?",
+       "g": [
+        "g2"
+       ]
+      },
+      {
+       "ru": "Мой аккаунт новый.",
+       "en": "My account is new.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "username": [
       {
        "ru": "Какое у вас имя пользователя?",
-       "en": "What is your username?"
+       "en": "What is your username?",
+       "g": [
+        "g2"
+       ]
       },
       {
        "ru": "Это имя пользователя уже занято.",
-       "en": "This username is already taken. | This username is taken already."
+       "en": "This username is already taken. | This username is taken already.",
+       "g": [
+        "g9"
+       ]
       },
       {
        "ru": "Вы можете изменить имя пользователя в настройках.",
-       "en": "You can change your username in [the|your] settings."
+       "en": "You can change your username in [the|your] settings.",
+       "g": [
+        "g7"
+       ]
+      },
+      {
+       "ru": "Это моё имя пользователя.",
+       "en": "This is my username. | It is my username.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "password": [
       {
        "ru": "Я забыл(а) свой пароль.",
-       "en": "I forgot my password. | I have forgotten my password."
+       "en": "I forgot my password. | I have forgotten my password.",
+       "g": [
+        "g4"
+       ]
       },
       {
        "ru": "Пожалуйста, никому не говорите свой пароль.",
-       "en": "Please do not (tell|share) your password (to|with) anyone. | Please do not tell anyone your password."
+       "en": "Please do not (tell|share) your password (to|with) anyone. | Please do not tell anyone your password.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Ваш новый пароль слишком короткий.",
-       "en": "Your new password is too short."
+       "en": "Your new password is too short.",
+       "g": [
+        "g1"
+       ]
+      },
+      {
+       "ru": "Мой пароль не работает.",
+       "en": "My password does not work. | My password is not working.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "log in": [
       {
        "ru": "Попробуйте войти ещё раз.",
-       "en": "Try to log in again. | Try logging in again. | Try to log in one more time."
+       "en": "Try to log in again. | Try logging in again. | Try to log in one more time.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Вы можете войти сейчас?",
-       "en": "(Can|Could) you log in now? | Are you able to log in now?"
+       "en": "(Can|Could) you log in now? | Are you able to log in now?",
+       "g": [
+        "g2",
+        "g7"
+       ]
       },
       {
        "ru": "Она не может войти в систему со вчерашнего дня.",
        "en": "She has not been able to log in since yesterday. | She cannot log in since yesterday.",
+       "g": [
+        "g5",
+        "g10"
+       ],
        "note": "Since — «с какого-то момента»."
+      },
+      {
+       "ru": "Я вхожу в систему каждый день.",
+       "en": "I log in every day. | Every day I log in.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "log out": [
       {
        "ru": "Пожалуйста, выйдите и войдите снова.",
-       "en": "Please log out and log in again. | Please log out and log back in. | Please log out and then log in again."
+       "en": "Please log out and log in again. | Please log out and log back in. | Please log out and then log in again.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Нажмите здесь, чтобы выйти.",
-       "en": "Click here to log out. | Press here to log out."
+       "en": "Click here to log out. | Press here to log out.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Я вышел из аккаунта.",
        "en": "I logged out of my account. | I have logged out of my account. | I logged out of the account.",
+       "g": [
+        "g4"
+       ],
        "note": "Выйти из аккаунта — log out of."
+      },
+      {
+       "ru": "Она всегда выходит из аккаунта.",
+       "en": "She always logs out [of her account]. | She always logs out of the account.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "sign up": [
       {
        "ru": "Вы можете зарегистрироваться бесплатно.",
-       "en": "You can sign up for free. | You can sign up free."
+       "en": "You can sign up for free. | You can sign up free.",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Я зарегистрировался(ась) вчера.",
-       "en": "I signed up yesterday. | Yesterday I signed up."
+       "en": "I signed up yesterday. | Yesterday I signed up.",
+       "g": [
+        "g4"
+       ]
       },
       {
        "ru": "Чтобы зарегистрироваться, введите свой email.",
-       "en": "To sign up, enter your email [address]. | Enter your email [address] to sign up."
+       "en": "To sign up, enter your email [address]. | Enter your email [address] to sign up.",
+       "g": [
+        "g8"
+       ]
+      },
+      {
+       "ru": "Новые клиенты регистрируются каждый день.",
+       "en": "New customers sign up every day. | Every day new customers sign up.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "reset": [
       {
        "ru": "Я сбросил(а) ваш пароль.",
        "en": "I (have reset|reset) your password.",
+       "g": [
+        "g5"
+       ],
        "note": "Reset не меняется в прошедшем времени: reset — reset — reset."
       },
       {
        "ru": "Вы хотите сбросить пароль?",
-       "en": "Do you want to reset your password? | Would you like to reset your password? | Do you want to reset the password?"
+       "en": "Do you want to reset your password? | Would you like to reset your password? | Do you want to reset the password?",
+       "g": [
+        "g2"
+       ]
       },
       {
        "ru": "Нажмите на ссылку, чтобы сбросить пароль.",
-       "en": "Click [on] the link to reset your password. | Click [on] the link to reset the password."
+       "en": "Click [on] the link to reset your password. | Click [on] the link to reset the password.",
+       "g": [
+        "g8"
+       ]
+      },
+      {
+       "ru": "Мы сбрасываем пароли каждый день.",
+       "en": "We reset passwords every day. | Every day we reset passwords.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "verify": [
       {
        "ru": "Пожалуйста, подтвердите ваш email.",
-       "en": "Please verify your email [address]."
+       "en": "Please verify your email [address].",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Нам нужно подтвердить ваш аккаунт.",
-       "en": "We need to verify your account. | We have to verify your account."
+       "en": "We need to verify your account. | We have to verify your account.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Ваш аккаунт подтверждён.",
-       "en": "Your account is verified. | Your account has been verified."
+       "en": "Your account is verified. | Your account has been verified.",
+       "g": [
+        "g9"
+       ]
+      },
+      {
+       "ru": "Мы всегда подтверждаем адрес почты.",
+       "en": "We always verify the email address. | We always verify your email address. | We always verify email addresses.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "verification code": [
       {
        "ru": "Я отправил(а) вам код подтверждения.",
-       "en": "I (have sent|sent) you a verification code. | I (have sent|sent) a verification code to you."
+       "en": "I (have sent|sent) you a verification code. | I (have sent|sent) a verification code to you.",
+       "g": [
+        "g5"
+       ]
       },
       {
        "ru": "Введите код подтверждения.",
-       "en": "Enter the verification code. | Enter your verification code."
+       "en": "Enter the verification code. | Enter your verification code.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Я не получил(а) код подтверждения.",
-       "en": "I did not (receive|get) (the|a|my) verification code. | I have not (received|got) (the|a|my) verification code."
+       "en": "I did not (receive|get) (the|a|my) verification code. | I have not (received|got) (the|a|my) verification code.",
+       "g": [
+        "g4"
+       ]
+      },
+      {
+       "ru": "Код подтверждения неправильный.",
+       "en": "The verification code is (wrong|incorrect|not correct).",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "email address": [
       {
        "ru": "Какой у вас адрес электронной почты?",
-       "en": "What is your email address?"
+       "en": "What is your email address?",
+       "g": [
+        "g2"
+       ]
       },
       {
        "ru": "Этот адрес электронной почты неправильный.",
-       "en": "This email address is (wrong|incorrect|not correct)."
+       "en": "This email address is (wrong|incorrect|not correct).",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Я хочу изменить свой адрес электронной почты.",
-       "en": "I want to change my email address. | I would like to change my email address."
+       "en": "I want to change my email address. | I would like to change my email address.",
+       "g": [
+        "g1"
+       ]
+      },
+      {
+       "ru": "У меня новый адрес электронной почты.",
+       "en": "I have a new email address. | I have got a new email address.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "settings": [
       {
        "ru": "Откройте настройки.",
-       "en": "Open [the|your] settings. | Go to [the|your] settings."
+       "en": "Open [the|your] settings. | Go to [the|your] settings.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Вы можете найти это в настройках.",
-       "en": "You can find (it|this) in [the|your] settings."
+       "en": "You can find (it|this) in [the|your] settings.",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Проверьте настройки вашего аккаунта.",
-       "en": "Check your account settings. | Check the settings of your account."
+       "en": "Check your account settings. | Check the settings of your account.",
+       "g": [
+        "g8"
+       ]
+      },
+      {
+       "ru": "Ваши настройки в порядке.",
+       "en": "Your settings are (OK|fine|all right|good).",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "profile": [
       {
        "ru": "Ваш профиль обновлён.",
-       "en": "Your profile is updated. | Your profile has been updated."
+       "en": "Your profile is updated. | Your profile has been updated.",
+       "g": [
+        "g9"
+       ]
       },
       {
        "ru": "Я не вижу фото в своём профиле.",
-       "en": "I (cannot|do not) see (the|a|my) photo (in|on) my profile."
+       "en": "I (cannot|do not) see (the|a|my) photo (in|on) my profile.",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Нажмите на свой профиль.",
-       "en": "Click [on] your profile."
+       "en": "Click [on] your profile.",
+       "g": [
+        "g8"
+       ]
+      },
+      {
+       "ru": "Ваш профиль пустой.",
+       "en": "Your profile is empty.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "locked": [
       {
        "ru": "Ваш аккаунт заблокирован.",
-       "en": "Your account is locked. | Your account has been locked."
+       "en": "Your account is locked. | Your account has been locked.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Почему мой аккаунт заблокирован?",
        "en": "Why is my account locked?",
+       "g": [
+        "g2"
+       ],
        "note": "В вопросе is стоит перед подлежащим: Why is my account...?"
       },
       {
        "ru": "Я могу разблокировать ваш заблокированный аккаунт.",
-       "en": "I can unlock your locked account."
+       "en": "I can unlock your locked account.",
+       "g": [
+        "g7"
+       ]
+      },
+      {
+       "ru": "Дверь не заблокирована, но аккаунт заблокирован.",
+       "en": "The door is not locked, but the account is locked. | The door is not locked, but the account is.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "update": [
       {
        "ru": "Пожалуйста, обновите приложение.",
-       "en": "Please update the app."
+       "en": "Please update the app.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Я обновил(а) ваш адрес.",
-       "en": "I (have updated|updated) your address."
+       "en": "I (have updated|updated) your address.",
+       "g": [
+        "g5"
+       ]
       },
       {
        "ru": "Есть новое обновление.",
-       "en": "There is a new update."
+       "en": "There is a new update.",
+       "g": [
+        "g1"
+       ]
+      },
+      {
+       "ru": "Мы обновляем приложение каждую неделю.",
+       "en": "We update the app every week. | Every week we update the app.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "security": [
       {
        "ru": "Это для вашей безопасности.",
-       "en": "This is for your security. | It is for your security."
+       "en": "This is for your security. | It is for your security.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Безопасность очень важна для нас.",
-       "en": "Security is very important (to|for) us."
+       "en": "Security is very important (to|for) us.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Я задам вам один вопрос безопасности.",
-       "en": "I will ask you (one|a) security question."
+       "en": "I will ask you (one|a) security question.",
+       "g": [
+        "g6"
+       ]
+      },
+      {
+       "ru": "Команда безопасности работает каждый день.",
+       "en": "The security team works every day. | Our security team works every day.",
+       "g": [
+        "g1"
+       ]
       }
      ]
     }
@@ -697,215 +1077,390 @@
      "order": [
       {
        "ru": "Где мой заказ?",
-       "en": "Where is my order?"
+       "en": "Where is my order?",
+       "g": [
+        "g2"
+       ]
       },
       {
        "ru": "Когда вы сделали заказ?",
        "en": "When did you (place|make) (the|your|an) order?",
+       "g": [
+        "g2",
+        "g4"
+       ],
        "note": "Сделать заказ — place an order."
       },
       {
        "ru": "Я заказал(а) платье на прошлой неделе.",
-       "en": "I ordered a dress last week. | Last week I ordered a dress."
+       "en": "I ordered a dress last week. | Last week I ordered a dress.",
+       "g": [
+        "g4"
+       ]
+      },
+      {
+       "ru": "У вас два заказа.",
+       "en": "You have (two|2) orders. | You have got (two|2) orders.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "order number": [
       {
        "ru": "Какой у вас номер заказа?",
-       "en": "What is your order number?"
+       "en": "What is your order number?",
+       "g": [
+        "g2"
+       ]
       },
       {
        "ru": "Не могли бы вы прислать мне номер заказа?",
-       "en": "(Could|Can|Would) you [please] send me (your|the) order number? | (Could|Can) you send (your|the) order number to me?"
+       "en": "(Could|Can|Would) you [please] send me (your|the) order number? | (Could|Can) you send (your|the) order number to me?",
+       "g": [
+        "g2",
+        "g7"
+       ]
       },
       {
        "ru": "Я не могу найти номер своего заказа.",
-       "en": "I cannot find my order number."
+       "en": "I cannot find my order number.",
+       "g": [
+        "g7"
+       ]
       }
      ],
      "item": [
       {
        "ru": "Этого товара нет на складе.",
-       "en": "This item is out of stock. | This item is not in stock. | This item is not available."
+       "en": "This item is out of stock. | This item is not in stock. | This item is not available.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "В вашем заказе два товара.",
-       "en": "There are two items in your order. | Your order has two items. | You have two items in your order."
+       "en": "There are two items in your order. | Your order has two items. | You have two items in your order.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Я получил(а) не тот товар.",
        "en": "I (received|got|have received) the wrong item.",
+       "g": [
+        "g4"
+       ],
        "note": "«Не тот» — the wrong."
       }
      ],
      "shipping": [
       {
        "ru": "Доставка бесплатная.",
-       "en": "Shipping is free. | The shipping is free."
+       "en": "Shipping is free. | The shipping is free.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Сколько стоит доставка?",
-       "en": "How much is [the] shipping? | How much does [the] shipping cost?"
+       "en": "How much is [the] shipping? | How much does [the] shipping cost?",
+       "g": [
+        "g2"
+       ]
       },
       {
        "ru": "Доставка занимает пять дней.",
        "en": "Shipping takes (five|5) days. | The shipping takes 5 days.",
+       "g": [
+        "g1"
+       ],
        "note": "Shipping — это it, поэтому takes с -s."
       }
      ],
      "delivery": [
       {
        "ru": "Доставка была вчера.",
-       "en": "The delivery was yesterday."
+       "en": "The delivery was yesterday.",
+       "g": [
+        "g4"
+       ]
       },
       {
        "ru": "Когда будет доставка?",
-       "en": "When will the delivery be? | When is the delivery?"
+       "en": "When will the delivery be? | When is the delivery?",
+       "g": [
+        "g2",
+        "g6"
+       ]
       },
       {
        "ru": "Спасибо за быструю доставку.",
-       "en": "(Thank you|Thanks) for the (fast|quick) delivery. | (Thank you|Thanks) for (fast|quick|your fast|your quick) delivery."
+       "en": "(Thank you|Thanks) for the (fast|quick) delivery. | (Thank you|Thanks) for (fast|quick|your fast|your quick) delivery.",
+       "g": [
+        "g1"
+       ]
+      },
+      {
+       "ru": "Доставка бесплатная для вас.",
+       "en": "(The delivery|Delivery) is free for you.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "track": [
       {
        "ru": "Вы можете отследить свой заказ онлайн.",
-       "en": "You can track your order online."
+       "en": "You can track your order online.",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Как я могу отследить посылку?",
-       "en": "How can I track (my|the) (package|parcel)? | How do I track (my|the) (package|parcel)?"
+       "en": "How can I track (my|the) (package|parcel)? | How do I track (my|the) (package|parcel)?",
+       "g": [
+        "g2",
+        "g7"
+       ]
       },
       {
        "ru": "Мы отслеживаем вашу посылку.",
        "en": "We are tracking your (package|parcel).",
+       "g": [
+        "g3"
+       ],
        "note": "Действие идёт сейчас: are tracking."
+      },
+      {
+       "ru": "Клиенты отслеживают свои заказы онлайн.",
+       "en": "Customers track their orders online.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "tracking number": [
       {
        "ru": "Вот ваш трек-номер.",
-       "en": "Here is your tracking number."
+       "en": "Here is your tracking number.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Я отправлю вам трек-номер сегодня.",
-       "en": "I will send you (the|your|a) tracking number today. | Today I will send you (the|your) tracking number."
+       "en": "I will send you (the|your|a) tracking number today. | Today I will send you (the|your) tracking number.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Этот трек-номер не работает.",
-       "en": "This tracking number does not work. | This tracking number is not working."
+       "en": "This tracking number does not work. | This tracking number is not working.",
+       "g": [
+        "g1"
+       ]
+      },
+      {
+       "ru": "У меня нет трек-номера.",
+       "en": "I do not have (a|the|my) tracking number. | I have no tracking number.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "package / parcel": [
       {
        "ru": "Ваша посылка в пути.",
-       "en": "Your (package|parcel) is on (the|its) way."
+       "en": "Your (package|parcel) is on (the|its) way.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Моя посылка не пришла.",
-       "en": "My (package|parcel) (did not arrive|has not arrived|did not come|has not come)."
+       "en": "My (package|parcel) (did not arrive|has not arrived|did not come|has not come).",
+       "g": [
+        "g4"
+       ]
       },
       {
        "ru": "Посылка повреждена.",
-       "en": "The (package|parcel) is damaged. | The (package|parcel) was damaged."
+       "en": "The (package|parcel) is damaged. | The (package|parcel) was damaged.",
+       "g": [
+        "g9"
+       ]
       }
      ],
      "arrive": [
       {
        "ru": "Ваш заказ придёт завтра.",
-       "en": "Your order will arrive tomorrow. | Tomorrow your order will arrive."
+       "en": "Your order will arrive tomorrow. | Tomorrow your order will arrive.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Заказ прибыл вовремя.",
-       "en": "The order arrived on time. | The order has arrived on time."
+       "en": "The order arrived on time. | The order has arrived on time.",
+       "g": [
+        "g4"
+       ]
       },
       {
        "ru": "Он ещё не пришёл (о заказе).",
-       "en": "It has not arrived yet. | It did not arrive yet."
+       "en": "It has not arrived yet. | It did not arrive yet.",
+       "g": [
+        "g5"
+       ]
+      },
+      {
+       "ru": "Заказы обычно приходят вовремя.",
+       "en": "Orders usually arrive on time. | Usually, orders arrive on time.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "delay": [
       {
        "ru": "Извините за задержку.",
-       "en": "Sorry for the delay. | I am sorry for the delay. | We are sorry for the delay. | Sorry about the delay. | I am sorry about the delay."
+       "en": "Sorry for the delay. | I am sorry for the delay. | We are sorry for the delay. | Sorry about the delay. | I am sorry about the delay.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Есть небольшая задержка.",
-       "en": "There is a (small|short|slight|little) delay."
+       "en": "There is a (small|short|slight|little) delay.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Ваш заказ задерживается.",
-       "en": "Your order is delayed. | Your order has been delayed."
+       "en": "Your order is delayed. | Your order has been delayed.",
+       "g": [
+        "g9"
+       ]
       }
      ],
      "address": [
       {
        "ru": "Какой у вас адрес доставки?",
-       "en": "What is your (shipping|delivery) address?"
+       "en": "What is your (shipping|delivery) address?",
+       "g": [
+        "g2"
+       ]
       },
       {
        "ru": "Я хочу изменить адрес.",
-       "en": "I want to change (the|my) address. | I would like to change (the|my) address."
+       "en": "I want to change (the|my) address. | I would like to change (the|my) address.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Адрес правильный?",
-       "en": "Is the address (correct|right)?"
+       "en": "Is the address (correct|right)?",
+       "g": [
+        "g2"
+       ]
       }
      ],
      "cancel": [
       {
        "ru": "Я хочу отменить свой заказ.",
-       "en": "I want to cancel my order. | I would like to cancel my order."
+       "en": "I want to cancel my order. | I would like to cancel my order.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Ваш заказ отменён.",
-       "en": "Your order is cancelled. | Your order has been cancelled. | Your order was cancelled."
+       "en": "Your order is cancelled. | Your order has been cancelled. | Your order was cancelled.",
+       "g": [
+        "g9"
+       ]
       },
       {
        "ru": "Вы можете отменить в любое время.",
-       "en": "You can cancel [it] (at any time|any time|anytime)."
+       "en": "You can cancel [it] (at any time|any time|anytime).",
+       "g": [
+        "g7",
+        "g10"
+       ]
       }
      ],
      "out of stock": [
       {
        "ru": "К сожалению, его нет в наличии.",
-       "en": "Unfortunately, it is out of stock. | Unfortunately, it is not in stock."
+       "en": "Unfortunately, it is out of stock. | Unfortunately, it is not in stock.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Чёрного размера M нет в наличии.",
-       "en": "The black (size M|M size|M) is out of stock. | Black (size M|M size) is out of stock. | Size M in black is out of stock."
+       "en": "The black (size M|M size|M) is out of stock. | Black (size M|M size) is out of stock. | Size M in black is out of stock.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Этот товар снова в наличии.",
-       "en": "This item is back in stock. | This item is in stock again."
+       "en": "This item is back in stock. | This item is in stock again.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "warehouse": [
       {
        "ru": "Ваш заказ ещё на складе.",
-       "en": "Your order is still (in|at) the warehouse."
+       "en": "Your order is still (in|at) the warehouse.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Я спрошу наш склад.",
-       "en": "I will ask our warehouse."
+       "en": "I will ask our warehouse.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Склад отправит его завтра.",
-       "en": "The warehouse will (send|ship) it tomorrow. | Tomorrow the warehouse will (send|ship) it."
+       "en": "The warehouse will (send|ship) it tomorrow. | Tomorrow the warehouse will (send|ship) it.",
+       "g": [
+        "g6"
+       ]
       }
      ],
      "estimated delivery date": [
       {
        "ru": "Какая ожидаемая дата доставки?",
-       "en": "What is the estimated delivery date?"
+       "en": "What is the estimated delivery date?",
+       "g": [
+        "g2"
+       ]
       },
       {
        "ru": "Ожидаемая дата доставки — понедельник.",
-       "en": "The estimated delivery date is [on] Monday."
+       "en": "The estimated delivery date is [on] Monday.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Ожидаемая дата доставки изменилась.",
-       "en": "The estimated delivery date (has changed|changed|was changed|has been changed)."
+       "en": "The estimated delivery date (has changed|changed|was changed|has been changed).",
+       "g": [
+        "g5"
+       ]
       }
      ]
     }
@@ -1000,213 +1555,396 @@
      "payment": [
       {
        "ru": "Ваша оплата прошла успешно.",
-       "en": "Your payment was successful. | Your payment is successful. | Your payment went through [successfully]."
+       "en": "Your payment was successful. | Your payment is successful. | Your payment went through [successfully].",
+       "g": [
+        "g4"
+       ]
       },
       {
        "ru": "Мы не получили вашу оплату.",
-       "en": "We (did not receive|have not received|did not get|have not got) your payment."
+       "en": "We (did not receive|have not received|did not get|have not got) your payment.",
+       "g": [
+        "g4"
+       ]
       },
       {
        "ru": "Какой способ оплаты вы использовали?",
-       "en": "(Which|What) payment method did you use?"
+       "en": "(Which|What) payment method did you use?",
+       "g": [
+        "g2",
+        "g4"
+       ]
+      },
+      {
+       "ru": "Оплата безопасная.",
+       "en": "(The payment|Payment) is (safe|secure).",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "charge": [
       {
        "ru": "Я вижу два списания.",
-       "en": "I can see (two|2) charges. | I see (two|2) charges."
+       "en": "I can see (two|2) charges. | I see (two|2) charges.",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Почему вы списали с меня деньги дважды?",
        "en": "Why did you charge me twice?",
+       "g": [
+        "g2",
+        "g4"
+       ],
        "note": "Charge me — «списать с меня», без предлога."
       },
       {
        "ru": "Мы не возьмём с вас деньги.",
-       "en": "We will not charge you."
+       "en": "We will not charge you.",
+       "g": [
+        "g6"
+       ]
+      },
+      {
+       "ru": "Мы не берём деньги за доставку.",
+       "en": "We do not charge for [the] (delivery|shipping).",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "invoice / bill": [
       {
        "ru": "Я отправлю вам счёт.",
-       "en": "I will send you (the|an|a|your) (invoice|bill). | I will send (the|an|a|your) (invoice|bill) to you."
+       "en": "I will send you (the|an|a|your) (invoice|bill). | I will send (the|an|a|your) (invoice|bill) to you.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Где я могу найти свой счёт?",
-       "en": "Where can I find my (invoice|bill)?"
+       "en": "Where can I find my (invoice|bill)?",
+       "g": [
+        "g2",
+        "g7"
+       ]
       },
       {
        "ru": "Счёт на 20 долларов.",
-       "en": "The (invoice|bill) is for (20 dollars|$20)."
+       "en": "The (invoice|bill) is for (20 dollars|$20).",
+       "g": [
+        "g1"
+       ]
+      },
+      {
+       "ru": "Этот счёт неправильный.",
+       "en": "This (invoice|bill) is (wrong|incorrect|not correct).",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "refund": [
       {
        "ru": "Я хочу вернуть деньги.",
        "en": "I want a refund. | I would like a refund. | I want to get a refund. | I would like to get a refund.",
+       "g": [
+        "g1"
+       ],
        "note": "«Вернуть деньги» для клиента — get a refund."
       },
       {
        "ru": "Возврат займёт 5 дней.",
-       "en": "The refund will take 5 days. | The refund takes 5 days. | Your refund will take 5 days."
+       "en": "The refund will take 5 days. | The refund takes 5 days. | Your refund will take 5 days.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Мы вернули вам деньги вчера.",
-       "en": "We refunded you yesterday. | We refunded your money yesterday. | We refunded the money yesterday. | Yesterday we refunded you."
+       "en": "We refunded you yesterday. | We refunded your money yesterday. | We refunded the money yesterday. | Yesterday we refunded you.",
+       "g": [
+        "g4"
+       ]
       }
      ],
      "subscription": [
       {
        "ru": "Ваша подписка активна.",
-       "en": "Your subscription is active."
+       "en": "Your subscription is active.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Как отменить подписку?",
-       "en": "How (can|do) I cancel my subscription? | How to cancel [my|the|a] subscription?"
+       "en": "How (can|do) I cancel my subscription? | How to cancel [my|the|a] subscription?",
+       "g": [
+        "g2",
+        "g7"
+       ]
       },
       {
        "ru": "Подписка стоит 10 долларов в месяц.",
-       "en": "The subscription costs (10 dollars|$10) (a|per) month. | The subscription is (10 dollars|$10) (a|per) month."
+       "en": "The subscription costs (10 dollars|$10) (a|per) month. | The subscription is (10 dollars|$10) (a|per) month.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "credit card": [
       {
        "ru": "Моя кредитная карта не работает.",
-       "en": "My credit card does not work. | My credit card is not working."
+       "en": "My credit card does not work. | My credit card is not working.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Вы можете оплатить кредитной картой.",
-       "en": "You can pay (by|with a|with your) credit card."
+       "en": "You can pay (by|with a|with your) credit card.",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Пожалуйста, не присылайте номер вашей кредитной карты.",
-       "en": "Please do not send [us|me] your credit card number."
+       "en": "Please do not send [us|me] your credit card number.",
+       "g": [
+        "g8"
+       ]
       }
      ],
      "discount": [
       {
        "ru": "У нас есть скидка для вас.",
-       "en": "We have a discount for you."
+       "en": "We have a discount for you.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Вы получите скидку 10%.",
-       "en": "You will (get|receive|have) a 10% discount. | You will (get|receive) a discount of 10%."
+       "en": "You will (get|receive|have) a 10% discount. | You will (get|receive) a discount of 10%.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Скидка не сработала.",
-       "en": "The discount did not work."
+       "en": "The discount did not work.",
+       "g": [
+        "g4"
+       ]
       }
      ],
      "promo code / coupon": [
       {
        "ru": "Введите промокод здесь.",
-       "en": "Enter (the|your) (promo code|coupon|coupon code) here."
+       "en": "Enter (the|your) (promo code|coupon|coupon code) here.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Этот промокод больше не действует.",
-       "en": "This (promo code|coupon) is no longer valid. | This (promo code|coupon) is not valid (any more|anymore). | This (promo code|coupon) has expired. | This (promo code|coupon) (does not work|is not working) (any more|anymore). | This (promo code|coupon) no longer works."
+       "en": "This (promo code|coupon) is no longer valid. | This (promo code|coupon) is not valid (any more|anymore). | This (promo code|coupon) has expired. | This (promo code|coupon) (does not work|is not working) (any more|anymore). | This (promo code|coupon) no longer works.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "У вас есть промокод?",
-       "en": "Do you have a (promo code|coupon)? | Have you got a (promo code|coupon)?"
+       "en": "Do you have a (promo code|coupon)? | Have you got a (promo code|coupon)?",
+       "g": [
+        "g2"
+       ]
+      },
+      {
+       "ru": "Промокод работает.",
+       "en": "The (promo code|coupon) works. | The (promo code|coupon) is working.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "fee": [
       {
        "ru": "Дополнительной платы нет.",
-       "en": "There is no (extra|additional) fee. | There are no (extra|additional) fees."
+       "en": "There is no (extra|additional) fee. | There are no (extra|additional) fees.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Что это за комиссия?",
-       "en": "What is this fee? | What is this fee for?"
+       "en": "What is this fee? | What is this fee for?",
+       "g": [
+        "g2"
+       ]
       },
       {
        "ru": "Комиссия — 2 доллара.",
-       "en": "The fee is (2 dollars|$2)."
+       "en": "The fee is (2 dollars|$2).",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "receipt": [
       {
        "ru": "Вы сохранили чек?",
-       "en": "Did you (keep|save) the receipt? | Have you (kept|saved) the receipt? | Do you have the receipt?"
+       "en": "Did you (keep|save) the receipt? | Have you (kept|saved) the receipt? | Do you have the receipt?",
+       "g": [
+        "g2",
+        "g4"
+       ]
       },
       {
        "ru": "Мы отправили чек на ваш email.",
-       "en": "We (sent|have sent) (the|a|your) receipt to your email [address]."
+       "en": "We (sent|have sent) (the|a|your) receipt to your email [address].",
+       "g": [
+        "g4"
+       ]
       },
       {
        "ru": "Мне нужен чек.",
-       "en": "I need (a|the) receipt."
+       "en": "I need (a|the) receipt.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "transaction": [
       {
        "ru": "Я не вижу эту транзакцию.",
-       "en": "I (cannot|do not) see this transaction."
+       "en": "I (cannot|do not) see this transaction.",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Транзакция не прошла.",
-       "en": "The transaction failed. | The transaction did not go through. | The transaction has failed. | The transaction was not successful."
+       "en": "The transaction failed. | The transaction did not go through. | The transaction has failed. | The transaction was not successful.",
+       "g": [
+        "g4"
+       ]
       },
       {
        "ru": "Какая дата транзакции?",
-       "en": "What is the transaction date? | What is the date of the transaction?"
+       "en": "What is the transaction date? | What is the date of the transaction?",
+       "g": [
+        "g2"
+       ]
+      },
+      {
+       "ru": "Транзакция в порядке.",
+       "en": "The transaction is (OK|fine|all right).",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "renew": [
       {
        "ru": "Я хочу продлить свою подписку.",
-       "en": "I want to renew my subscription. | I would like to renew my subscription."
+       "en": "I want to renew my subscription. | I would like to renew my subscription.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Ваш план продлится завтра.",
-       "en": "Your plan will renew tomorrow. | Your plan renews tomorrow. | Your plan will be renewed tomorrow."
+       "en": "Your plan will renew tomorrow. | Your plan renews tomorrow. | Your plan will be renewed tomorrow.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Она продлила свою подписку.",
-       "en": "She (renewed|has renewed) her subscription."
+       "en": "She (renewed|has renewed) her subscription.",
+       "g": [
+        "g4"
+       ]
       }
      ],
      "upgrade": [
       {
        "ru": "Вы можете перейти на тариф выше в любое время.",
-       "en": "You can upgrade [your plan] (at any time|any time|anytime)."
+       "en": "You can upgrade [your plan] (at any time|any time|anytime).",
+       "g": [
+        "g7",
+        "g10"
+       ]
       },
       {
        "ru": "Я хочу перейти на план Pro.",
-       "en": "I want to upgrade to the Pro plan. | I would like to upgrade to the Pro plan. | I want to upgrade to Pro."
+       "en": "I want to upgrade to the Pro plan. | I would like to upgrade to the Pro plan. | I want to upgrade to Pro.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Сколько стоит переход на тариф выше?",
-       "en": "How much (is|does) (the|an) upgrade [cost]? | How much does it cost to upgrade?"
+       "en": "How much (is|does) (the|an) upgrade [cost]? | How much does it cost to upgrade?",
+       "g": [
+        "g2"
+       ]
+      },
+      {
+       "ru": "Клиенты часто переходят на тариф выше.",
+       "en": "Customers often upgrade [their plan|their plans].",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "downgrade": [
       {
        "ru": "Он хочет перейти на тариф ниже.",
-       "en": "He wants to downgrade. | He wants to downgrade his plan. | He would like to downgrade [his plan]."
+       "en": "He wants to downgrade. | He wants to downgrade his plan. | He would like to downgrade [his plan].",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Вы можете перейти на бесплатный план.",
-       "en": "You can downgrade to the free plan. | You can downgrade to a free plan."
+       "en": "You can downgrade to the free plan. | You can downgrade to a free plan.",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Почему вы хотите перейти на тариф ниже?",
-       "en": "Why do you want to downgrade [your plan]? | Why would you like to downgrade [your plan]?"
+       "en": "Why do you want to downgrade [your plan]? | Why would you like to downgrade [your plan]?",
+       "g": [
+        "g2"
+       ]
       }
      ],
      "balance": [
       {
        "ru": "Ваш баланс — ноль.",
-       "en": "Your balance is (zero|0)."
+       "en": "Your balance is (zero|0).",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Вы можете проверить свой баланс в приложении.",
-       "en": "You can check your balance in the app."
+       "en": "You can check your balance in the app.",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Деньги на вашем балансе.",
-       "en": "The money is (on|in) your balance."
+       "en": "The money is (on|in) your balance.",
+       "g": [
+        "g1"
+       ]
       }
      ]
     }
@@ -1301,218 +2039,465 @@
      "bug": [
       {
        "ru": "Мы нашли баг.",
-       "en": "We (found|have found) a bug."
+       "en": "We (found|have found) a bug.",
+       "g": [
+        "g4"
+       ]
       },
       {
        "ru": "Спасибо, что сообщили об этом баге.",
        "en": "(Thank you|Thanks) for reporting this bug. | (Thank you|Thanks) for telling us about this bug.",
+       "g": [
+        "g1"
+       ],
        "note": "После for глагол с -ing: for reporting."
       },
       {
        "ru": "Наши разработчики исправляют этот баг.",
-       "en": "Our developers are fixing this bug."
+       "en": "Our developers are fixing this bug.",
+       "g": [
+        "g3"
+       ]
+      },
+      {
+       "ru": "Это известный баг.",
+       "en": "This is a known bug. | It is a known bug.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "error message": [
       {
        "ru": "Я вижу сообщение об ошибке.",
        "en": "I (can|) see an error message.",
+       "g": [
+        "g7"
+       ],
        "note": "Error начинается с гласной, поэтому an."
       },
       {
        "ru": "Что говорится в сообщении об ошибке?",
        "en": "What does the error message say?",
+       "g": [
+        "g2"
+       ],
        "note": "В вопросе с does глагол без -s: does ... say."
       },
       {
        "ru": "Вы можете прислать мне сообщение об ошибке?",
-       "en": "(Can|Could) you send me the error message? | (Can|Could) you send the error message to me?"
+       "en": "(Can|Could) you send me the error message? | (Can|Could) you send the error message to me?",
+       "g": [
+        "g2",
+        "g7"
+       ]
+      },
+      {
+       "ru": "Сообщение об ошибке очень длинное.",
+       "en": "The error message is very long.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "app": [
       {
        "ru": "Приложение не открывается.",
-       "en": "The app does not open. | The app is not opening. | The app will not open."
+       "en": "The app does not open. | The app is not opening. | The app will not open.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Какую версию приложения вы используете?",
-       "en": "(Which|What) version of the app (are you using|do you use)? | (Which|What) app version (are you using|do you use)?"
+       "en": "(Which|What) version of the app (are you using|do you use)? | (Which|What) app version (are you using|do you use)?",
+       "g": [
+        "g2",
+        "g3"
+       ]
       },
       {
        "ru": "Удалите приложение и установите его снова.",
-       "en": "Delete the app and install it again. | Uninstall the app and install it again. | Remove the app and install it again."
+       "en": "Delete the app and install it again. | Uninstall the app and install it again. | Remove the app and install it again.",
+       "g": [
+        "g8"
+       ]
+      },
+      {
+       "ru": "Наше приложение бесплатное.",
+       "en": "Our app is free.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "website": [
       {
        "ru": "Наш сайт сейчас не работает.",
-       "en": "Our website (is not working|does not work|is down) [right] now. | Our website is currently down."
+       "en": "Our website (is not working|does not work|is down) [right] now. | Our website is currently down.",
+       "g": [
+        "g3"
+       ]
       },
       {
        "ru": "Вы можете заказать на нашем сайте.",
        "en": "You can order [it] on our website.",
+       "g": [
+        "g7"
+       ],
        "note": "На сайте — on the website."
       },
       {
        "ru": "Откройте сайт в другом браузере.",
-       "en": "Open the website in (another|a different) browser."
+       "en": "Open the website in (another|a different) browser.",
+       "g": [
+        "g8"
+       ]
+      },
+      {
+       "ru": "Наш сайт новый.",
+       "en": "Our website is new.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "browser": [
       {
        "ru": "Какой браузер вы используете?",
-       "en": "(Which|What) browser (are you using|do you use)?"
+       "en": "(Which|What) browser (are you using|do you use)?",
+       "g": [
+        "g2",
+        "g3"
+       ]
       },
       {
        "ru": "Попробуйте другой браузер.",
-       "en": "Try (another|a different) browser."
+       "en": "Try (another|a different) browser.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Пожалуйста, обновите свой браузер.",
-       "en": "Please update your browser."
+       "en": "Please update your browser.",
+       "g": [
+        "g8"
+       ]
+      },
+      {
+       "ru": "Ваш браузер старый.",
+       "en": "Your browser is old.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "cache": [
       {
        "ru": "Пожалуйста, очистите кэш.",
-       "en": "Please clear (your|the) cache."
+       "en": "Please clear (your|the) cache.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Я уже очистил(а) кэш.",
-       "en": "I (have already cleared|already cleared) (the|my) cache."
+       "en": "I (have already cleared|already cleared) (the|my) cache.",
+       "g": [
+        "g5"
+       ]
       },
       {
        "ru": "Кэш может быть проблемой.",
-       "en": "The cache (can|may|might|could) be the problem."
+       "en": "The cache (can|may|might|could) be the problem.",
+       "g": [
+        "g7"
+       ]
+      },
+      {
+       "ru": "Проблема не в кэше.",
+       "en": "The (problem|issue) is not (in the cache|the cache). | The cache is not the (problem|issue).",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "clear": [
       {
        "ru": "Очистите историю браузера.",
-       "en": "Clear (your|the) browser history. | Clear the history of your browser."
+       "en": "Clear (your|the) browser history. | Clear the history of your browser.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Вы очистили кэш?",
-       "en": "Did you clear (the|your) cache? | Have you cleared (the|your) cache?"
+       "en": "Did you clear (the|your) cache? | Have you cleared (the|your) cache?",
+       "g": [
+        "g2",
+        "g4"
+       ]
       },
       {
        "ru": "Очистка кэша поможет.",
        "en": "Clearing (the|your) cache will help.",
+       "g": [
+        "g6"
+       ],
        "note": "Глагол в роли подлежащего получает -ing: Clearing."
+      },
+      {
+       "ru": "Я очищаю историю каждую неделю.",
+       "en": "I clear (my|the) history every week. | I clear my browser history every week. | Every week I clear (my|the) history.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "restart": [
       {
        "ru": "Попробуйте перезапустить телефон.",
-       "en": "Try to restart (your|the) phone. | Try restarting (your|the) phone."
+       "en": "Try to restart (your|the) phone. | Try restarting (your|the) phone.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Вы перезапустили приложение?",
-       "en": "Did you restart the app? | Have you restarted the app?"
+       "en": "Did you restart the app? | Have you restarted the app?",
+       "g": [
+        "g2",
+        "g4"
+       ]
       },
       {
        "ru": "Я перезапущу его сейчас.",
-       "en": "I will restart it now. | I will restart it right now."
+       "en": "I will restart it now. | I will restart it right now.",
+       "g": [
+        "g6"
+       ]
+      },
+      {
+       "ru": "Телефон перезапускается каждый день.",
+       "en": "The phone restarts every day. | Every day the phone restarts.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "install / reinstall": [
       {
        "ru": "Пожалуйста, переустановите приложение.",
-       "en": "Please reinstall the app."
+       "en": "Please reinstall the app.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Я не могу установить приложение.",
-       "en": "I cannot install the app."
+       "en": "I cannot install the app.",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Она установила обновление вчера.",
-       "en": "She installed the update yesterday. | Yesterday she installed the update."
+       "en": "She installed the update yesterday. | Yesterday she installed the update.",
+       "g": [
+        "g4"
+       ]
+      },
+      {
+       "ru": "Приложение не устанавливается.",
+       "en": "The app does not install.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "screenshot": [
       {
        "ru": "Не могли бы вы прислать скриншот?",
-       "en": "(Could|Can|Would) you [please] send [me|us] a screenshot?"
+       "en": "(Could|Can|Would) you [please] send [me|us] a screenshot?",
+       "g": [
+        "g2",
+        "g7"
+       ]
       },
       {
        "ru": "Спасибо за скриншот.",
-       "en": "(Thank you|Thanks) for the screenshot. | (Thank you|Thanks) for your screenshot."
+       "en": "(Thank you|Thanks) for the screenshot. | (Thank you|Thanks) for your screenshot.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Я приложил(а) два скриншота.",
-       "en": "I (attached|have attached) (two|2) screenshots."
+       "en": "I (attached|have attached) (two|2) screenshots.",
+       "g": [
+        "g4"
+       ]
+      },
+      {
+       "ru": "У меня есть скриншот.",
+       "en": "I have a screenshot. | I have got a screenshot.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "crash": [
       {
        "ru": "Приложение постоянно вылетает.",
        "en": "The app keeps crashing. | The app crashes all the time. | The app always crashes. | The app is always crashing.",
+       "g": [
+        "g1"
+       ],
        "note": "«Постоянно делает» — keeps + глагол с -ing."
       },
       {
        "ru": "Когда приложение вылетает?",
-       "en": "When does the app crash?"
+       "en": "When does the app crash?",
+       "g": [
+        "g2"
+       ]
       },
       {
        "ru": "Оно вылетело после обновления.",
-       "en": "It crashed after the update."
+       "en": "It crashed after the update.",
+       "g": [
+        "g4"
+       ]
+      },
+      {
+       "ru": "Приложение часто вылетает.",
+       "en": "The app often crashes. | The app crashes often.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "slow": [
       {
        "ru": "Сайт очень медленный.",
-       "en": "The website is very slow. | The site is very slow."
+       "en": "The website is very slow. | The site is very slow.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Почему приложение такое медленное?",
-       "en": "Why is the app so slow?"
+       "en": "Why is the app so slow?",
+       "g": [
+        "g2"
+       ]
       },
       {
        "ru": "Мой интернет сегодня медленный.",
-       "en": "My internet is slow today. | Today my internet is slow. | My internet connection is slow today."
+       "en": "My internet is slow today. | Today my internet is slow. | My internet connection is slow today.",
+       "g": [
+        "g1"
+       ]
+      },
+      {
+       "ru": "Мой телефон не медленный.",
+       "en": "My phone is not slow.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "connection": [
       {
        "ru": "Проверьте ваше интернет-соединение.",
-       "en": "Check your internet connection."
+       "en": "Check your internet connection.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Соединение плохое.",
-       "en": "The connection is (bad|poor)."
+       "en": "The connection is (bad|poor).",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Я потерял(а) соединение.",
-       "en": "I (lost|have lost) (the|my|) connection."
+       "en": "I (lost|have lost) (the|my|) connection.",
+       "g": [
+        "g4"
+       ]
+      },
+      {
+       "ru": "У вас хорошее соединение?",
+       "en": "Do you have a good connection? | Is your connection good? | Have you got a good connection?",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "device": [
       {
        "ru": "Какое устройство вы используете?",
-       "en": "(Which|What) device (are you using|do you use)?"
+       "en": "(Which|What) device (are you using|do you use)?",
+       "g": [
+        "g2",
+        "g3"
+       ]
       },
       {
        "ru": "Попробуйте другое устройство.",
-       "en": "Try (another|a different) device."
+       "en": "Try (another|a different) device.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Оно работает на всех устройствах.",
-       "en": "It works on all devices."
+       "en": "It works on all devices.",
+       "g": [
+        "g1"
+       ]
+      },
+      {
+       "ru": "Это новое устройство.",
+       "en": "This is a new device. | It is a new device.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "troubleshoot": [
       {
        "ru": "Я помогу вам устранить неисправность.",
-       "en": "I will help you [to] troubleshoot [it|this|the issue|the problem|this issue|this problem]."
+       "en": "I will help you [to] troubleshoot [it|this|the issue|the problem|this issue|this problem].",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Давайте вместе разберёмся с этой проблемой.",
        "en": "Let's troubleshoot this (issue|problem) together.",
+       "g": [
+        "g8"
+       ],
        "note": "«Давайте» — Let's."
       },
       {
        "ru": "Нам нужно разобраться с этой ошибкой.",
-       "en": "We need to troubleshoot this error. | We have to troubleshoot this error."
+       "en": "We need to troubleshoot this error. | We have to troubleshoot this error.",
+       "g": [
+        "g1"
+       ]
+      },
+      {
+       "ru": "Мы устраняем проблемы каждый день.",
+       "en": "We troubleshoot (problems|issues) every day. | Every day we troubleshoot (problems|issues).",
+       "g": [
+        "g1"
+       ]
       }
      ]
     }
@@ -1608,172 +2593,280 @@
       {
        "ru": "Я извиняюсь за ошибку.",
        "en": "I apologize for the (mistake|error).",
+       "g": [
+        "g1"
+       ],
        "note": "Извиняться за что-то — apologize for."
       },
       {
        "ru": "Мы извиняемся за задержку.",
-       "en": "We apologize for the delay."
+       "en": "We apologize for the delay.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Он извинился перед клиентом.",
        "en": "He apologized to the customer. | He has apologized to the customer.",
+       "g": [
+        "g4"
+       ],
        "note": "Извиниться перед кем-то — apologize to."
       }
      ],
      "inconvenience": [
       {
        "ru": "Извините за неудобство.",
-       "en": "Sorry for the inconvenience. | I am sorry for the inconvenience. | We are sorry for the inconvenience. | Sorry for any inconvenience. | I apologize for the inconvenience. | We apologize for the inconvenience."
+       "en": "Sorry for the inconvenience. | I am sorry for the inconvenience. | We are sorry for the inconvenience. | Sorry for any inconvenience. | I apologize for the inconvenience. | We apologize for the inconvenience.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Спасибо за терпение, извините за неудобство.",
-       "en": "(Thank you|Thanks) for your patience, [and] [I am|we are] sorry for the inconvenience."
+       "en": "(Thank you|Thanks) for your patience, [and] [I am|we are] sorry for the inconvenience.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Я понимаю, что это большое неудобство.",
-       "en": "I understand [that] (this|it) is a (big|great|major|huge) inconvenience."
+       "en": "I understand [that] (this|it) is a (big|great|major|huge) inconvenience.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "understand": [
       {
        "ru": "Я понимаю вашу проблему.",
-       "en": "I understand your (problem|issue)."
+       "en": "I understand your (problem|issue).",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Я не понял(а) вопрос.",
-       "en": "I did not understand the question. | I do not understand the question."
+       "en": "I did not understand the question. | I do not understand the question.",
+       "g": [
+        "g4"
+       ]
       },
       {
        "ru": "Я понимаю, как вы себя чувствуете.",
        "en": "I understand how you feel.",
+       "g": [
+        "g1"
+       ],
        "note": "В придаточном порядок прямой: how you feel."
       }
      ],
      "frustrating": [
       {
        "ru": "Я понимаю, это очень неприятно.",
-       "en": "I understand [that] (this|it) is very frustrating. | I understand, (this|it) is very frustrating."
+       "en": "I understand [that] (this|it) is very frustrating. | I understand, (this|it) is very frustrating.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Долго ждать — это неприятно.",
-       "en": "It is frustrating to wait [for] [so] [a] long [time]. | Waiting [for] [a] long [time] is frustrating."
+       "en": "It is frustrating to wait [for] [so] [a] long [time]. | Waiting [for] [a] long [time] is frustrating.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Это, должно быть, неприятно.",
-       "en": "(That|This|It) must be frustrating."
+       "en": "(That|This|It) must be frustrating.",
+       "g": [
+        "g7"
+       ]
       }
      ],
      "appreciate": [
       {
        "ru": "Я ценю вашу помощь.",
-       "en": "I appreciate your help."
+       "en": "I appreciate your help.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Мы ценим ваше терпение.",
-       "en": "We appreciate your patience."
+       "en": "We appreciate your patience.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Мы очень ценим ваш отзыв.",
-       "en": "We really appreciate your feedback. | We appreciate your feedback very much. | We very much appreciate your feedback. | We greatly appreciate your feedback."
+       "en": "We really appreciate your feedback. | We appreciate your feedback very much. | We very much appreciate your feedback. | We greatly appreciate your feedback.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "patience": [
       {
        "ru": "Спасибо за ваше терпение.",
-       "en": "(Thank you|Thanks) for your patience."
+       "en": "(Thank you|Thanks) for your patience.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Благодарим вас за терпение и понимание.",
-       "en": "(Thank you|We thank you|Thanks) for your patience and understanding."
+       "en": "(Thank you|We thank you|Thanks) for your patience and understanding.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Мне нужно немного вашего терпения.",
-       "en": "I need a (little|bit) [of] your patience. | I need a little bit of your patience. | I need some of your patience."
+       "en": "I need a (little|bit) [of] your patience. | I need a little bit of your patience. | I need some of your patience.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "unfortunately": [
       {
        "ru": "К сожалению, мы не можем этого сделать.",
-       "en": "Unfortunately, we cannot do (that|this|it)."
+       "en": "Unfortunately, we cannot do (that|this|it).",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "К сожалению, ваш заказ задерживается.",
-       "en": "Unfortunately, your order is delayed. | Unfortunately, your order has been delayed."
+       "en": "Unfortunately, your order is delayed. | Unfortunately, your order has been delayed.",
+       "g": [
+        "g9"
+       ]
       },
       {
        "ru": "К сожалению, у меня нет этой информации.",
-       "en": "Unfortunately, I do not have (this|that) information. | Unfortunately, I have no such information."
+       "en": "Unfortunately, I do not have (this|that) information. | Unfortunately, I have no such information.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "happy to help": [
       {
        "ru": "Я рад(а) помочь.",
-       "en": "I am happy to help [you]."
+       "en": "I am happy to help [you].",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Мы всегда рады помочь вам.",
-       "en": "We are always happy to help [you]."
+       "en": "We are always happy to help [you].",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Я буду рад(а) помочь вам с заказом.",
-       "en": "I will be happy to help you with (your|the) order. | I would be happy to help you with (your|the) order."
+       "en": "I will be happy to help you with (your|the) order. | I would be happy to help you with (your|the) order.",
+       "g": [
+        "g6"
+       ]
       }
      ],
      "certainly": [
       {
        "ru": "Конечно, я могу это сделать.",
-       "en": "Certainly, I can do (that|this|it). | I can certainly do (that|this|it)."
+       "en": "Certainly, I can do (that|this|it). | I can certainly do (that|this|it).",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Конечно! Я сейчас проверю.",
-       "en": "Certainly! I will check [it] [right] now. | Certainly! Let me check [it] [right] now. | Certainly! I am checking [it] [right] now."
+       "en": "Certainly! I will check [it] [right] now. | Certainly! Let me check [it] [right] now. | Certainly! I am checking [it] [right] now.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Мы, безусловно, поможем вам.",
        "en": "We will certainly help you. | Certainly, we will help you.",
+       "g": [
+        "g6"
+       ],
        "note": "Certainly обычно стоит после will."
       }
      ],
      "of course": [
       {
        "ru": "Конечно, я помогу вам.",
-       "en": "Of course, I will help you. | Of course I can help you."
+       "en": "Of course, I will help you. | Of course I can help you.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Конечно, вы можете изменить адрес.",
-       "en": "Of course, you can change (the|your) address."
+       "en": "Of course, you can change (the|your) address.",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Конечно! Одну минуту, пожалуйста.",
-       "en": "Of course! (One|Just a|Just one) (minute|moment), please."
+       "en": "Of course! (One|Just a|Just one) (minute|moment), please.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "glad": [
       {
        "ru": "Я рад(а) это слышать.",
-       "en": "I am glad to hear (that|this|it)."
+       "en": "I am glad to hear (that|this|it).",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Я рад(а), что это работает.",
-       "en": "I am glad [that] (it|this) works. | I am glad [that] (it|this) is working."
+       "en": "I am glad [that] (it|this) works. | I am glad [that] (it|this) is working.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Мы рады, что вы с нами.",
-       "en": "We are glad [that] you are with us. | We are glad to have you with us."
+       "en": "We are glad [that] you are with us. | We are glad to have you with us.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "concern": [
       {
        "ru": "Я понимаю ваше беспокойство.",
-       "en": "I understand your (concern|concerns)."
+       "en": "I understand your (concern|concerns).",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "У вас есть другие вопросы или опасения?",
-       "en": "Do you have any other questions or concerns? | Do you have other questions or concerns?"
+       "en": "Do you have any other questions or concerns? | Do you have other questions or concerns?",
+       "g": [
+        "g2"
+       ]
       },
       {
        "ru": "Спасибо, что поделились своим беспокойством.",
        "en": "(Thank you|Thanks) for sharing your (concern|concerns).",
+       "g": [
+        "g1"
+       ],
        "note": "После for глагол с -ing: for sharing."
       }
      ],
@@ -1781,44 +2874,73 @@
       {
        "ru": "Я уверяю вас, что ваши деньги в безопасности.",
        "en": "I assure you [that] your money is safe. | I can assure you [that] your money is safe.",
+       "g": [
+        "g1"
+       ],
        "note": "Money — единственное число: money is."
       },
       {
        "ru": "Могу вас заверить, мы работаем над этим.",
-       "en": "I can assure you [that] we are working on (it|this|that)."
+       "en": "I can assure you [that] we are working on (it|this|that).",
+       "g": [
+        "g3",
+        "g7"
+       ]
       },
       {
        "ru": "Я заверил(а) клиента, что мы поможем.",
-       "en": "I assured the customer [that] we (would|will) help."
+       "en": "I assured the customer [that] we (would|will) help.",
+       "g": [
+        "g4",
+        "g7"
+       ]
       }
      ],
      "recommend": [
       {
        "ru": "Я рекомендую этот план.",
-       "en": "I recommend this plan."
+       "en": "I recommend this plan.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Что вы рекомендуете?",
-       "en": "What do you recommend? | What would you recommend?"
+       "en": "What do you recommend? | What would you recommend?",
+       "g": [
+        "g2"
+       ]
       },
       {
        "ru": "Мы рекомендуем обновить приложение.",
        "en": "We recommend updating the app. | We recommend [that] you update the app. | We recommend you to update the app.",
+       "g": [
+        "g1"
+       ],
        "note": "После recommend глагол с -ing: recommend updating."
       }
      ],
      "kindly": [
       {
        "ru": "Будьте любезны, подождите минуту.",
-       "en": "Kindly wait (a|one|for a|for one) (minute|moment)."
+       "en": "Kindly wait (a|one|for a|for one) (minute|moment).",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Будьте любезны, пришлите нам ваш чек.",
-       "en": "Kindly send us your receipt. | Kindly send us the receipt. | Kindly send your receipt to us."
+       "en": "Kindly send us your receipt. | Kindly send us the receipt. | Kindly send your receipt to us.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Любезно просим проверить ваш email.",
-       "en": "Kindly check your email. | We kindly ask you to check your email."
+       "en": "Kindly check your email. | We kindly ask you to check your email.",
+       "g": [
+        "g8"
+       ]
       }
      ]
     }
@@ -1914,218 +3036,468 @@
       {
        "ru": "Позвольте мне проверить это для вас.",
        "en": "Let me check (that|this|it) for you.",
+       "g": [
+        "g8"
+       ],
        "note": "После let me глагол без to."
       },
       {
        "ru": "Я проверяю ваш заказ прямо сейчас.",
-       "en": "I am checking your order right now. | I am checking your order now. | Right now I am checking your order."
+       "en": "I am checking your order right now. | I am checking your order now. | Right now I am checking your order.",
+       "g": [
+        "g3"
+       ]
       },
       {
        "ru": "Вы проверили папку «Спам»?",
-       "en": "Did you check (your|the) spam folder? | Have you checked (your|the) spam folder?"
+       "en": "Did you check (your|the) spam folder? | Have you checked (your|the) spam folder?",
+       "g": [
+        "g2",
+        "g4"
+       ]
+      },
+      {
+       "ru": "Я проверяю почту каждое утро.",
+       "en": "I check my email every morning. | Every morning I check my email. | I check email every morning.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "confirm": [
       {
        "ru": "Не могли бы вы подтвердить ваш адрес?",
-       "en": "(Could|Can|Would) you [please] confirm your address?"
+       "en": "(Could|Can|Would) you [please] confirm your address?",
+       "g": [
+        "g2",
+        "g7"
+       ]
       },
       {
        "ru": "Я подтвердил(а) ваш заказ.",
-       "en": "I (confirmed|have confirmed) your order."
+       "en": "I (confirmed|have confirmed) your order.",
+       "g": [
+        "g4"
+       ]
       },
       {
        "ru": "Он подтверждает оплату.",
-       "en": "He confirms the payment. | He is confirming the payment."
+       "en": "He confirms the payment. | He is confirming the payment.",
+       "g": [
+        "g1"
+       ]
+      },
+      {
+       "ru": "Мы всегда подтверждаем заказы.",
+       "en": "We always confirm orders. | We always confirm the orders.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "provide": [
       {
        "ru": "Пожалуйста, предоставьте номер заказа.",
-       "en": "Please provide (your|the|an) order number."
+       "en": "Please provide (your|the|an) order number.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Не могли бы вы предоставить больше информации?",
        "en": "(Could|Can|Would) you [please] provide [me with|us with] more (information|details)?",
+       "g": [
+        "g2",
+        "g7"
+       ],
        "note": "Information не бывает во множественном числе."
       },
       {
        "ru": "Мы предоставляем поддержку 24/7.",
-       "en": "We provide 24/7 support. | We provide support 24/7."
+       "en": "We provide 24/7 support. | We provide support 24/7.",
+       "g": [
+        "g1"
+       ]
+      },
+      {
+       "ru": "Мы предоставляем бесплатную доставку.",
+       "en": "We provide free (shipping|delivery).",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "send": [
       {
        "ru": "Я отправлю вам ссылку.",
-       "en": "I will send you (a|the) link. | I will send (a|the) link to you."
+       "en": "I will send you (a|the) link. | I will send (a|the) link to you.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Я отправил(а) вам email час назад.",
        "en": "I sent you an email (an|one) hour ago. | I sent an email to you (an|one) hour ago.",
+       "g": [
+        "g4"
+       ],
        "note": "Send — sent: неправильный глагол."
       },
       {
        "ru": "Они отправляют заказы каждый день.",
-       "en": "They send orders every day. | They (send out|ship) orders every day."
+       "en": "They send orders every day. | They (send out|ship) orders every day.",
+       "g": [
+        "g1"
+       ]
+      },
+      {
+       "ru": "Она отправляет письма каждый день.",
+       "en": "She sends emails every day. | Every day she sends emails.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "resolve": [
       {
        "ru": "Мы решим эту проблему сегодня.",
-       "en": "We will (resolve|solve|fix) this (issue|problem) today. | Today we will (resolve|solve|fix) this (issue|problem)."
+       "en": "We will (resolve|solve|fix) this (issue|problem) today. | Today we will (resolve|solve|fix) this (issue|problem).",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Ваша проблема решена.",
-       "en": "Your (issue|problem) is (resolved|solved|fixed). | Your (issue|problem) has been (resolved|solved|fixed)."
+       "en": "Your (issue|problem) is (resolved|solved|fixed). | Your (issue|problem) has been (resolved|solved|fixed).",
+       "g": [
+        "g9"
+       ]
       },
       {
        "ru": "Сколько времени нужно, чтобы решить это?",
-       "en": "How long (does|will) it take to (resolve|solve|fix) (this|it|that)?"
+       "en": "How long (does|will) it take to (resolve|solve|fix) (this|it|that)?",
+       "g": [
+        "g2"
+       ]
+      },
+      {
+       "ru": "Наша команда решает проблемы.",
+       "en": "Our team (resolves|solves|fixes) (issues|problems).",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "contact": [
       {
        "ru": "Спасибо, что связались с нами.",
        "en": "(Thank you|Thanks) for contacting us.",
+       "g": [
+        "g1"
+       ],
        "note": "После for глагол с -ing: for contacting."
       },
       {
        "ru": "Вы можете связаться с нами в любое время.",
-       "en": "You can contact us (at any time|any time|anytime)."
+       "en": "You can contact us (at any time|any time|anytime).",
+       "g": [
+        "g7",
+        "g10"
+       ]
       },
       {
        "ru": "Он связался с банком вчера.",
-       "en": "He contacted (the|his) bank yesterday. | Yesterday he contacted (the|his) bank."
+       "en": "He contacted (the|his) bank yesterday. | Yesterday he contacted (the|his) bank.",
+       "g": [
+        "g4"
+       ]
+      },
+      {
+       "ru": "Клиенты часто связываются с нами.",
+       "en": "Customers often contact us. | Our customers often contact us.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "explain": [
       {
        "ru": "Я объясню вам, как это работает.",
        "en": "I will explain [to you] how (it|this) works.",
+       "g": [
+        "g6"
+       ],
        "note": "Explain to you, а не explain you."
       },
       {
        "ru": "Не могли бы вы объяснить проблему?",
-       "en": "(Could|Can|Would) you [please] explain the (problem|issue)?"
+       "en": "(Could|Can|Would) you [please] explain the (problem|issue)?",
+       "g": [
+        "g2",
+        "g7"
+       ]
       },
       {
        "ru": "Она объяснила мне правила.",
        "en": "She explained the (rules|policy|policies) to me.",
+       "g": [
+        "g4"
+       ],
        "note": "Объяснить кому-то — explain to me."
+      },
+      {
+       "ru": "Он всегда хорошо объясняет.",
+       "en": "He always explains [everything|it|things] well.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "follow": [
       {
        "ru": "Пожалуйста, следуйте этим шагам.",
-       "en": "Please follow these steps."
+       "en": "Please follow these steps.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Я следовал(а) вашим инструкциям.",
-       "en": "I followed your instructions. | I have followed your instructions."
+       "en": "I followed your instructions. | I have followed your instructions.",
+       "g": [
+        "g4"
+       ]
       },
       {
        "ru": "Перейдите по ссылке в письме.",
-       "en": "Follow the link in the (email|letter|message). | Click [on] the link in the (email|message)."
+       "en": "Follow the link in the (email|letter|message). | Click [on] the link in the (email|message).",
+       "g": [
+        "g8"
+       ]
+      },
+      {
+       "ru": "Мы следуем правилам.",
+       "en": "We follow the (rules|policy|policies). | We follow rules.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "attach": [
       {
        "ru": "Я прикрепил(а) файл.",
-       "en": "I (attached|have attached) (the|a) file."
+       "en": "I (attached|have attached) (the|a) file.",
+       "g": [
+        "g4"
+       ]
       },
       {
        "ru": "Не могли бы вы прикрепить фото?",
-       "en": "(Could|Can|Would) you [please] attach a (photo|picture)? | (Could|Can|Would) you [please] attach the (photo|picture)?"
+       "en": "(Could|Can|Would) you [please] attach a (photo|picture)? | (Could|Can|Would) you [please] attach the (photo|picture)?",
+       "g": [
+        "g2",
+        "g7"
+       ]
       },
       {
        "ru": "Счёт прикреплён к этому письму.",
-       "en": "The (invoice|bill) is attached to this (email|message|letter)."
+       "en": "The (invoice|bill) is attached to this (email|message|letter).",
+       "g": [
+        "g9"
+       ]
+      },
+      {
+       "ru": "Я всегда прикрепляю фото.",
+       "en": "I always attach (a photo|photos|the photo|a picture|pictures).",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "forward": [
       {
        "ru": "Я перешлю ваше письмо нашей команде.",
-       "en": "I will forward your (email|message|letter) to our team."
+       "en": "I will forward your (email|message|letter) to our team.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Он переслал мне ваше сообщение.",
-       "en": "He forwarded me your message. | He forwarded your message to me. | He has forwarded your message to me."
+       "en": "He forwarded me your message. | He forwarded your message to me. | He has forwarded your message to me.",
+       "g": [
+        "g4"
+       ]
       },
       {
        "ru": "Не могли бы вы переслать этот email мне?",
-       "en": "(Could|Can|Would) you [please] forward (this|that) email to me? | (Could|Can|Would) you [please] forward me (this|that) email?"
+       "en": "(Could|Can|Would) you [please] forward (this|that) email to me? | (Could|Can|Would) you [please] forward me (this|that) email?",
+       "g": [
+        "g2",
+        "g7"
+       ]
+      },
+      {
+       "ru": "Мы пересылаем баги разработчикам.",
+       "en": "We forward bugs to [the|our] developers. | We forward the bugs to [the|our] developers.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "receive": [
       {
        "ru": "Вы получили мой email?",
-       "en": "Did you (receive|get) my email? | Have you (received|got) my email?"
+       "en": "Did you (receive|get) my email? | Have you (received|got) my email?",
+       "g": [
+        "g2",
+        "g4"
+       ]
       },
       {
        "ru": "Вы получите письмо через 5 минут.",
        "en": "You will (receive|get) an (email|message) in 5 minutes. | You will (receive|get) (a letter|the email) in 5 minutes.",
+       "g": [
+        "g6",
+        "g10"
+       ],
        "note": "«Через» о будущем — in: in 5 minutes."
       },
       {
        "ru": "Она получила заказ сегодня.",
-       "en": "She (received|got) (the|her) order today. | She has (received|got) (the|her) order today."
+       "en": "She (received|got) (the|her) order today. | She has (received|got) (the|her) order today.",
+       "g": [
+        "g4"
+       ]
+      },
+      {
+       "ru": "Мы получаем много писем.",
+       "en": "We (receive|get) (a lot of|many|lots of) emails.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "require": [
       {
        "ru": "Этот план не требует кредитной карты.",
-       "en": "This plan does not require a credit card."
+       "en": "This plan does not require a credit card.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Нам требуется ваш номер заказа.",
-       "en": "We require your order number. | Your order number is required."
+       "en": "We require your order number. | Your order number is required.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Приложение требует обновления.",
-       "en": "The app requires an update."
+       "en": "The app requires an update.",
+       "g": [
+        "g1"
+       ]
+      },
+      {
+       "ru": "Возврат требует времени.",
+       "en": "A refund requires time. | Refunds require time. | The refund requires time.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "process": [
       {
        "ru": "Мы обрабатываем ваш возврат.",
-       "en": "We are processing your refund."
+       "en": "We are processing your refund.",
+       "g": [
+        "g3"
+       ]
       },
       {
        "ru": "Ваш платёж обработан.",
-       "en": "Your payment is processed. | Your payment has been processed. | Your payment was processed."
+       "en": "Your payment is processed. | Your payment has been processed. | Your payment was processed.",
+       "g": [
+        "g9"
+       ]
       },
       {
        "ru": "Обработка заказа занимает 2 дня.",
-       "en": "It takes 2 days to process (an|the|your) order. | Processing (an|the|your) order takes 2 days. | Order processing takes 2 days."
+       "en": "It takes 2 days to process (an|the|your) order. | Processing (an|the|your) order takes 2 days. | Order processing takes 2 days.",
+       "g": [
+        "g1"
+       ]
+      },
+      {
+       "ru": "Наша команда обрабатывает возвраты.",
+       "en": "Our team processes refunds.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "replace": [
       {
        "ru": "Мы заменим сломанный товар.",
-       "en": "We will replace the broken (item|product)."
+       "en": "We will replace the broken (item|product).",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Вы хотите вернуть деньги или заменить товар?",
-       "en": "(Do you want|Would you like) (a refund|to get a refund) or [to] (replace the item|a replacement)? | (Do you want|Would you like) a refund or to replace the item?"
+       "en": "(Do you want|Would you like) (a refund|to get a refund) or [to] (replace the item|a replacement)? | (Do you want|Would you like) a refund or to replace the item?",
+       "g": [
+        "g2"
+       ]
       },
       {
        "ru": "Они заменили мой телефон.",
-       "en": "They (replaced|have replaced) my phone."
+       "en": "They (replaced|have replaced) my phone.",
+       "g": [
+        "g4"
+       ]
+      },
+      {
+       "ru": "Мы заменяем сломанные товары.",
+       "en": "We replace broken (items|products).",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "notice": [
       {
        "ru": "Я заметил(а) ошибку в вашем адресе.",
-       "en": "I (noticed|have noticed) (a mistake|an error|a typo) in your address."
+       "en": "I (noticed|have noticed) (a mistake|an error|a typo) in your address.",
+       "g": [
+        "g4"
+       ]
       },
       {
        "ru": "Когда вы заметили проблему?",
        "en": "When did you notice the (problem|issue)?",
+       "g": [
+        "g2",
+        "g4"
+       ],
        "note": "После did глагол в начальной форме: notice."
       },
       {
        "ru": "Мы не заметили этого.",
-       "en": "We did not notice (it|that|this)."
+       "en": "We did not notice (it|that|this).",
+       "g": [
+        "g4"
+       ]
+      },
+      {
+       "ru": "Клиенты замечают хороший сервис.",
+       "en": "Customers notice good service.",
+       "g": [
+        "g1"
+       ]
       }
      ]
     }
@@ -2220,219 +3592,472 @@
      "as soon as possible": [
       {
        "ru": "Мы ответим как можно скорее.",
-       "en": "We will (reply|answer|respond) as soon as possible."
+       "en": "We will (reply|answer|respond) as soon as possible.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Пожалуйста, пришлите это как можно скорее.",
-       "en": "Please send (it|this|that) as soon as possible."
+       "en": "Please send (it|this|that) as soon as possible.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Я решу это как можно скорее.",
-       "en": "I will (resolve|solve|fix) (it|this|that) as soon as possible."
+       "en": "I will (resolve|solve|fix) (it|this|that) as soon as possible.",
+       "g": [
+        "g6"
+       ]
+      },
+      {
+       "ru": "Мне нужен ответ как можно скорее.",
+       "en": "I need (an answer|a reply|a response) as soon as possible.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "within 24 hours": [
       {
        "ru": "Мы ответим вам в течение 24 часов.",
-       "en": "We will (reply to|answer|respond to) you within 24 hours. | We will get back to you within 24 hours."
+       "en": "We will (reply to|answer|respond to) you within 24 hours. | We will get back to you within 24 hours.",
+       "g": [
+        "g6",
+        "g10"
+       ]
       },
       {
        "ru": "Вы получите возврат в течение 24 часов.",
-       "en": "You will (receive|get) (a|the|your) refund within 24 hours."
+       "en": "You will (receive|get) (a|the|your) refund within 24 hours.",
+       "g": [
+        "g6",
+        "g10"
+       ]
       },
       {
        "ru": "Он ответил в течение 24 часов.",
-       "en": "He (replied|answered|responded) within 24 hours."
+       "en": "He (replied|answered|responded) within 24 hours.",
+       "g": [
+        "g4",
+        "g10"
+       ]
+      },
+      {
+       "ru": "Мы отвечаем в течение 24 часов.",
+       "en": "We (reply|answer|respond) within 24 hours.",
+       "g": [
+        "g1",
+        "g10"
+       ]
       }
      ],
      "business days": [
       {
        "ru": "Это займёт 3 рабочих дня.",
-       "en": "It will take (3|three) business days. | This will take (3|three) business days."
+       "en": "It will take (3|three) business days. | This will take (3|three) business days.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Доставка занимает 5–7 рабочих дней.",
-       "en": "[The] (delivery|shipping) takes (5-7|5 to 7) business days."
+       "en": "[The] (delivery|shipping) takes (5-7|5 to 7) business days.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Суббота — не рабочий день.",
        "en": "Saturday is not a business day.",
+       "g": [
+        "g1"
+       ],
        "note": "В единственном числе: a business day."
+      },
+      {
+       "ru": "Мы работаем только в рабочие дни.",
+       "en": "We [only] work [only] on business days. | We work on business days only.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "currently": [
       {
        "ru": "В данный момент мы проверяем ваш запрос.",
        "en": "We are currently checking your request. | Currently, we are checking your request.",
+       "g": [
+        "g3"
+       ],
        "note": "Currently обычно стоит после am / is / are."
       },
       {
        "ru": "Сейчас товара нет в наличии.",
-       "en": "The item is currently out of stock. | Currently, the item is out of stock."
+       "en": "The item is currently out of stock. | Currently, the item is out of stock.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Сейчас я работаю над вашим тикетом.",
-       "en": "I am currently working on your ticket. | Currently, I am working on your ticket."
+       "en": "I am currently working on your ticket. | Currently, I am working on your ticket.",
+       "g": [
+        "g3"
+       ]
+      },
+      {
+       "ru": "Сейчас сайт медленный.",
+       "en": "The website is currently slow. | Currently, the website is slow.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "already": [
       {
        "ru": "Я уже отправил(а) его.",
-       "en": "I (have already sent|already sent) it. | I have sent it already."
+       "en": "I (have already sent|already sent) it. | I have sent it already.",
+       "g": [
+        "g5"
+       ]
       },
       {
        "ru": "Ваш заказ уже в пути.",
-       "en": "Your order is already on (the|its) way."
+       "en": "Your order is already on (the|its) way.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Вы уже попробовали это?",
-       "en": "Have you already tried (this|it|that)? | Did you already try (this|it|that)? | Have you tried (this|it|that) already?"
+       "en": "Have you already tried (this|it|that)? | Did you already try (this|it|that)? | Have you tried (this|it|that) already?",
+       "g": [
+        "g2",
+        "g5"
+       ]
+      },
+      {
+       "ru": "Я уже знаю ответ.",
+       "en": "I already know the answer.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "yet": [
       {
        "ru": "Я ещё не получил(а) ответ.",
        "en": "I (have not|did not) (received|receive|got|get) (an answer|a reply|a response|the answer|the reply) yet.",
+       "g": [
+        "g5"
+       ],
        "note": "Yet ставим в конец отрицания."
       },
       {
        "ru": "Ваш заказ ещё не отправлен.",
-       "en": "Your order (has not been|is not|was not) (shipped|sent) yet."
+       "en": "Your order (has not been|is not|was not) (shipped|sent) yet.",
+       "g": [
+        "g5",
+        "g9"
+       ]
       },
       {
        "ru": "Вы уже проверили почту?",
        "en": "Have you checked your email yet? | Did you check your email yet? | Have you already checked your email?",
+       "g": [
+        "g2",
+        "g5"
+       ],
        "note": "«Уже» в вопросе — yet в конце."
+      },
+      {
+       "ru": "Заказ ещё не готов.",
+       "en": "The order is not ready yet. | Your order is not ready yet.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "still": [
       {
        "ru": "Я всё ещё жду.",
-       "en": "I am still waiting."
+       "en": "I am still waiting.",
+       "g": [
+        "g3"
+       ]
       },
       {
        "ru": "Проблема всё ещё там?",
-       "en": "Is the (problem|issue) still there?"
+       "en": "Is the (problem|issue) still there?",
+       "g": [
+        "g2"
+       ]
       },
       {
        "ru": "Это всё ещё не работает.",
        "en": "It still does not work. | It is still not working. | This still does not work.",
+       "g": [
+        "g1"
+       ],
        "note": "Still стоит перед does not: still does not work."
+      },
+      {
+       "ru": "Он всё ещё в пути.",
+       "en": "It is still on (the|its) way. | He is still on (the|his) way.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "meanwhile / in the meantime": [
       {
        "ru": "Тем временем попробуйте другой браузер.",
-       "en": "(Meanwhile|In the meantime), try (another|a different) browser."
+       "en": "(Meanwhile|In the meantime), try (another|a different) browser.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Тем временем я проверю ваш заказ.",
-       "en": "(Meanwhile|In the meantime), I will check your order."
+       "en": "(Meanwhile|In the meantime), I will check your order.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Тем временем вы можете использовать сайт.",
-       "en": "(Meanwhile|In the meantime), you can use the website."
+       "en": "(Meanwhile|In the meantime), you can use the website.",
+       "g": [
+        "g7"
+       ]
+      },
+      {
+       "ru": "Тем временем у меня есть вопрос.",
+       "en": "(Meanwhile|In the meantime), I have a question.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "however": [
       {
        "ru": "Однако мы можем предложить вам скидку.",
-       "en": "However, we can (offer|give) you a discount."
+       "en": "However, we can (offer|give) you a discount.",
+       "g": [
+        "g7"
+       ]
       },
       {
        "ru": "Доставка бесплатная. Однако она медленная.",
-       "en": "Shipping is free. However, it is slow. | The shipping is free. However, it is slow. | Delivery is free. However, it is slow."
+       "en": "Shipping is free. However, it is slow. | The shipping is free. However, it is slow. | Delivery is free. However, it is slow.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Однако я могу помочь вам с этим.",
-       "en": "However, I can help you with (that|this|it)."
+       "en": "However, I can help you with (that|this|it).",
+       "g": [
+        "g7"
+       ]
+      },
+      {
+       "ru": "Однако этот план дешевле.",
+       "en": "However, this plan is cheaper.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "also": [
       {
        "ru": "Я также отправил(а) вам email.",
-       "en": "I (have also sent|also sent) you an email."
+       "en": "I (have also sent|also sent) you an email.",
+       "g": [
+        "g5"
+       ]
       },
       {
        "ru": "Вы также можете позвонить нам.",
        "en": "You can also call us.",
+       "g": [
+        "g7"
+       ],
        "note": "Also ставим после can: can also."
       },
       {
        "ru": "Мне также нужен ваш номер телефона.",
-       "en": "I also need your phone number."
+       "en": "I also need your phone number.",
+       "g": [
+        "g1"
+       ]
+      },
+      {
+       "ru": "Он также говорит по-английски.",
+       "en": "He also speaks English.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "then": [
       {
        "ru": "Откройте приложение, затем нажмите «Настройки».",
-       "en": "Open the app, [and] then (click|press|tap) [on] Settings."
+       "en": "Open the app, [and] then (click|press|tap) [on] Settings.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Сначала выйдите, затем войдите снова.",
-       "en": "First, log out, [and] then log in again. | First log out, [and] then log back in."
+       "en": "First, log out, [and] then log in again. | First log out, [and] then log back in.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Затем введите код.",
-       "en": "Then enter the code."
+       "en": "Then enter the code.",
+       "g": [
+        "g8"
+       ]
+      },
+      {
+       "ru": "Сначала я проверяю заказ, затем отвечаю клиенту.",
+       "en": "First, I check the order, [and] then I (answer|reply to) the customer. | I check the order first, [and] then I (answer|reply to) the customer.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "after that": [
       {
        "ru": "После этого перезапустите приложение.",
-       "en": "After that, restart the app."
+       "en": "After that, restart the app.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "После этого вы получите email.",
-       "en": "After that, you will (receive|get) an email."
+       "en": "After that, you will (receive|get) an email.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Что случилось после этого?",
        "en": "What happened after that?",
+       "g": [
+        "g4"
+       ],
        "note": "Вопрос к подлежащему, поэтому без did."
+      },
+      {
+       "ru": "После этого заказ готов.",
+       "en": "After that, the order is ready.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "right now": [
       {
        "ru": "Я проверяю это прямо сейчас.",
-       "en": "I am checking (it|this|that) right now. | Right now I am checking (it|this|that)."
+       "en": "I am checking (it|this|that) right now. | Right now I am checking (it|this|that).",
+       "g": [
+        "g3"
+       ]
       },
       {
        "ru": "Прямо сейчас все операторы заняты.",
-       "en": "All (agents|operators) are busy right now. | Right now all (agents|operators) are busy. | All our agents are busy right now."
+       "en": "All (agents|operators) are busy right now. | Right now all (agents|operators) are busy. | All our agents are busy right now.",
+       "g": [
+        "g1"
+       ]
       },
       {
        "ru": "Вы можете сделать это прямо сейчас?",
-       "en": "(Can|Could) you do (it|this|that) right now?"
+       "en": "(Can|Could) you do (it|this|that) right now?",
+       "g": [
+        "g2",
+        "g7"
+       ]
+      },
+      {
+       "ru": "Прямо сейчас я занят(а).",
+       "en": "I am busy right now. | Right now I am busy.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "later": [
       {
        "ru": "Я напишу вам позже.",
-       "en": "I will (write to|write|message|text) you later."
+       "en": "I will (write to|write|message|text) you later.",
+       "g": [
+        "g6"
+       ]
       },
       {
        "ru": "Пожалуйста, попробуйте ещё раз позже.",
-       "en": "Please try again later."
+       "en": "Please try again later.",
+       "g": [
+        "g8"
+       ]
       },
       {
        "ru": "Мы можем поговорить позже?",
-       "en": "(Can|Could|May) we (talk|speak) later?"
+       "en": "(Can|Could|May) we (talk|speak) later?",
+       "g": [
+        "g2",
+        "g7"
+       ]
+      },
+      {
+       "ru": "Магазин открывается позже.",
+       "en": "The (store|shop) opens later.",
+       "g": [
+        "g1"
+       ]
       }
      ],
      "by the end of the day": [
       {
        "ru": "Я отвечу к концу дня.",
-       "en": "I will (reply|answer|respond) by the end of the day."
+       "en": "I will (reply|answer|respond) by the end of the day.",
+       "g": [
+        "g6",
+        "g10"
+       ]
       },
       {
        "ru": "Это будет готово к концу дня.",
        "en": "(It|This) will be ready by the end of the day.",
+       "g": [
+        "g6",
+        "g10"
+       ],
        "note": "«К какому-то сроку» — by."
       },
       {
        "ru": "Мы исправим это к концу дня.",
-       "en": "We will fix (it|this|that) by the end of the day. | We will (resolve|solve) (it|this|that) by the end of the day."
+       "en": "We will fix (it|this|that) by the end of the day. | We will (resolve|solve) (it|this|that) by the end of the day.",
+       "g": [
+        "g6",
+        "g10"
+       ]
+      },
+      {
+       "ru": "Мне нужен отчёт к концу дня.",
+       "en": "I need (the|a) report by the end of the day.",
+       "g": [
+        "g1",
+        "g10"
+       ]
       }
      ]
     }
@@ -2900,7 +4525,8 @@
       "What does it say?",
       "Что там написано?"
      ]
-    ]
+    ],
+    "task": "to be и Present Simple"
    }
   },
   {
@@ -3077,7 +4703,8 @@
       "Does that make sense?",
       "Понятно? / Это логично?"
      ]
-    ]
+    ],
+    "task": "Вопросы — порядок слов"
    }
   },
   {
@@ -3215,7 +4842,8 @@
       "Thank you for contacting us. You're speaking with Aikol.",
       "Спасибо за обращение. С вами общается Айкол."
      ]
-    ]
+    ],
+    "task": "Present Continuous"
    }
   },
   {
@@ -3372,7 +5000,8 @@
       "You placed the order on May 5.",
       "Вы сделали заказ 5 мая."
      ]
-    ]
+    ],
+    "task": "Past Simple"
    }
   },
   {
@@ -3526,7 +5155,8 @@
       "Have you received the email yet?",
       "Вы уже получили письмо?"
      ]
-    ]
+    ],
+    "task": "Present Perfect"
    }
   },
   {
@@ -3673,7 +5303,8 @@
       "I'll make sure it doesn't happen again.",
       "Я позабочусь, чтобы это не повторилось."
      ]
-    ]
+    ],
+    "task": "Будущее will"
    }
   },
   {
@@ -3838,7 +5469,8 @@
       "If you don't mind, ...",
       "Если вы не против, ..."
      ]
-    ]
+    ],
+    "task": "Вежливость — could, would, may"
    }
   },
   {
@@ -4001,7 +5633,8 @@
       "Here is the link:",
       "Вот ссылка:"
      ]
-    ]
+    ],
+    "task": "Инструкции и шаги"
    }
   },
   {
@@ -4146,7 +5779,8 @@
       "Your ticket has been escalated.",
       "Ваша заявка передана выше."
      ]
-    ]
+    ],
+    "task": "Пассив"
    }
   },
   {
@@ -4312,7 +5946,8 @@
       "any time / anytime",
       "в любое время"
      ]
-    ]
+    ],
+    "task": "Предлоги времени"
    }
   },
   {
@@ -4454,7 +6089,8 @@
        "on"
       ]
      }
-    ]
+    ],
+    "task": "Фразовые глаголы поддержки"
    }
   },
   {
@@ -4626,7 +6262,8 @@
        "advance"
       ]
      }
-    ]
+    ],
+    "task": "Устойчивые выражения и сочетания"
    }
   },
   {
@@ -7130,6 +8767,825 @@
    }
   },
   {
+   "kind": "shift",
+   "key": "main",
+   "position": 0,
+   "data": {
+    "levels": [
+     {
+      "id": "calm",
+      "title": "Спокойная смена",
+      "icon": "🌤️",
+      "slots": 2,
+      "total": 4,
+      "sec": 150,
+      "help": true
+     },
+     {
+      "id": "normal",
+      "title": "Обычная смена",
+      "icon": "⏱️",
+      "slots": 3,
+      "total": 6,
+      "sec": 100,
+      "help": false
+     },
+     {
+      "id": "rush",
+      "title": "Час пик",
+      "icon": "🔥",
+      "slots": 3,
+      "total": 8,
+      "sec": 70,
+      "help": false
+     }
+    ],
+    "canned": [
+     [
+      "Приветствие",
+      "Hi! Thank you for contacting us. "
+     ],
+     [
+      "Подождите",
+      "One moment, please. Let me check that for you. "
+     ],
+     [
+      "Извинение",
+      "I'm sorry for the inconvenience. "
+     ],
+     [
+      "Завершение",
+      "You're welcome! Is there anything else I can help you with? "
+     ]
+    ],
+    "nudges": [
+     "Hello? Are you there?",
+     "Are you still here?",
+     "I'm still waiting...",
+     "Can somebody help me, please?"
+    ],
+    "confused": [
+     "Sorry, I don't understand. Can you explain?",
+     "That doesn't answer my question.",
+     "What do you mean?"
+    ],
+    "leave": [
+     "I can't wait anymore. Goodbye.",
+     "This is too slow. I'm leaving.",
+     "Never mind. Bye."
+    ],
+    "hold": [
+     "OK, I'll wait.",
+     "Sure, no problem.",
+     "OK."
+    ]
+   }
+  },
+  {
+   "kind": "shift_chat",
+   "key": "c01",
+   "position": 0,
+   "data": {
+    "id": "c01",
+    "customer": "Emma",
+    "avatar": "👩",
+    "topic": "Где заказ",
+    "facts": [
+     "Order #7012",
+     "Shipped",
+     "Arrives tomorrow"
+    ],
+    "turns": [
+     {
+      "msg": "Hi! Where is my order #7012?",
+      "ru": "Здравствуйте! Где мой заказ #7012?",
+      "goal": "Поздоровайтесь. Заказ отправлен и придёт завтра.",
+      "checks": [
+       "greet",
+       [
+        "shipped|on (its|the) way|sent",
+        "заказ отправлен (shipped)"
+       ],
+       [
+        "tomorrow",
+        "придёт завтра (tomorrow)"
+       ]
+      ],
+      "model": "Hi Emma! Your order has been shipped. It will arrive tomorrow."
+     },
+     {
+      "msg": "Great! What time tomorrow?",
+      "ru": "Отлично! Во сколько завтра?",
+      "goal": "Точного времени вы не знаете. Скажите, что курьер позвонит или напишет утром.",
+      "checks": [
+       [
+        "don't (have|know)|do not (have|know)|not sure|exact time|unfortunately|sorry",
+        "честно: точного времени нет"
+       ],
+       [
+        "courier|driver|call|text|message|morning",
+        "курьер свяжется (the courier will call)"
+       ]
+      ],
+      "model": "Unfortunately, I don't have the exact time, but the courier will call you in the morning."
+     },
+     {
+      "msg": "OK, thank you!",
+      "ru": "Хорошо, спасибо!",
+      "goal": "Попрощайтесь.",
+      "checks": [
+       [
+        "welcome|pleasure|glad|happy|great day|nice day|good day|bye",
+        "ответ на спасибо или прощание"
+       ]
+      ],
+      "model": "You're welcome! Have a great day!"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "shift_chat",
+   "key": "c02",
+   "position": 1,
+   "data": {
+    "id": "c02",
+    "customer": "Liam",
+    "avatar": "👨",
+    "topic": "Пароль",
+    "facts": [
+     "Account is active",
+     "Help: Forgot password? → enter email → new password"
+    ],
+    "turns": [
+     {
+      "msg": "Hello, I can't log in. I forgot my password.",
+      "ru": "Здравствуйте, я не могу войти. Я забыл пароль.",
+      "goal": "Поздоровайтесь и скажите нажать Forgot password?",
+      "checks": [
+       "greet",
+       [
+        "forgot (your )?password|reset",
+        "Forgot password / reset"
+       ],
+       [
+        "click|press|go to|tap",
+        "что нажать (click)"
+       ]
+      ],
+      "model": "Hi Liam! Please click \"Forgot password?\" on the login page and enter your email."
+     },
+     {
+      "msg": "I did it, but I don't see the email.",
+      "ru": "Я сделал это, но не вижу письма.",
+      "goal": "Попросите проверить папку «Спам».",
+      "checks": [
+       [
+        "spam|junk",
+        "папка Spam"
+       ],
+       [
+        "check|look",
+        "проверьте (check)"
+       ]
+      ],
+      "model": "Could you please check your spam folder? The email may be there."
+     },
+     {
+      "msg": "Found it! It works now.",
+      "ru": "Нашёл! Теперь работает.",
+      "goal": "Порадуйтесь за клиента и предложите ещё помощь.",
+      "checks": [
+       [
+        "glad|great|happy|good|perfect|welcome",
+        "реакция (I'm glad)"
+       ],
+       "closing"
+      ],
+      "model": "I'm glad it works now! Is there anything else I can help you with?"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "shift_chat",
+   "key": "c03",
+   "position": 2,
+   "data": {
+    "id": "c03",
+    "customer": "Mia",
+    "avatar": "👧",
+    "topic": "Размер",
+    "facts": [
+     "White sweater: size S out of stock",
+     "Size M in stock",
+     "S comes back on Monday"
+    ],
+    "turns": [
+     {
+      "msg": "Hi, do you have the white sweater in size S?",
+      "ru": "Здравствуйте, есть белый свитер размера S?",
+      "goal": "Размера S нет в наличии. Он появится в понедельник.",
+      "checks": [
+       "greet",
+       [
+        "out of stock|not in stock|don't have|do not have|not available|sold out",
+        "нет в наличии (out of stock)"
+       ],
+       [
+        "monday",
+        "будет в понедельник"
+       ]
+      ],
+      "model": "Hi Mia! Unfortunately, size S is out of stock now. It will be back on Monday."
+     },
+     {
+      "msg": "Hmm. Do you have other sizes?",
+      "ru": "Хм. А другие размеры есть?",
+      "goal": "Есть размер M.",
+      "checks": [
+       [
+        "\\bm\\b|medium",
+        "размер M"
+       ],
+       [
+        "have|in stock|available",
+        "есть в наличии (in stock)"
+       ]
+      ],
+      "model": "Yes, we have size M in stock."
+     },
+     {
+      "msg": "OK, I'll wait for S. Thanks!",
+      "ru": "Хорошо, подожду S. Спасибо!",
+      "goal": "Попрощайтесь.",
+      "checks": [
+       [
+        "welcome|pleasure|glad|happy|great day|nice day|good day|bye",
+        "ответ на спасибо или прощание"
+       ]
+      ],
+      "model": "You're welcome, Mia! Have a nice day!"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "shift_chat",
+   "key": "c04",
+   "position": 3,
+   "data": {
+    "id": "c04",
+    "customer": "Noah",
+    "avatar": "🧔",
+    "topic": "Отмена заказа",
+    "facts": [
+     "Order #7044",
+     "Processing: can be cancelled",
+     "Refund takes 5-7 days"
+    ],
+    "turns": [
+     {
+      "msg": "I want to cancel my order #7044. I ordered it by mistake.",
+      "ru": "Я хочу отменить заказ #7044. Я заказал по ошибке.",
+      "goal": "Поздоровайтесь. Скажите, что отменили заказ.",
+      "checks": [
+       "greet",
+       [
+        "cancel",
+        "отмена (I have cancelled)"
+       ]
+      ],
+      "model": "Hi Noah! No problem. I have cancelled your order #7044."
+     },
+     {
+      "msg": "When will I get my money back?",
+      "ru": "Когда мне вернут деньги?",
+      "goal": "Возврат займёт 5-7 дней.",
+      "checks": [
+       [
+        "5 ?(-|–|to) ?7",
+        "срок 5-7"
+       ],
+       [
+        "days",
+        "дней (days)"
+       ]
+      ],
+      "model": "You will get your refund in 5-7 days."
+     },
+     {
+      "msg": "Perfect, thanks.",
+      "ru": "Отлично, спасибо.",
+      "goal": "Попрощайтесь или предложите ещё помощь.",
+      "checks": [
+       [
+        "welcome|pleasure|glad|happy|great day|nice day|good day|bye|anything else",
+        "вежливое завершение"
+       ]
+      ],
+      "model": "You're welcome! Is there anything else I can help you with?"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "shift_chat",
+   "key": "c05",
+   "position": 4,
+   "data": {
+    "id": "c05",
+    "customer": "Ava",
+    "avatar": "👩‍🦰",
+    "topic": "Промокод",
+    "facts": [
+     "Code SPRING10: expired yesterday",
+     "New code: MEOW15, 15% off"
+    ],
+    "turns": [
+     {
+      "msg": "Hey, my promo code SPRING10 doesn't work!",
+      "ru": "Привет, мой промокод SPRING10 не работает!",
+      "goal": "Извинитесь. Код закончился вчера.",
+      "checks": [
+       "empathy",
+       [
+        "expired|yesterday|no longer|not valid|ended",
+        "код закончился (expired)"
+       ]
+      ],
+      "model": "Hi Ava! I'm sorry, but this promo code expired yesterday."
+     },
+     {
+      "msg": "Oh no. Do you have another code?",
+      "ru": "О нет. А есть другой код?",
+      "goal": "Дайте код MEOW15 на скидку 15%.",
+      "checks": [
+       [
+        "meow ?15",
+        "код MEOW15"
+       ],
+       [
+        "15 ?(%|percent)|discount",
+        "скидка 15%"
+       ]
+      ],
+      "model": "Yes! You can use the code MEOW15. It gives you a 15% discount."
+     },
+     {
+      "msg": "It works! You're the best!",
+      "ru": "Работает! Вы лучшие!",
+      "goal": "Поблагодарите и попрощайтесь.",
+      "checks": [
+       [
+        "thank|welcome|glad|happy|pleasure",
+        "благодарность или I'm glad"
+       ]
+      ],
+      "model": "Thank you! I'm glad I could help. Have a great day!"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "shift_chat",
+   "key": "c06",
+   "position": 5,
+   "data": {
+    "id": "c06",
+    "customer": "Oliver",
+    "avatar": "😠",
+    "topic": "Опоздание, злой клиент",
+    "facts": [
+     "Order #6980",
+     "Delay at the warehouse",
+     "Arrives on Thursday"
+    ],
+    "turns": [
+     {
+      "msg": "My order #6980 is 5 days late! This is ridiculous!",
+      "ru": "Мой заказ #6980 опаздывает на 5 дней! Это нелепо!",
+      "goal": "Извинитесь и проявите понимание. Скажите, что проверите.",
+      "checks": [
+       [
+        "sorry|apologi[sz]e",
+        "извинение (I'm sorry)"
+       ],
+       [
+        "understand|frustrat|check|look into",
+        "понимание или «проверю»"
+       ]
+      ],
+      "model": "I'm so sorry about the delay, Oliver. I understand your frustration. Let me check your order right now."
+     },
+     {
+      "msg": "So? Where is it?",
+      "ru": "Ну? Где он?",
+      "goal": "Была задержка на складе. Заказ придёт в четверг.",
+      "checks": [
+       [
+        "delay|warehouse",
+        "причина (delay at the warehouse)"
+       ],
+       [
+        "thursday",
+        "придёт в четверг"
+       ]
+      ],
+      "model": "There was a delay at our warehouse. Your order will arrive on Thursday."
+     },
+     {
+      "msg": "Fine. But I'm not happy.",
+      "ru": "Ладно. Но я недоволен.",
+      "goal": "Ещё раз извинитесь и поблагодарите за терпение.",
+      "checks": [
+       "empathy",
+       [
+        "thank|appreciate|patience",
+        "спасибо за терпение"
+       ]
+      ],
+      "model": "I understand, and I'm sorry again. Thank you for your patience, Oliver."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "shift_chat",
+   "key": "c07",
+   "position": 6,
+   "data": {
+    "id": "c07",
+    "customer": "Isabella",
+    "avatar": "👩‍🦱",
+    "topic": "Смена адреса",
+    "facts": [
+     "Order #7101",
+     "Processing: address can be changed"
+    ],
+    "turns": [
+     {
+      "msg": "Hi, can I change the address for order #7101?",
+      "ru": "Здравствуйте, можно изменить адрес заказа #7101?",
+      "goal": "Да, можно. Попросите новый адрес.",
+      "checks": [
+       "greet",
+       [
+        "address",
+        "адрес (address)"
+       ],
+       [
+        "\\?|please|send",
+        "попросите прислать"
+       ]
+      ],
+      "model": "Hi Isabella! Yes, of course. Could you please send me the new address?"
+     },
+     {
+      "msg": "It's 15 Park Avenue, Denver.",
+      "ru": "15 Park Avenue, Денвер.",
+      "goal": "Подтвердите: адрес изменён. Повторите его.",
+      "checks": [
+       [
+        "updated|changed|(is|has been) now|new address",
+        "изменён (updated)"
+       ],
+       [
+        "15 park",
+        "повторите: 15 Park Avenue"
+       ]
+      ],
+      "model": "Thank you! I have updated the address to 15 Park Avenue, Denver."
+     },
+     {
+      "msg": "That was fast! Thanks!",
+      "ru": "Как быстро! Спасибо!",
+      "goal": "Попрощайтесь.",
+      "checks": [
+       [
+        "welcome|pleasure|glad|happy|great day|nice day|good day|bye",
+        "ответ на спасибо или прощание"
+       ]
+      ],
+      "model": "You're welcome! Have a great day!"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "shift_chat",
+   "key": "c08",
+   "position": 7,
+   "data": {
+    "id": "c08",
+    "customer": "Lucas",
+    "avatar": "🧑‍🦱",
+    "topic": "Повреждённый товар",
+    "facts": [
+     "Order #7003: blue cup",
+     "Policy: ask for a photo, then send a new item for free"
+    ],
+    "turns": [
+     {
+      "msg": "The cup I ordered came broken.",
+      "ru": "Чашка, которую я заказал, пришла разбитой.",
+      "goal": "Извинитесь и попросите фото.",
+      "checks": [
+       "empathy",
+       [
+        "photo|picture",
+        "попросите фото"
+       ]
+      ],
+      "model": "Hi Lucas! I'm sorry to hear that. Could you please send me a photo of the cup?"
+     },
+     {
+      "msg": "Here it is. 📎 cup.jpg",
+      "ru": "Вот оно.",
+      "goal": "Поблагодарите. Новая чашка придёт бесплатно.",
+      "checks": [
+       "thanks",
+       [
+        "new|another|replace",
+        "новая чашка (a new one)"
+       ],
+       [
+        "free|no (extra )?(cost|charge)",
+        "бесплатно (for free)"
+       ]
+      ],
+      "model": "Thank you for the photo. We will send you a new cup for free."
+     },
+     {
+      "msg": "Do I need to return the broken one?",
+      "ru": "Нужно ли вернуть разбитую?",
+      "goal": "Нет, возвращать не нужно.",
+      "checks": [
+       [
+        "no\\b|not|n't",
+        "нет, не нужно"
+       ],
+       [
+        "need|have to|return|keep|throw",
+        "возвращать (return)"
+       ]
+      ],
+      "model": "No, you don't need to return it."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "shift_chat",
+   "key": "c09",
+   "position": 8,
+   "data": {
+    "id": "c09",
+    "customer": "Sophie",
+    "avatar": "👱‍♀️",
+    "topic": "Подписка",
+    "facts": [
+     "Meow Plus: $10 a month",
+     "Free delivery on all orders",
+     "Cancel any time in Settings"
+    ],
+    "turns": [
+     {
+      "msg": "Hi, how much is Meow Plus?",
+      "ru": "Здравствуйте, сколько стоит Meow Plus?",
+      "goal": "10 долларов в месяц.",
+      "checks": [
+       "greet",
+       [
+        "10",
+        "цена $10"
+       ],
+       [
+        "month",
+        "в месяц (a month)"
+       ]
+      ],
+      "model": "Hi Sophie! Meow Plus costs $10 a month."
+     },
+     {
+      "msg": "What do I get?",
+      "ru": "Что я получу?",
+      "goal": "Бесплатная доставка всех заказов.",
+      "checks": [
+       [
+        "free (delivery|shipping)",
+        "бесплатная доставка (free delivery)"
+       ]
+      ],
+      "model": "You get free delivery on all your orders."
+     },
+     {
+      "msg": "Can I cancel it later?",
+      "ru": "Смогу ли я отменить позже?",
+      "goal": "Да, в любое время в Settings.",
+      "checks": [
+       [
+        "yes|sure|of course|certainly|can",
+        "да, можно"
+       ],
+       [
+        "any ?time|settings",
+        "в любое время, в Settings"
+       ]
+      ],
+      "model": "Yes, of course. You can cancel it any time in Settings."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "shift_chat",
+   "key": "c10",
+   "position": 9,
+   "data": {
+    "id": "c10",
+    "customer": "Ethan",
+    "avatar": "👨‍🦱",
+    "topic": "Приложение вылетает",
+    "facts": [
+     "Known bug in version 5.0",
+     "Fixed in version 5.1",
+     "Solution: update the app"
+    ],
+    "turns": [
+     {
+      "msg": "Your app closes when I open it!",
+      "ru": "Ваше приложение закрывается, когда я его открываю!",
+      "goal": "Извинитесь и спросите версию приложения.",
+      "checks": [
+       "empathy",
+       [
+        "version",
+        "спросите версию (version)"
+       ]
+      ],
+      "model": "Hi Ethan! I'm sorry for the trouble. Which version of the app do you have?"
+     },
+     {
+      "msg": "It says 5.0.",
+      "ru": "Написано 5.0.",
+      "goal": "В версии 5.0 есть баг. Попросите обновить приложение до 5.1.",
+      "checks": [
+       [
+        "update|5\\.1",
+        "обновить (update) до 5.1"
+       ],
+       [
+        "please|could you|bug|fixed|problem",
+        "вежливо или с причиной"
+       ]
+      ],
+      "model": "Thank you. There is a bug in this version. Please update the app to version 5.1."
+     },
+     {
+      "msg": "Updated. It's OK now.",
+      "ru": "Обновил. Теперь всё нормально.",
+      "goal": "Порадуйтесь и предложите ещё помощь.",
+      "checks": [
+       [
+        "glad|great|happy|good|perfect|welcome",
+        "реакция (I'm glad)"
+       ],
+       "closing"
+      ],
+      "model": "Great! I'm glad it works. Is there anything else I can help you with?"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "shift_chat",
+   "key": "c11",
+   "position": 10,
+   "data": {
+    "id": "c11",
+    "customer": "Grace",
+    "avatar": "👵",
+    "topic": "Просит объяснить",
+    "facts": [
+     "Track order: Profile → My orders → Track"
+    ],
+    "turns": [
+     {
+      "msg": "Hello dear, how do I track my order? I'm not good with computers.",
+      "ru": "Здравствуйте, дорогой, как мне отследить заказ? Я плохо разбираюсь в компьютерах.",
+      "goal": "Поздоровайтесь. Первый шаг: открыть Profile.",
+      "checks": [
+       "greet",
+       [
+        "profile",
+        "открыть Profile"
+       ],
+       [
+        "open|go to|click|press|tap",
+        "что сделать (open / click)"
+       ]
+      ],
+      "model": "Hello Grace! I'm happy to help. First, please open your Profile."
+     },
+     {
+      "msg": "I am in my profile. What's next?",
+      "ru": "Я в профиле. Что дальше?",
+      "goal": "Нажать My orders, затем Track.",
+      "checks": [
+       [
+        "my orders|orders",
+        "My orders"
+       ],
+       [
+        "track",
+        "Track"
+       ],
+       [
+        "then|next|after that|and",
+        "порядок шагов (then)"
+       ]
+      ],
+      "model": "Great! Click \"My orders\", and then click \"Track\"."
+     },
+     {
+      "msg": "I see it! You are very kind.",
+      "ru": "Вижу! Вы очень добры.",
+      "goal": "Поблагодарите и попрощайтесь.",
+      "checks": [
+       [
+        "thank|welcome|glad|happy|pleasure",
+        "благодарность или I'm glad"
+       ]
+      ],
+      "model": "Thank you, Grace! I'm happy I could help. Have a wonderful day!"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "shift_chat",
+   "key": "c12",
+   "position": 11,
+   "data": {
+    "id": "c12",
+    "customer": "Jack",
+    "avatar": "🧑",
+    "topic": "Оплата не проходит",
+    "facts": [
+     "Payment failed: card expired",
+     "We accept cards and PayPal"
+    ],
+    "turns": [
+     {
+      "msg": "I can't pay for my order. What's wrong?",
+      "ru": "Я не могу оплатить заказ. Что не так?",
+      "goal": "Поздоровайтесь. Срок карты закончился.",
+      "checks": [
+       "greet",
+       [
+        "card",
+        "карта (card)"
+       ],
+       [
+        "expired|out of date|not valid",
+        "срок закончился (expired)"
+       ]
+      ],
+      "model": "Hi Jack! I checked your payment. It looks like your card has expired."
+     },
+     {
+      "msg": "Oh! Can I pay another way?",
+      "ru": "О! А можно оплатить по-другому?",
+      "goal": "Да: другой картой или через PayPal.",
+      "checks": [
+       [
+        "paypal",
+        "PayPal"
+       ],
+       [
+        "yes|sure|of course|can",
+        "да, можно"
+       ]
+      ],
+      "model": "Yes, you can use another card or PayPal."
+     },
+     {
+      "msg": "PayPal worked. Thanks a lot!",
+      "ru": "PayPal сработал. Большое спасибо!",
+      "goal": "Попрощайтесь.",
+      "checks": [
+       [
+        "welcome|pleasure|glad|happy|great day|nice day|good day|bye",
+        "ответ на спасибо или прощание"
+       ]
+      ],
+      "model": "You're welcome, Jack! Have a great day!"
+     }
+    ]
+   }
+  },
+  {
    "kind": "exam",
    "key": "main",
    "position": 0,
@@ -7674,7 +10130,8 @@
       "Зарегистрироваться в пробной версии Zendesk или Gorgias и попробовать ответить на тестовый тикет",
       "Upwork: 5 откликов по шаблону письма",
       "Выучить фразы-спасатели для собеседования",
-      "Тренажёр хелпдеска: тикеты уровня ⭐⭐"
+      "Тренажёр хелпдеска: тикеты уровня ⭐⭐",
+      "Смена под давлением: спокойная смена"
      ]
     ]
    }
@@ -7713,7 +10170,8 @@
      [
       "Слабые темы по результатам экзамена",
       "Мок-интервью (попросите друга задать вопросы)",
-      "Тренажёр хелпдеска: тикеты уровня ⭐⭐⭐"
+      "Тренажёр хелпдеска: тикеты уровня ⭐⭐⭐",
+      "Смена под давлением: обычная смена (цель 70%)"
      ],
      [
       "🎓 ФИНАЛЬНЫЙ ЭКЗАМЕН (цель 80+ баллов)",

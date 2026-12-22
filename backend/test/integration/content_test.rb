@@ -41,7 +41,7 @@ class ContentTest < ActionDispatch::IntegrationTest
       topic["data"]["words"].each do |word, *|
         list = topic["data"].dig("sentences", word) || []
         assert_operator list.size, :>=, 3, word
-        assert list.all? { |s| s["ru"].present? && s["en"].present? }, word
+        assert list.all? { |s| s["ru"].present? && s["en"].present? && s["g"].present? }, word
       end
     end
   end

@@ -6,7 +6,7 @@ import { API_BASE } from './api'
 export type Item = { kind: string; key: string; position: number; data: any }
 export type Content = {
   VOCAB: any[]; PHRASES: any[]; GRAMMAR: any[]; INTERVIEW: any[]; SURVIVAL: any[]; UPWORK: any
-  ROLEPLAYS: any[]; HELPDESK: any; TICKETS: any[]; EXAM: any; PLAN: any[]; TOOLS: any; FEED_ACCOUNTS: any; FEED_POSTS: any[]
+  ROLEPLAYS: any[]; HELPDESK: any; TICKETS: any[]; SHIFT: any; SHIFT_CHATS: any[]; EXAM: any; PLAN: any[]; TOOLS: any; FEED_ACCOUNTS: any; FEED_POSTS: any[]
 }
 const CACHE = 'cst.content'
 
@@ -16,7 +16,8 @@ export function toContent(items: Item[]): Content {
   return {
     VOCAB: of('vocab'), PHRASES: of('phrases'), GRAMMAR: of('grammar'), INTERVIEW: of('interview'),
     SURVIVAL: one('survival')?.items || [], UPWORK: one('upwork') || { title: [], overview: '', proposal: '', tips: [] },
-    ROLEPLAYS: of('roleplay'), HELPDESK: one('helpdesk') || { tags: [], groups: [], macros: [], articles: [] }, TICKETS: of('ticket'), EXAM: one('exam') || { grammar: [], situations: [], writing: [] }, PLAN: of('plan'),
+    ROLEPLAYS: of('roleplay'), HELPDESK: one('helpdesk') || { tags: [], groups: [], macros: [], articles: [] }, TICKETS: of('ticket'),
+    SHIFT: one('shift') || { levels: [], canned: [], nudges: [], confused: [], leave: [], hold: [] }, SHIFT_CHATS: of('shift_chat'), EXAM: one('exam') || { grammar: [], situations: [], writing: [] }, PLAN: of('plan'),
     TOOLS: one('tools') || { platforms: [], glossary: [], teamPhrases: [], tips: [], quiz: [] },
     FEED_ACCOUNTS: one('feed_accounts')?.accounts || {}, FEED_POSTS: of('post'),
   }

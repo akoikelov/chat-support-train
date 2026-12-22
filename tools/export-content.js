@@ -8,7 +8,7 @@ const run = f => vm.runInContext(fs.readFileSync(path.join(dir, f), "utf8"), ctx
 // GRAMMAR is used as a global by data-chunks.js
 ["data-vocab.js", "data-sentences.js", "data-grammar.js"].forEach(run);
 ctx.GRAMMAR = ctx.window.GRAMMAR;
-["data-chunks.js", "data-interview.js", "data-roleplay.js", "data-helpdesk.js", "data-exam.js", "data-tools.js", "data-feed.js"].forEach(run);
+["data-chunks.js", "data-interview.js", "data-roleplay.js", "data-helpdesk.js", "data-shift.js", "data-exam.js", "data-tools.js", "data-feed.js"].forEach(run);
 const W = ctx.window, items = [];
 const add = (kind, key, data, position) => items.push({ kind, key: String(key).toLowerCase(), position, data: JSON.parse(JSON.stringify(data)) });
 const pad = i => String(i + 1).padStart(2, "0");
@@ -16,6 +16,8 @@ const pad = i => String(i + 1).padStart(2, "0");
 W.VOCAB.forEach((t, i) => add("vocab", t.id, { ...t, sentences: Object.fromEntries(t.words.map(([w]) => {
   const list = W.SENTENCES[w] || [];
   if (list.length < 3) throw new Error(`data-sentences.js: "${w}" has ${list.length} sentences, needs at least 3`);
+  const bad = list.find(s => !s.g.every(id => W.GRAMMAR.some(g => g.id === id)));
+  if (bad) throw new Error(`data-sentences.js: unknown grammar topic in "${bad.ru}"`);
   return [w, list];
 })) }, i));
 W.PHRASES.forEach((s, i) => add("phrases", s.id, s, i));
@@ -26,11 +28,16 @@ add("upwork", "main", W.UPWORK, 0);
 W.ROLEPLAYS.forEach((r, i) => add("roleplay", r.id, r, i));
 add("helpdesk", "main", W.HELPDESK, 0);
 W.TICKETS.forEach((t, i) => add("ticket", t.id, t, i));
+add("shift", "main", W.SHIFT, 0);
+W.SHIFT_CHATS.forEach((c, i) => add("shift_chat", c.id, c, i));
 add("exam", "main", W.EXAM, 0);
 W.PLAN.forEach((w, i) => add("plan", "week" + w.week, w, i));
 add("tools", "main", W.TOOLS, 0);
 add("feed_accounts", "main", { accounts: W.FEED_ACCOUNTS }, 0);
 W.FEED_POSTS.forEach((p, i) => add("post", "h" + pad(i), p, i));
+// Every grammar lesson must be findable in the plan: ticking it there opens its sentences.
+const tasks = W.PLAN.flatMap(w => w.days.flat());
+W.GRAMMAR.forEach(g => { if (!tasks.includes("Грамматика: " + g.task)) throw new Error(`plan has no task for grammar ${g.id}: ${g.task}`); });
 fs.mkdirSync(path.dirname(out), { recursive: true });
 fs.writeFileSync(out, JSON.stringify({ items }, null, 1));
 console.log(`${items.length} items → ${out}`);

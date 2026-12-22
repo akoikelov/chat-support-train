@@ -3,12 +3,13 @@
    progress lives in the shared Store and is synced to the server by account.ts. */
 /* eslint-disable */
 import { createHelpdesk } from './helpdesk.js'
+import { createShift } from './shift.js'
 
 export function createTrainer({ store, track, wordArt, checkTranslation, model }) {
 const T = (name, props) => { try { track(name, props || {}); } catch (e) { /* ignore */ } };
 
 // ---------- Хранилище ----------
-const DEF = { known: {}, again: {}, vocabQuiz: {}, sentences: {}, sentRound: {}, grammar: {}, phrasePractice: {}, interview: {}, roleplay: {}, helpdesk: {}, desk: {}, typing: [], exams: [], plan: {}, startDate: null, rate: 0.85 };
+const DEF = { known: {}, again: {}, vocabQuiz: {}, sentences: {}, sentRound: {}, grammar: {}, phrasePractice: {}, interview: {}, roleplay: {}, helpdesk: {}, desk: {}, shift: {}, shiftLog: [], typing: [], exams: [], plan: {}, startDate: null, rate: 0.85 };
 let S = store.data;
 function ensure() { S = store.data; for (const k in DEF) if (S[k] === undefined) S[k] = JSON.parse(JSON.stringify(DEF[k])); }
 function save() { store.save(); }
@@ -109,7 +110,8 @@ function similarity(a, b) {
 
 // ---------- Маршрутизация ----------
 const helpdesk = createHelpdesk({ getApp: () => $app, getS: () => S, save, T, esc, pct, grade, bar, spk, evaluate, hasCyr, words });
-const routes = { helpdesk, plan, feed, vocab, phrases, grammar, tools, roleplay, interview, typing, upwork, exam };
+const shift = createShift({ getApp: () => $app, getS: () => S, save, T, esc, shuffle, pct, grade, spk, evaluate, hasCyr });
+const routes = { helpdesk, shift, plan, feed, vocab, phrases, grammar, tools, roleplay, interview, typing, upwork, exam };
 function router() {
   if (!$app || !$app.isConnected) return;
   ensure();
@@ -217,25 +219,43 @@ window.fcMark = known => {
 const ROUND = 10, PASS = 8;
 let sFb = null; // разбор последнего ответа: { topic, text, r }
 const topicSentences = t => t.words.flatMap(w => ((t.sentences || {})[w[0]] || []).map((s, i) => ({ ...s, id: `${w[0]}#${i}`, word: w[0], tr: w[1] })));
-/** Сначала предложения с ошибкой, потом новые, потом уже верные. */
+/** Грамматика, которую ученик уже прошёл: отмечена в плане или урок сдан на 70%. Первая тема открыта всегда. */
+function passedGrammar() {
+  const ticked = new Set();
+  PLAN.forEach((w, i) => w.days.forEach((d, j) => d.forEach((x, k) => { if (S.plan[`${i}-${j}-${k}`]) ticked.add(x); })));
+  return GRAMMAR.filter((g, i) => i === 0 || ticked.has("Грамматика: " + g.task) || (S.grammar[g.id] || 0) >= 70);
+}
+const fits = open => x => (x.g || []).every(id => open.some(g => g.id === id));
+/** Новый круг — другие предложения: сначала новые и до 3 прежних ошибок, но не из прошлого круга; его берём, только если других не хватает. */
 function newRound(t, n) {
-  const all = topicSentences(t), st = x => S.sentences[x.id];
-  const list = [...shuffle(all.filter(x => st(x) === 0)), ...shuffle(all.filter(x => st(x) === undefined)), ...shuffle(all.filter(x => st(x) === 1))].slice(0, ROUND);
+  const all = topicSentences(t).filter(fits(passedGrammar())), st = x => S.sentences[x.id];
+  const prev = new Set((S.sentRound[t.id] || { ids: [] }).ids), other = shuffle(all.filter(x => !prev.has(x.id)));
+  const failed = other.filter(x => st(x) === 0), fresh = other.filter(x => st(x) === undefined), known = other.filter(x => st(x) === 1);
+  const last = shuffle(all.filter(x => prev.has(x.id))).sort((a, b) => (st(a) || 0) - (st(b) || 0));
+  const list = [...failed.slice(0, 3), ...fresh, ...failed.slice(3), ...known, ...last].slice(0, ROUND);
   return S.sentRound[t.id] = { n, ids: shuffle(list).map(x => x.id), res: [] };
+}
+function grammarNote(open, count, all) {
+  const next = GRAMMAR.find(g => !open.includes(g));
+  return `<details class="card s-gram"><summary>Пройденная грамматика: ${open.length} из ${GRAMMAR.length}</summary><p>Здесь только предложения на темы, которые вы прошли: ${open.map(g => esc(g.title)).join("; ")}.</p>
+  <p>Сейчас открыто предложений: ${count} из ${all}.${next ? ` Чтобы открыть новые, пройдите следующую тему и отметьте её в плане: <a href="#/grammar/${next.id}">${esc(next.title)}</a>.` : ""}</p><a class="btn small" href="#/plan">Открыть план</a></details>`;
 }
 function sentenceRound(t, head) {
   const all = topicSentences(t), byId = Object.fromEntries(all.map(x => [x.id, x]));
   if (!all.length) { $app.innerHTML = head + `<div class="info">Для этой темы пока нет предложений.</div>`; return; }
+  const open = passedGrammar(), can = all.filter(fits(open));
+  if (!can.length) { $app.innerHTML = head + grammarNote(open, 0, all.length).replace("<details", "<details open"); return; }
   let r = S.sentRound[t.id];
-  if (!r || r.ids.some(id => !byId[id])) r = newRound(t, 1);
+  // Начатый круг со старыми предложениями на непройденную грамматику заменяем.
+  if (!r || r.ids.some(id => !byId[id]) || r.ids.slice(r.res.length).some(id => !fits(open)(byId[id]))) { delete S.sentRound[t.id]; r = newRound(t, 1); }
   const size = r.ids.length, need = Math.min(PASS, Math.ceil(size * PASS / ROUND)), fb = sFb && sFb.topic === t.id ? sFb : null;
-  const learned = all.filter(x => S.sentences[x.id] === 1).length, ok = r.res.filter(Boolean).length;
+  const learned = can.filter(x => S.sentences[x.id] === 1).length, ok = r.res.filter(Boolean).length;
   const dots = `<div class="sdots" aria-label="Верно ${ok} из ${size}">${r.ids.map((x, i) => `<i class="${r.res[i] === undefined ? (i === r.res.length ? "now" : "") : r.res[i] ? "y" : "n"}">${r.res[i] === undefined ? "" : r.res[i] ? "✓" : "✗"}</i>`).join("")}</div>`;
-  const total = `<p class="center ru">Верно переведено в этой теме: ${learned} из ${all.length}</p>`;
+  const total = `<p class="center ru">Верно переведено в этой теме: ${learned} из ${can.length}</p>${grammarNote(open, can.length, all.length)}`;
   if (r.res.length >= size && !fb) {
     const passed = ok >= need, wrong = r.ids.filter((x, i) => !r.res[i]).map(id => byId[id]);
     $app.innerHTML = head + `<div class="wordbox">${dots}<div class="card center"><div class="score-big" style="color:var(--${passed ? "ok" : "brand"})">${ok}<span style="font-size:24px;color:var(--muted)"> из ${size}</span></div>
-      <p style="margin-top:10px">${passed ? "Получилось! Круг пройден." : `Для зачёта нужно ${need}. Предложения с ошибками вернутся в следующем круге.`}</p>
+      <p style="margin-top:10px">${passed ? "Получилось! Круг пройден." : `Для зачёта нужно ${need}. В следующем круге будут другие предложения, а эти вернутся позже.`}</p>
       <button class="btn primary block" id="snext" onclick="sentNewRound('${t.id}')">${passed ? "Следующие 10 предложений" : "Ещё один круг ♡"}</button></div>
       ${wrong.length ? `<h2>Повторите перед новым кругом</h2><div class="card">${wrong.map(x => `<div class="list-item">${spk(model(x.en))}<div><div class="en">${esc(model(x.en))}</div><div class="ru">${esc(x.ru)}</div></div></div>`).join("")}</div>` : ""}${total}</div>`;
     return;
