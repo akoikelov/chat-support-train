@@ -9,7 +9,7 @@ const passed = (o: any) => Object.values(o || {}).filter((v: any) => v >= 70).le
 export function sections() {
   const S = Store.data
   const words = (w.VOCAB || []).flatMap((t: any) => t.words), known = words.filter((x: any) => S.known?.[x[0]]).length
-  const G = (w.GRAMMAR || []).length, R = (w.ROLEPLAYS || []).length, I = (w.INTERVIEW || []).length
+  const G = (w.GRAMMAR || []).length, R = (w.ROLEPLAYS || []).length, I = (w.INTERVIEW || []).length, H = (w.TICKETS || []).length
   const wpm = Math.max(0, ...(S.typing || []).map((t: any) => t.wpm)), exam = Math.max(0, ...(S.exams || []).map((e: any) => e.total))
   const phr = Object.values(S.phrasePractice || {}) as number[]
   return {
@@ -17,6 +17,7 @@ export function sections() {
     phrases: { p: phr.length ? Math.max(...phr) : 0, t: phr.length ? `Лучший результат ${Math.max(...phr)}%` : 'Готовые фразы для клиента' },
     grammar: { p: pct(passed(S.grammar), G), t: `${passed(S.grammar)} из ${G} тем` },
     tools: { p: S.toolsQuiz || 0, t: S.toolsQuiz !== undefined ? `Квиз: ${S.toolsQuiz}%` : 'Zendesk, Intercom, Gorgias' },
+    helpdesk: { p: pct(passed(S.helpdesk), H), t: `${passed(S.helpdesk)} из ${H} тикетов` },
     roleplay: { p: pct(passed(S.roleplay), R), t: `${passed(S.roleplay)} из ${R} чатов` },
     interview: { p: pct(passed(S.interview), I), t: `${passed(S.interview)} из ${I} ответов` },
     typing: { p: Math.min(100, pct(wpm, 40)), t: wpm ? `Рекорд: ${wpm} слов/мин` : 'Цель: 40 слов/мин' },
@@ -27,7 +28,7 @@ export function sections() {
 type Card = [id: string, emoji: string, name: string, tone: string]
 const GROUPS: [string, Card[]][] = [
   ['Учёба', [['vocab', '🌷', 'Лексика', 'a'], ['phrases', '💌', 'Фразы для чата', 'b'], ['grammar', '🧩', 'Грамматика', 'c'], ['tools', '💻', 'Программы поддержки', 'd']]],
-  ['Практика', [['roleplay', '🐾', 'Ролевые чаты', 'c'], ['interview', '🎀', 'Собеседование', 'a'], ['typing', '⌨️', 'Скорость печати', 'd'], ['upwork', '💼', 'Upwork: профиль и отклики', 'b']]],
+  ['Практика', [['helpdesk', '🎫', 'Тренажёр хелпдеска', 'b'], ['roleplay', '🐾', 'Ролевые чаты', 'c'], ['interview', '🎀', 'Собеседование', 'a'], ['typing', '⌨️', 'Скорость печати', 'd'], ['upwork', '💼', 'Upwork: профиль и отклики', 'b']]],
   ['Ещё', [['feed', '📸', 'Лента', 'b'], ['plan', '🗓️', 'План на 4 недели', 'd'], ['exam', '🎓', 'Финальный экзамен', 'a']]],
 ]
 const PLAIN: Record<string, string> = { upwork: 'Шаблоны на простом английском', feed: 'Сторис и посты о чат-поддержке', plan: 'Все задания по дням' }

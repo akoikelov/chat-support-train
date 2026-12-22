@@ -11,6 +11,8 @@ class ContentItem < ApplicationRecord
     "survival" => %w[items],
     "upwork" => %w[title overview proposal tips],
     "roleplay" => %w[id title level customer avatar situation steps],
+    "helpdesk" => %w[tags groups macros articles],
+    "ticket" => %w[id num level customer avatar email channel subject facts turns],
     "exam" => %w[grammar situations writing],
     "plan" => %w[week title goal days],
     "tools" => %w[platforms glossary teamPhrases tips quiz],

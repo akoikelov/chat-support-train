@@ -152,7 +152,7 @@ const OOPS: [string, string][] = [["It's okay! Let's try again together!", 'Ни
 const LESSONS: Record<string, [string, QuestId | null]> = {
   'vocab.quiz': ['Круг перевода пройден', null], 'phrases.practice': ['Тренировка фраз закончена', null],
   'grammar.check': ['Тема по грамматике пройдена', 'grammar'], 'tools.quiz': ['Квиз по программам пройден', null],
-  'roleplay.finish': ['Чат с клиентом завершён', 'speak'], 'interview.mock': ['Мок-интервью пройдено', 'speak'],
+  'roleplay.finish': ['Чат с клиентом завершён', 'speak'], 'helpdesk.ticket': ['Тикет разобран', 'speak'], 'interview.mock': ['Мок-интервью пройдено', 'speak'],
   'exam.finish': ['Экзамен сдан', null],
 }
 

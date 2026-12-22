@@ -87,6 +87,7 @@ fly deploy
 
 - Править: Админка → «Контент» → ✏️. Сервер проверяет, что в JSON есть нужные поля.
 - `bin/rails db:seed` можно запускать повторно: он обновит исходный контент, но не тронет то, что изменено в админке.
+- Тренажёр хелпдеска: `js/data-helpdesk.js` (тикеты, шаблоны, база знаний), экран в `frontend/src/legacy/helpdesk.js`.
 - Предложения для перевода: `js/data-sentences.js`, 3–5 на каждое слово, с допустимыми вариантами ответа. Проверяет их `frontend/src/lib/checkTranslation.ts` без внешних сервисов: сравнивает ответ с ближайшим вариантом и объясняет разницу. Ответы, которые ученик засчитал сам, приходят в аналитику событием `vocab.sentence_accept`: по ним можно дополнять варианты.
 - Если вы поменяли `js/data-*.js`: `node tools/export-content.js && cp backend/db/content/content.json frontend/public/content-fallback.json && cd backend && bin/rails db:seed`.
 

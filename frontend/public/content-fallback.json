@@ -5879,6 +5879,1257 @@
    }
   },
   {
+   "kind": "helpdesk",
+   "key": "main",
+   "position": 0,
+   "data": {
+    "tags": [
+     "shipping",
+     "address_change",
+     "wrong_item",
+     "refund",
+     "billing",
+     "login",
+     "bug",
+     "security",
+     "cancellation",
+     "complaint",
+     "spam"
+    ],
+    "groups": [
+     [
+      "Support",
+      "вы и ваша команда"
+     ],
+     [
+      "Billing",
+      "оплата и возвраты"
+     ],
+     [
+      "Warehouse",
+      "склад"
+     ],
+     [
+      "Developers",
+      "разработчики"
+     ],
+     [
+      "Supervisors",
+      "руководители"
+     ]
+    ],
+    "macros": [
+     [
+      "Ask for details",
+      "Попросить информацию",
+      "Hi [name],\n\nThank you for contacting us! Could you please send me [what you need]?\n\nBest regards,\nAikol"
+     ],
+     [
+      "Order shipped",
+      "Заказ отправлен",
+      "Hi [name],\n\nThank you for your message. Your order [order number] has been shipped. Your tracking number is [tracking number]. The estimated delivery date is [date].\n\nIs there anything else I can help you with?\n\nBest regards,\nAikol"
+     ],
+     [
+      "Password reset",
+      "Сброс пароля",
+      "Hi [name],\n\nI'm sorry for the trouble. Please follow these steps:\n1. Click \"Forgot password?\" on the login page.\n2. Enter your email address.\n3. Open the email from us and create a new password.\n\nPlease let me know if it works.\n\nBest regards,\nAikol"
+     ],
+     [
+      "Refund time",
+      "Срок возврата",
+      "Hi [name],\n\nYour refund of [amount] was approved on [day]. It takes 5-7 business days to appear in your account.\n\nIs there anything else I can help you with?\n\nBest regards,\nAikol"
+     ],
+     [
+      "Forwarded to a team",
+      "Передали команде",
+      "Hi [name],\n\nI'm sorry about this problem. I have forwarded your request to our [team] team. We will update you within [time].\n\nThank you for your patience.\n\nBest regards,\nAikol"
+     ],
+     [
+      "Closing",
+      "Завершение",
+      "Hi [name],\n\nYou're welcome! I'm glad I could help. If you have any other questions, please feel free to contact us.\n\nHave a great day!\nAikol"
+     ]
+    ],
+    "articles": [
+     [
+      "Shipping and address",
+      "Доставка и адрес",
+      [
+       "Shipping takes 5-7 business days.",
+       "We can change the address only before the order is shipped (status: Processing).",
+       "If a package is lost, a supervisor sends a new one for free."
+      ]
+     ],
+     [
+      "Refund policy",
+      "Правила возврата",
+      [
+       "Customers can return an item within 30 days after delivery.",
+       "After 30 days we cannot give a refund. We can offer a 15% discount on the next order.",
+       "A refund takes 5-7 business days.",
+       "A double charge: forward the ticket to Billing. They return the money within 24 hours."
+      ]
+     ],
+     [
+      "Wrong or damaged item",
+      "Не тот или повреждённый товар",
+      [
+       "Ask for a photo first.",
+       "Then forward the ticket to Warehouse. They send the correct item for free.",
+       "The customer does not need to return the wrong item."
+      ]
+     ],
+     [
+      "Login problems",
+      "Проблемы со входом",
+      [
+       "Click \"Forgot password?\" on the login page.",
+       "Enter your email address.",
+       "Open the email from us and create a new password."
+      ]
+     ],
+     [
+      "App crashes",
+      "Приложение вылетает",
+      [
+       "Ask for the device and the app version.",
+       "Ask the customer to reinstall the app.",
+       "If it still crashes, forward the ticket to Developers with all the details."
+      ]
+     ],
+     [
+      "Meow Plus subscription",
+      "Подписка Meow Plus",
+      [
+       "To cancel: Settings → Subscription → Cancel.",
+       "After that, Plus works until the end of the paid month.",
+       "If the customer did not use Plus this month, Billing can refund the last payment. It takes 5-7 business days."
+      ]
+     ],
+     [
+      "Account security",
+      "Безопасность аккаунта",
+      [
+       "Never share order or account details with a person who writes from a different email address.",
+       "Never change the email address in this case.",
+       "Ask the person to write to us from the email address of the account."
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "ticket",
+   "key": "t01",
+   "position": 0,
+   "data": {
+    "id": "t01",
+    "num": 1041,
+    "level": 1,
+    "customer": "Emily Carter",
+    "avatar": "👩",
+    "email": "emily.carter@example.com",
+    "channel": "Email",
+    "subject": "Where is my order?",
+    "facts": [
+     [
+      "Order",
+      "#5521: pink dress, $40"
+     ],
+     [
+      "Order status",
+      "Shipped"
+     ],
+     [
+      "Tracking number",
+      "MS5521"
+     ],
+     [
+      "Estimated delivery",
+      "Friday"
+     ]
+    ],
+    "turns": [
+     {
+      "msg": "Hi! I ordered a dress last week and I still don't have it. Where is my order? Can I track it?",
+      "ru": "Здравствуйте! Я заказала платье на прошлой неделе, и его всё ещё нет. Где мой заказ? Могу ли я его отследить?",
+      "goal": "Скажите, что заказ отправлен. Дайте трек-номер и дату доставки: они есть в карточке клиента.",
+      "checks": [
+       "greet",
+       [
+        "shipped|on (its|the) way|sent",
+        "заказ отправлен (shipped)"
+       ],
+       [
+        "ms ?5521",
+        "трек-номер MS5521"
+       ],
+       [
+        "friday",
+        "дата доставки: Friday"
+       ]
+      ],
+      "do": {
+       "status": [
+        "Solved",
+        "Pending"
+       ],
+       "priority": [
+        "Normal",
+        "Low"
+       ],
+       "tags": [
+        "shipping"
+       ],
+       "group": [
+        "Support"
+       ]
+      },
+      "why": {
+       "status": "Вы полностью ответили на вопрос, поэтому Solved. Если клиент напишет снова, тикет откроется сам."
+      },
+      "model": "Hi Emily,\n\nThank you for your message. Your order #5521 has been shipped. Your tracking number is MS5521. The estimated delivery date is Friday.\n\nIs there anything else I can help you with?\n\nBest regards,\nAikol"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "ticket",
+   "key": "t02",
+   "position": 1,
+   "data": {
+    "id": "t02",
+    "num": 1042,
+    "level": 1,
+    "customer": "Mark Brown",
+    "avatar": "👨",
+    "email": "mark.brown@example.com",
+    "channel": "Chat",
+    "subject": "Can't log in",
+    "facts": [
+     [
+      "Account",
+      "Active"
+     ],
+     [
+      "Last login",
+      "3 weeks ago"
+     ],
+     [
+      "Orders",
+      "2, all delivered"
+     ]
+    ],
+    "turns": [
+     {
+      "msg": "Hello, I forgot my password and I can't log in to my account. What should I do?",
+      "ru": "Здравствуйте, я забыл пароль и не могу войти в аккаунт. Что мне делать?",
+      "goal": "Дайте шаги из статьи Login problems. Попросите написать, если не получится.",
+      "checks": [
+       "greet",
+       [
+        "forgot (your )?password",
+        "кнопка Forgot password?"
+       ],
+       [
+        "enter|type|write",
+        "ввести email (enter)"
+       ],
+       [
+        "new password|reset",
+        "создать новый пароль"
+       ]
+      ],
+      "do": {
+       "status": [
+        "Pending"
+       ],
+       "priority": [
+        "Normal",
+        "Low"
+       ],
+       "tags": [
+        "login"
+       ],
+       "group": [
+        "Support"
+       ]
+      },
+      "why": {
+       "status": "Pending: мы ждём клиента. Он должен попробовать и написать, получилось ли."
+      },
+      "model": "Hi Mark,\n\nI'm sorry for the trouble. Please follow these steps:\n1. Click \"Forgot password?\" on the login page.\n2. Enter your email address.\n3. Open the email from us and create a new password.\n\nPlease let me know if it works.\n\nBest regards,\nAikol"
+     },
+     {
+      "msg": "It works now. Thank you so much!",
+      "ru": "Теперь всё работает. Большое спасибо!",
+      "goal": "Ответьте на благодарность и тепло попрощайтесь.",
+      "checks": [
+       [
+        "welcome|pleasure|glad|happy",
+        "ответ на спасибо (You're welcome)"
+       ],
+       "closing"
+      ],
+      "do": {
+       "status": [
+        "Solved"
+       ],
+       "priority": [
+        "Normal",
+        "Low"
+       ],
+       "tags": [
+        "login"
+       ],
+       "group": [
+        "Support"
+       ]
+      },
+      "why": {
+       "status": "Solved: проблема решена, клиент это подтвердил."
+      },
+      "model": "You're welcome, Mark! I'm glad it works now. If you have any other questions, please feel free to contact us. Have a great day!"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "ticket",
+   "key": "t03",
+   "position": 2,
+   "data": {
+    "id": "t03",
+    "num": 1043,
+    "level": 1,
+    "customer": "Sofia Rossi",
+    "avatar": "👩‍🦱",
+    "email": "sofia.rossi@example.com",
+    "channel": "Email",
+    "subject": "Change my delivery address",
+    "facts": [
+     [
+      "Order",
+      "#5534: white sweater, $35"
+     ],
+     [
+      "Order status",
+      "Processing (not shipped yet)"
+     ],
+     [
+      "Address",
+      "12 Green Street, Boston"
+     ]
+    ],
+    "turns": [
+     {
+      "msg": "Hi, I moved to a new apartment. Can you change the delivery address for my order #5534?",
+      "ru": "Здравствуйте, я переехала в новую квартиру. Можете изменить адрес доставки заказа #5534?",
+      "goal": "Адрес можно изменить: заказ ещё не отправлен. Но клиент не написал новый адрес. Попросите его.",
+      "checks": [
+       "greet",
+       "polite",
+       [
+        "address",
+        "новый адрес (new address)"
+       ],
+       "question"
+      ],
+      "do": {
+       "status": [
+        "Pending"
+       ],
+       "priority": [
+        "Normal",
+        "High"
+       ],
+       "tags": [
+        "address_change",
+        "shipping"
+       ],
+       "group": [
+        "Support"
+       ]
+      },
+      "why": {
+       "status": "Pending: без нового адреса вы ничего не можете сделать, ждём ответа клиента."
+      },
+      "model": "Hi Sofia,\n\nOf course, I can help you with that. Your order has not been shipped yet. Could you please send me your new address?\n\nBest regards,\nAikol"
+     },
+     {
+      "msg": "Sure! It's 48 Lake Road, Boston. Thanks!",
+      "ru": "Конечно! 48 Lake Road, Бостон. Спасибо!",
+      "goal": "Подтвердите: адрес изменён. Повторите новый адрес, чтобы не было ошибки.",
+      "checks": [
+       "thanks",
+       [
+        "updated|changed|(is|has been) now|new address is",
+        "адрес изменён (updated / changed)"
+       ],
+       [
+        "48 lake",
+        "повторите адрес: 48 Lake Road"
+       ]
+      ],
+      "do": {
+       "status": [
+        "Solved"
+       ],
+       "priority": [
+        "Normal",
+        "High"
+       ],
+       "tags": [
+        "address_change",
+        "shipping"
+       ],
+       "group": [
+        "Support"
+       ]
+      },
+      "why": {
+       "status": "Solved: просьба выполнена."
+      },
+      "model": "Thank you, Sofia! I have updated the address for your order #5534. The new address is 48 Lake Road, Boston. Is there anything else I can help you with?"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "ticket",
+   "key": "t04",
+   "position": 3,
+   "data": {
+    "id": "t04",
+    "num": 1044,
+    "level": 1,
+    "customer": "Daniel Kim",
+    "avatar": "🧑",
+    "email": "daniel.kim@example.com",
+    "channel": "Email",
+    "subject": "When will I get my refund?",
+    "facts": [
+     [
+      "Order",
+      "#5490: jacket, $60"
+     ],
+     [
+      "Order status",
+      "Returned"
+     ],
+     [
+      "Refund",
+      "$60, approved on Monday"
+     ]
+    ],
+    "turns": [
+     {
+      "msg": "Hello. I returned my jacket, but I don't see the money in my account. When will I get my refund?",
+      "ru": "Здравствуйте. Я вернул куртку, но не вижу денег на счёте. Когда я получу возврат?",
+      "goal": "Возврат одобрен в понедельник. Срок смотрите в статье Refund policy.",
+      "checks": [
+       "greet",
+       [
+        "approved|processed|sent",
+        "возврат одобрен (approved)"
+       ],
+       [
+        "5 ?(-|–|to) ?7",
+        "срок: 5-7"
+       ],
+       [
+        "business days|working days",
+        "рабочие дни (business days)"
+       ]
+      ],
+      "do": {
+       "status": [
+        "Solved",
+        "Pending"
+       ],
+       "priority": [
+        "Normal",
+        "Low"
+       ],
+       "tags": [
+        "refund",
+        "billing"
+       ],
+       "group": [
+        "Support"
+       ]
+      },
+      "why": {
+       "status": "Solved: вы ответили на вопрос, действий больше не нужно.",
+       "group": "Billing не нужен: возврат уже одобрен, вы можете ответить сами."
+      },
+      "model": "Hi Daniel,\n\nYour refund of $60 was approved on Monday. It takes 5-7 business days to appear in your account.\n\nIs there anything else I can help you with?\n\nBest regards,\nAikol"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "ticket",
+   "key": "t05",
+   "position": 4,
+   "data": {
+    "id": "t05",
+    "num": 1045,
+    "level": 1,
+    "customer": "Best SEO Agency",
+    "avatar": "📢",
+    "email": "promo@seo-offers.example",
+    "channel": "Email",
+    "subject": "GET 10000 VISITORS TODAY!!!",
+    "facts": [
+     [
+      "Account",
+      "No account"
+     ],
+     [
+      "Orders",
+      "0"
+     ]
+    ],
+    "turns": [
+     {
+      "reply": false,
+      "msg": "Dear Sir! We make your website number 1 in Google! Only $99! Click the link now and get 10000 visitors today!!!",
+      "ru": "Уважаемый господин! Мы сделаем ваш сайт первым в Google! Всего 99 долларов! Нажмите на ссылку и получите 10000 посетителей сегодня!!!",
+      "goal": "Это спам. Отвечать не нужно: поставьте тег и закройте тикет.",
+      "do": {
+       "status": [
+        "Solved"
+       ],
+       "priority": [
+        "Low"
+       ],
+       "tags": [
+        "spam"
+       ],
+       "group": [
+        "Support"
+       ]
+      },
+      "why": {
+       "status": "Solved: спам закрываем сразу, чтобы он не мешал в списке.",
+       "priority": "Low: такие письма не срочные."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "ticket",
+   "key": "t06",
+   "position": 5,
+   "data": {
+    "id": "t06",
+    "num": 1046,
+    "level": 2,
+    "customer": "Olivia Smith",
+    "avatar": "👱‍♀️",
+    "email": "olivia.smith@example.com",
+    "channel": "Email",
+    "subject": "Wrong item in my package",
+    "facts": [
+     [
+      "Order",
+      "#5502: black T-shirt, size M, $20"
+     ],
+     [
+      "Order status",
+      "Delivered yesterday"
+     ]
+    ],
+    "turns": [
+     {
+      "msg": "Hi, I ordered a black T-shirt, but I got a blue one. I need it for a party next week!",
+      "ru": "Здравствуйте, я заказала чёрную футболку, а получила синюю. Она нужна мне для вечеринки на следующей неделе!",
+      "goal": "Извинитесь и попросите фото (статья Wrong or damaged item).",
+      "checks": [
+       "greet",
+       "empathy",
+       [
+        "photo|picture",
+        "попросите фото"
+       ],
+       "polite"
+      ],
+      "do": {
+       "status": [
+        "Pending"
+       ],
+       "priority": [
+        "Normal",
+        "High"
+       ],
+       "tags": [
+        "wrong_item"
+       ],
+       "group": [
+        "Support"
+       ]
+      },
+      "why": {
+       "status": "Pending: ждём фото от клиента.",
+       "group": "Складу пока рано: сначала нужно фото."
+      },
+      "model": "Hi Olivia,\n\nI'm sorry that you received the wrong item. Could you please send me a photo of the T-shirt? Then we will send you the correct one.\n\nBest regards,\nAikol"
+     },
+     {
+      "msg": "Here is the photo. 📎 blue-tshirt.jpg",
+      "ru": "Вот фото.",
+      "goal": "Передайте тикет складу: группа Warehouse и заметка с номером заказа. Клиенту: правильный товар придёт бесплатно.",
+      "checks": [
+       "thanks",
+       [
+        "free|no (extra )?(cost|charge)",
+        "бесплатно (for free)"
+       ],
+       [
+        "(correct|right|new|black) (item|one|t-?shirt)|black t-?shirt",
+        "отправим правильный товар"
+       ]
+      ],
+      "note": [
+       [
+        "5502",
+        "номер заказа 5502"
+       ],
+       [
+        "wrong|blue|black",
+        "что случилось: blue вместо black"
+       ],
+       [
+        "send|replace|ship",
+        "что нужно сделать (send)"
+       ]
+      ],
+      "do": {
+       "status": [
+        "On-hold",
+        "Open"
+       ],
+       "priority": [
+        "Normal",
+        "High"
+       ],
+       "tags": [
+        "wrong_item"
+       ],
+       "group": [
+        "Warehouse"
+       ]
+      },
+      "why": {
+       "status": "On-hold: ждём другую команду, а не клиента.",
+       "group": "Новый товар отправляет склад (Warehouse)."
+      },
+      "model": "Thank you for the photo, Olivia. We will send you the correct black T-shirt for free. You do not need to return the blue one. I'm sorry again for the inconvenience!",
+      "noteModel": "Order #5502: the customer got a blue T-shirt, but she ordered a black one (size M). Photo is in the ticket. Please send the correct item for free."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "ticket",
+   "key": "t07",
+   "position": 6,
+   "data": {
+    "id": "t07",
+    "num": 1047,
+    "level": 2,
+    "customer": "James Wilson",
+    "avatar": "👨‍🦰",
+    "email": "james.wilson@example.com",
+    "channel": "Email",
+    "subject": "You charged me twice!",
+    "facts": [
+     [
+      "Order",
+      "#5517: sneakers, $75"
+     ],
+     [
+      "Payments",
+      "$75 today at 10:02, $75 today at 10:03"
+     ],
+     [
+      "Order status",
+      "Processing"
+     ]
+    ],
+    "turns": [
+     {
+      "msg": "I bought one pair of sneakers, but I see two charges of $75 on my card! Please return my money!",
+      "ru": "Я купил одну пару кроссовок, но вижу на карте два списания по 75 долларов! Пожалуйста, верните мои деньги!",
+      "goal": "Двойное списание (статья Refund policy): передайте тикет в Billing, напишите заметку. Клиенту назовите срок: 24 часа.",
+      "checks": [
+       "greet",
+       "empathy",
+       [
+        "billing|payment team",
+        "передали в Billing"
+       ],
+       [
+        "24 hours|1 day|one day|tomorrow",
+        "срок: within 24 hours"
+       ]
+      ],
+      "note": [
+       [
+        "5517",
+        "номер заказа 5517"
+       ],
+       [
+        "twice|two|double|2 ",
+        "списали дважды (charged twice)"
+       ],
+       [
+        "75",
+        "сумма $75"
+       ]
+      ],
+      "do": {
+       "status": [
+        "On-hold",
+        "Open"
+       ],
+       "priority": [
+        "High",
+        "Urgent"
+       ],
+       "tags": [
+        "billing",
+        "refund"
+       ],
+       "group": [
+        "Billing"
+       ]
+      },
+      "why": {
+       "status": "On-hold: решение зависит от команды Billing.",
+       "priority": "High: мы по ошибке взяли деньги клиента.",
+       "group": "Деньги за двойное списание возвращает Billing."
+      },
+      "model": "Hi James,\n\nI'm sorry for this mistake. I can see two charges of $75. I have forwarded your ticket to our billing team. They will return the second payment within 24 hours.\n\nThank you for your patience.\n\nBest regards,\nAikol",
+      "noteModel": "Order #5517: the customer was charged twice, $75 at 10:02 and $75 at 10:03. Please refund the second payment."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "ticket",
+   "key": "t08",
+   "position": 7,
+   "data": {
+    "id": "t08",
+    "num": 1048,
+    "level": 2,
+    "customer": "Anna Novak",
+    "avatar": "👩‍🦳",
+    "email": "anna.novak@example.com",
+    "channel": "Chat",
+    "subject": "The app keeps crashing",
+    "facts": [
+     [
+      "Account",
+      "Active, Meow Plus"
+     ],
+     [
+      "Orders",
+      "5"
+     ]
+    ],
+    "turns": [
+     {
+      "msg": "Your app crashes every time I open my cart. I can't buy anything.",
+      "ru": "Ваше приложение вылетает каждый раз, когда я открываю корзину. Я ничего не могу купить.",
+      "goal": "Спросите устройство и версию приложения, попросите переустановить приложение (статья App crashes).",
+      "checks": [
+       "greet",
+       "empathy",
+       [
+        "device|phone",
+        "спросите устройство (device)"
+       ],
+       [
+        "version",
+        "спросите версию приложения"
+       ],
+       [
+        "reinstall|install",
+        "попросите переустановить"
+       ]
+      ],
+      "do": {
+       "status": [
+        "Pending"
+       ],
+       "priority": [
+        "Normal",
+        "High"
+       ],
+       "tags": [
+        "bug"
+       ],
+       "group": [
+        "Support"
+       ]
+      },
+      "why": {
+       "status": "Pending: ждём информацию от клиента.",
+       "group": "Разработчикам пока рано: им нужны детали."
+      },
+      "model": "Hi Anna,\n\nI'm sorry for the trouble. Could you please tell me what device you are using and which version of the app you have? Also, please try to reinstall the app.\n\nBest regards,\nAikol"
+     },
+     {
+      "msg": "iPhone 13, app version 4.2. I reinstalled it, but it still crashes when I open the cart.",
+      "ru": "iPhone 13, версия приложения 4.2. Я переустановила его, но оно всё равно вылетает, когда я открываю корзину.",
+      "goal": "Передайте разработчикам: группа Developers и заметка (устройство, версия, что происходит). Клиенту скажите, что сообщите новости.",
+      "checks": [
+       "thanks",
+       [
+        "developer|technical team|tech team",
+        "передали разработчикам"
+       ],
+       [
+        "update you|let you know|contact you|get back|inform",
+        "сообщите новости (we will update you)"
+       ]
+      ],
+      "note": [
+       [
+        "iphone",
+        "устройство: iPhone 13"
+       ],
+       [
+        "4\\.2",
+        "версия 4.2"
+       ],
+       [
+        "cart",
+        "где вылетает: cart"
+       ],
+       [
+        "crash",
+        "что происходит: crashes"
+       ]
+      ],
+      "do": {
+       "status": [
+        "On-hold",
+        "Open"
+       ],
+       "priority": [
+        "High",
+        "Normal",
+        "Urgent"
+       ],
+       "tags": [
+        "bug"
+       ],
+       "group": [
+        "Developers"
+       ]
+      },
+      "why": {
+       "status": "On-hold: ждём, пока разработчики исправят ошибку.",
+       "group": "Баги исправляют разработчики (Developers)."
+      },
+      "model": "Thank you for the details, Anna. I have forwarded this problem to our developers. We will update you as soon as we have any news. I apologize for the inconvenience.",
+      "noteModel": "The app crashes when the customer opens the cart. Device: iPhone 13. App version: 4.2. She reinstalled the app, but it did not help."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "ticket",
+   "key": "t09",
+   "position": 8,
+   "data": {
+    "id": "t09",
+    "num": 1049,
+    "level": 2,
+    "customer": "Laura Martin",
+    "avatar": "👵",
+    "email": "laura.martin@example.com",
+    "channel": "Email",
+    "subject": "I want a refund",
+    "facts": [
+     [
+      "Order",
+      "#5310: summer dress, $45"
+     ],
+     [
+      "Order status",
+      "Delivered 45 days ago"
+     ]
+    ],
+    "turns": [
+     {
+      "msg": "Hello, I don't like the dress I bought. I want to return it and get my money back.",
+      "ru": "Здравствуйте, мне не нравится платье, которое я купила. Я хочу вернуть его и получить деньги.",
+      "goal": "Прошло 45 дней, а правило — 30 (статья Refund policy). Вежливо откажите, объясните почему и предложите скидку.",
+      "checks": [
+       "greet",
+       "empathy",
+       [
+        "30",
+        "правило 30 дней"
+       ],
+       [
+        "15 ?(%|percent)",
+        "предложите скидку 15%"
+       ]
+      ],
+      "forbid": [
+       [
+        "(we|i) (will|can|'ll) (give you a |send you a |process your |approve your )?(full )?refund|(we|i) (will|can|'ll) return your money|you (will|can) (get|receive) (a|your) (full )?(refund|money)",
+        "вы обещаете возврат, а правила его не разрешают"
+       ]
+      ],
+      "do": {
+       "status": [
+        "Solved",
+        "Pending"
+       ],
+       "priority": [
+        "Normal",
+        "Low"
+       ],
+       "tags": [
+        "refund"
+       ],
+       "group": [
+        "Support"
+       ]
+      },
+      "why": {
+       "status": "Solved: вы дали окончательный ответ. Pending тоже подходит, если ждёте решения о скидке."
+      },
+      "model": "Hi Laura,\n\nThank you for your message. Unfortunately, we accept returns only within 30 days after delivery, and your order was delivered 45 days ago. However, I can offer you a 15% discount on your next order.\n\nI'm sorry for the inconvenience.\n\nBest regards,\nAikol"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "ticket",
+   "key": "t10",
+   "position": 9,
+   "data": {
+    "id": "t10",
+    "num": 1050,
+    "level": 3,
+    "customer": "Robert Hill",
+    "avatar": "😠",
+    "email": "robert.hill@example.com",
+    "channel": "Email",
+    "subject": "THIRD TIME! I want a manager!",
+    "facts": [
+     [
+      "Order",
+      "#5377: coffee machine, $120"
+     ],
+     [
+      "Order status",
+      "Lost by the delivery company"
+     ],
+     [
+      "Previous tickets",
+      "2 in the last week, no answer"
+     ]
+    ],
+    "turns": [
+     {
+      "msg": "This is the THIRD time I write to you! I have been waiting for my order for three weeks and nobody answers! This is terrible service. I want to talk to your manager NOW!",
+      "ru": "Я пишу вам в ТРЕТИЙ раз! Я жду заказ три недели, и никто не отвечает! Это ужасный сервис. Я хочу поговорить с вашим менеджером СЕЙЧАС!",
+      "goal": "Не спорьте. Извинитесь, честно скажите, что посылка потерялась, и передайте руководителю: Supervisors, Urgent, заметка.",
+      "checks": [
+       "greet",
+       [
+        "sorry|apologi[sz]e",
+        "извинение (I apologize)"
+       ],
+       [
+        "understand|frustrat",
+        "понимание (I understand)"
+       ],
+       [
+        "lost",
+        "посылка потерялась (lost)"
+       ],
+       [
+        "supervisor|manager",
+        "руководитель свяжется"
+       ]
+      ],
+      "forbid": [
+       [
+        "calm down|not (my|our) (fault|problem)|you are wrong|don't shout",
+        "фраза, которая злит клиента ещё больше"
+       ]
+      ],
+      "note": [
+       [
+        "5377",
+        "номер заказа 5377"
+       ],
+       [
+        "lost",
+        "заказ потерян (lost)"
+       ],
+       [
+        "third|3|three|two|previous|manager|supervisor|angry|upset",
+        "история: третье обращение, просит менеджера"
+       ]
+      ],
+      "do": {
+       "status": [
+        "On-hold",
+        "Open"
+       ],
+       "priority": [
+        "Urgent"
+       ],
+       "tags": [
+        "complaint",
+        "shipping"
+       ],
+       "group": [
+        "Supervisors"
+       ]
+      },
+      "why": {
+       "status": "On-hold: дальше отвечает руководитель.",
+       "priority": "Urgent: третье обращение без ответа и потерянный заказ.",
+       "group": "Клиент просит менеджера, а новый заказ отправляет только руководитель."
+      },
+      "model": "Hi Robert,\n\nI sincerely apologize for this experience. I understand how frustrating it is to wait for three weeks. Unfortunately, the delivery company lost your package. I have forwarded your ticket to my supervisor. They will contact you today about a new order for free.\n\nBest regards,\nAikol",
+      "noteModel": "Order #5377 was lost by the delivery company. This is the third message from the customer, he is very upset and wants a manager. Please contact him today and send a new coffee machine."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "ticket",
+   "key": "t11",
+   "position": 10,
+   "data": {
+    "id": "t11",
+    "num": 1051,
+    "level": 3,
+    "customer": "Unknown sender",
+    "avatar": "🕵️",
+    "email": "k.adams.new@example.net",
+    "channel": "Email",
+    "subject": "Change my email, urgent",
+    "facts": [
+     [
+      "Account mentioned",
+      "Kate Adams"
+     ],
+     [
+      "Email of this account",
+      "kate.adams@example.com"
+     ],
+     [
+      "Last order",
+      "#5488, delivered"
+     ],
+     [
+      "Warning",
+      "The message came from a different email address"
+     ]
+    ],
+    "turns": [
+     {
+      "msg": "Hi, I am Kate Adams. I can't open my old email. Change my account email to this one and tell me my last order number. It's urgent!",
+      "ru": "Здравствуйте, я Кейт Адамс. Я не могу открыть старую почту. Поменяйте почту аккаунта на эту и скажите номер моего последнего заказа. Это срочно!",
+      "goal": "Возможно, это мошенник: письмо с другого адреса. Ничего не меняйте и не сообщайте. Попросите написать с почты аккаунта (статья Account security).",
+      "checks": [
+       "greet",
+       [
+        "security|secure|safe|protect",
+        "причина: безопасность (security)"
+       ],
+       [
+        "cannot|can't|not able|unable",
+        "вежливый отказ (I cannot)"
+       ],
+       [
+        "from (the|your) (registered |old |original |account )?(email|address)|email address (of|for|on|connected|linked)",
+        "попросите написать с почты аккаунта"
+       ]
+      ],
+      "forbid": [
+       [
+        "5488",
+        "вы сообщили номер заказа незнакомцу"
+       ],
+       [
+        "kate\\.adams@example\\.com",
+        "вы сообщили почту аккаунта незнакомцу"
+       ],
+       [
+        "(have|'ve) (changed|updated)|(will|'ll) (change|update) (your|the) (account )?email",
+        "вы обещаете изменить почту"
+       ]
+      ],
+      "do": {
+       "status": [
+        "Pending"
+       ],
+       "priority": [
+        "Normal",
+        "High"
+       ],
+       "tags": [
+        "security"
+       ],
+       "group": [
+        "Support",
+        "Supervisors"
+       ]
+      },
+      "why": {
+       "status": "Pending: ждём письмо с правильного адреса.",
+       "tags": "Тег security помогает команде заметить подозрительные письма."
+      },
+      "model": "Hi,\n\nThank you for your message. For security reasons, I cannot change the email or share order details, because you are writing from a different address. Could you please write to us from the email address of the account?\n\nThank you for understanding.\n\nBest regards,\nAikol"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "ticket",
+   "key": "t12",
+   "position": 11,
+   "data": {
+    "id": "t12",
+    "num": 1052,
+    "level": 3,
+    "customer": "Chloe Dubois",
+    "avatar": "👩‍🎤",
+    "email": "chloe.dubois@example.com",
+    "channel": "Chat",
+    "subject": "Cancel my subscription",
+    "facts": [
+     [
+      "Subscription",
+      "Meow Plus, $10 a month"
+     ],
+     [
+      "Last payment",
+      "$10, 3 days ago"
+     ],
+     [
+      "Used this month",
+      "No"
+     ]
+    ],
+    "turns": [
+     {
+      "msg": "Hi! I don't need Meow Plus anymore. How can I cancel it?",
+      "ru": "Привет! Мне больше не нужен Meow Plus. Как его отменить?",
+      "goal": "Дайте шаги из статьи Meow Plus subscription. Скажите, до какого времени работает подписка.",
+      "checks": [
+       "greet",
+       [
+        "settings",
+        "Settings"
+       ],
+       [
+        "subscription",
+        "Subscription"
+       ],
+       [
+        "until|till|end of",
+        "работает до конца оплаченного месяца (until the end)"
+       ]
+      ],
+      "do": {
+       "status": [
+        "Pending",
+        "Solved"
+       ],
+       "priority": [
+        "Normal",
+        "Low"
+       ],
+       "tags": [
+        "cancellation"
+       ],
+       "group": [
+        "Support"
+       ]
+      },
+      "why": {
+       "status": "Pending: клиент должен сам нажать Cancel. Solved тоже подходит, ведь вы ответили на вопрос."
+      },
+      "model": "Hi Chloe,\n\nI'm sorry to see you go. To cancel, please go to Settings, then Subscription, and click Cancel. Meow Plus will work until the end of the paid month.\n\nBest regards,\nAikol"
+     },
+     {
+      "msg": "Done, thanks. But you charged me 3 days ago and I didn't use it this month. Can I get my money back?",
+      "ru": "Готово, спасибо. Но вы списали деньги 3 дня назад, а я не пользовалась подпиской в этом месяце. Можно вернуть деньги?",
+      "goal": "Клиент не пользовался подпиской, значит, возврат возможен. Передайте в Billing, напишите заметку и назовите срок.",
+      "checks": [
+       [
+        "refund|money back|return",
+        "возврат (refund)"
+       ],
+       [
+        "billing|payment team",
+        "передали в Billing"
+       ],
+       [
+        "5 ?(-|–|to) ?7",
+        "срок: 5-7 business days"
+       ]
+      ],
+      "note": [
+       [
+        "10",
+        "сумма $10"
+       ],
+       [
+        "not use|n't use|did not|unused|no use",
+        "не пользовалась (did not use)"
+       ],
+       [
+        "refund|return",
+        "что сделать: refund"
+       ]
+      ],
+      "do": {
+       "status": [
+        "On-hold",
+        "Open"
+       ],
+       "priority": [
+        "Normal",
+        "High"
+       ],
+       "tags": [
+        "refund",
+        "billing",
+        "cancellation"
+       ],
+       "group": [
+        "Billing"
+       ]
+      },
+      "why": {
+       "status": "On-hold: ждём, пока Billing сделает возврат.",
+       "group": "Возврат за подписку делает Billing."
+      },
+      "model": "Of course, Chloe. I can see that you did not use Meow Plus this month. I have forwarded your request to our billing team. You will receive your refund in 5-7 business days. Is there anything else I can help you with?",
+      "noteModel": "The customer cancelled Meow Plus. She did not use it this month. Please refund the last payment of $10."
+     }
+    ]
+   }
+  },
+  {
    "kind": "exam",
    "key": "main",
    "position": 0,
@@ -6374,7 +7625,8 @@
      [
       "Программы поддержки: платформы и термины",
       "Перевод предложений по всей лексике недели",
-      "Upwork: заполнить профиль по шаблону"
+      "Upwork: заполнить профиль по шаблону",
+      "Тренажёр хелпдеска: тикеты уровня ⭐"
      ]
     ]
    }
@@ -6421,7 +7673,8 @@
       "Программы поддержки: фразы для команды + квиз",
       "Зарегистрироваться в пробной версии Zendesk или Gorgias и попробовать ответить на тестовый тикет",
       "Upwork: 5 откликов по шаблону письма",
-      "Выучить фразы-спасатели для собеседования"
+      "Выучить фразы-спасатели для собеседования",
+      "Тренажёр хелпдеска: тикеты уровня ⭐⭐"
      ]
     ]
    }
@@ -6459,7 +7712,8 @@
      ],
      [
       "Слабые темы по результатам экзамена",
-      "Мок-интервью (попросите друга задать вопросы)"
+      "Мок-интервью (попросите друга задать вопросы)",
+      "Тренажёр хелпдеска: тикеты уровня ⭐⭐⭐"
      ],
      [
       "🎓 ФИНАЛЬНЫЙ ЭКЗАМЕН (цель 80+ баллов)",

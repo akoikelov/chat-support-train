@@ -8,7 +8,7 @@ const run = f => vm.runInContext(fs.readFileSync(path.join(dir, f), "utf8"), ctx
 // GRAMMAR is used as a global by data-chunks.js
 ["data-vocab.js", "data-sentences.js", "data-grammar.js"].forEach(run);
 ctx.GRAMMAR = ctx.window.GRAMMAR;
-["data-chunks.js", "data-interview.js", "data-roleplay.js", "data-exam.js", "data-tools.js", "data-feed.js"].forEach(run);
+["data-chunks.js", "data-interview.js", "data-roleplay.js", "data-helpdesk.js", "data-exam.js", "data-tools.js", "data-feed.js"].forEach(run);
 const W = ctx.window, items = [];
 const add = (kind, key, data, position) => items.push({ kind, key: String(key).toLowerCase(), position, data: JSON.parse(JSON.stringify(data)) });
 const pad = i => String(i + 1).padStart(2, "0");
@@ -24,6 +24,8 @@ W.INTERVIEW.forEach((q, i) => add("interview", "q" + pad(i), q, i));
 add("survival", "main", { items: W.SURVIVAL }, 0);
 add("upwork", "main", W.UPWORK, 0);
 W.ROLEPLAYS.forEach((r, i) => add("roleplay", r.id, r, i));
+add("helpdesk", "main", W.HELPDESK, 0);
+W.TICKETS.forEach((t, i) => add("ticket", t.id, t, i));
 add("exam", "main", W.EXAM, 0);
 W.PLAN.forEach((w, i) => add("plan", "week" + w.week, w, i));
 add("tools", "main", W.TOOLS, 0);

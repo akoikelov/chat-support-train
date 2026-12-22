@@ -2,11 +2,13 @@
    version. Content arrives as globals (window.VOCAB, ...) set by bridge.ts;
    progress lives in the shared Store and is synced to the server by account.ts. */
 /* eslint-disable */
+import { createHelpdesk } from './helpdesk.js'
+
 export function createTrainer({ store, track, wordArt, checkTranslation, model }) {
 const T = (name, props) => { try { track(name, props || {}); } catch (e) { /* ignore */ } };
 
 // ---------- Хранилище ----------
-const DEF = { known: {}, again: {}, vocabQuiz: {}, sentences: {}, sentRound: {}, grammar: {}, phrasePractice: {}, interview: {}, roleplay: {}, typing: [], exams: [], plan: {}, startDate: null, rate: 0.85 };
+const DEF = { known: {}, again: {}, vocabQuiz: {}, sentences: {}, sentRound: {}, grammar: {}, phrasePractice: {}, interview: {}, roleplay: {}, helpdesk: {}, desk: {}, typing: [], exams: [], plan: {}, startDate: null, rate: 0.85 };
 let S = store.data;
 function ensure() { S = store.data; for (const k in DEF) if (S[k] === undefined) S[k] = JSON.parse(JSON.stringify(DEF[k])); }
 function save() { store.save(); }
@@ -106,7 +108,8 @@ function similarity(a, b) {
 }
 
 // ---------- Маршрутизация ----------
-const routes = { plan, feed, vocab, phrases, grammar, tools, roleplay, interview, typing, upwork, exam };
+const helpdesk = createHelpdesk({ getApp: () => $app, getS: () => S, save, T, esc, pct, grade, bar, spk, evaluate, hasCyr, words });
+const routes = { helpdesk, plan, feed, vocab, phrases, grammar, tools, roleplay, interview, typing, upwork, exam };
 function router() {
   if (!$app || !$app.isConnected) return;
   ensure();
@@ -380,6 +383,7 @@ function tools(p) {
   let body = "";
   if (mode === "platforms") {
     body = `<div class="info">Не нужно знать все программы. Достаточно понимать, как устроен <b>хелпдеск</b> (тикеты, готовые ответы, статусы, заметки) — дальше они все похожи. Начните с <b>Zendesk</b>, <b>Intercom</b> и <b>Gorgias + Shopify</b>: они чаще всего встречаются в вакансиях на Upwork.</div>
+    <a class="btn primary" style="margin-bottom:12px" href="#/helpdesk">🎫 Попробовать в тренажёре хелпдеска</a>
     ${T.platforms.map(g => `<h2>${esc(g.group)}</h2>${g.items.map(t => `<div class="card"><div class="row"><h3 style="flex:1;margin:0">${esc(t.name)}</h3>${t.url ? `<a class="btn small" href="${t.url}" target="_blank" rel="noopener">Сайт ↗</a>` : ""}</div>
       <p style="margin:8px 0 4px">${esc(t.what)}</p><p class="ru" style="margin:0 0 8px">👥 ${esc(t.who)}</p>
       <div class="row" style="margin-bottom:8px">${t.terms.map(x => `<span class="tag">${esc(x)}</span>`).join("")}</div>
