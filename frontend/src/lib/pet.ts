@@ -150,7 +150,7 @@ const OOPS: [string, string][] = [["It's okay! Let's try again together!", 'Ни
 // ---------- Events from the trainer ----------
 /** Exercises that end with a result: event name -> [what was finished, which daily goal it feeds]. */
 const LESSONS: Record<string, [string, QuestId | null]> = {
-  'vocab.quiz': ['Квиз по словам пройден', null], 'phrases.practice': ['Тренировка фраз закончена', null],
+  'vocab.quiz': ['Круг перевода пройден', null], 'phrases.practice': ['Тренировка фраз закончена', null],
   'grammar.check': ['Тема по грамматике пройдена', 'grammar'], 'tools.quiz': ['Квиз по программам пройден', null],
   'roleplay.finish': ['Чат с клиентом завершён', 'speak'], 'interview.mock': ['Мок-интервью пройдено', 'speak'],
   'exam.finish': ['Экзамен сдан', null],

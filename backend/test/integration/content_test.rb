@@ -35,6 +35,17 @@ class ContentTest < ActionDispatch::IntegrationTest
     assert_response :no_content
   end
 
+  test "every seed word has at least three sentences to translate" do
+    items = JSON.parse(File.read(Rails.root.join("db/content/content.json")))["items"].select { |i| i["kind"] == "vocab" }
+    items.each do |topic|
+      topic["data"]["words"].each do |word, *|
+        list = topic["data"].dig("sentences", word) || []
+        assert_operator list.size, :>=, 3, word
+        assert list.all? { |s| s["ru"].present? && s["en"].present? }, word
+      end
+    end
+  end
+
   test "seed content is valid" do
     items = JSON.parse(File.read(Rails.root.join("db/content/content.json")))["items"]
     items.each do |it|

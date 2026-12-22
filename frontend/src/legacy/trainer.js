@@ -2,11 +2,11 @@
    version. Content arrives as globals (window.VOCAB, ...) set by bridge.ts;
    progress lives in the shared Store and is synced to the server by account.ts. */
 /* eslint-disable */
-export function createTrainer({ store, track, wordArt }) {
+export function createTrainer({ store, track, wordArt, checkTranslation, model }) {
 const T = (name, props) => { try { track(name, props || {}); } catch (e) { /* ignore */ } };
 
 // ---------- Хранилище ----------
-const DEF = { known: {}, again: {}, vocabQuiz: {}, grammar: {}, phrasePractice: {}, interview: {}, roleplay: {}, typing: [], exams: [], plan: {}, startDate: null, rate: 0.85 };
+const DEF = { known: {}, again: {}, vocabQuiz: {}, sentences: {}, sentRound: {}, grammar: {}, phrasePractice: {}, interview: {}, roleplay: {}, typing: [], exams: [], plan: {}, startDate: null, rate: 0.85 };
 let S = store.data;
 function ensure() { S = store.data; for (const k in DEF) if (S[k] === undefined) S[k] = JSON.parse(JSON.stringify(DEF[k])); }
 function save() { store.save(); }
@@ -174,20 +174,21 @@ function plan() {
 // ================= ЛЕКСИКА =================
 function vocab(p) {
   if (p[0]) return vocabTopic(p[0], p[1] || "cards");
-  $app.innerHTML = `<h1>📚 Лексика</h1><p class="sub">120 самых нужных слов и выражений для чат-поддержки, 8 тем. Режимы: карточки, список, квиз.</p>
+  $app.innerHTML = `<h1>📚 Лексика</h1><p class="sub">120 самых нужных слов и выражений для чат-поддержки, 8 тем. Сначала карточки, потом перевод предложений с правками.</p>
   <div class="grid">${VOCAB.map(t => { const k = t.words.filter(w => S.known[w[0]]).length; const q = S.vocabQuiz[t.id];
-    return tile(`#/vocab/${t.id}`, t.icon, t.title, `${k}/${t.words.length} выучено${q !== undefined ? ` · квиз: ${q}%` : ""}`, pct(k, t.words.length)); }).join("")}</div>`;
+    return tile(`#/vocab/${t.id}`, t.icon, t.title, `${k}/${t.words.length} выучено${q !== undefined ? ` · перевод: ${q}%` : ""}`, pct(k, t.words.length)); }).join("")}</div>`;
 }
 let fc = { topic: null, order: [], i: 0 };
 function vocabTopic(id, mode) {
+  if (mode === "quiz") mode = "write"; // old links
   const t = VOCAB.find(x => x.id === id); if (!t) return vocab([]);
-  const tabs = `<div class="tabs">${[["cards", "🃏 Карточки"], ["list", "📋 Список"], ["quiz", "✅ Квиз"]].map(([m, l]) => `<a class="btn ${mode === m ? "on" : ""}" href="#/vocab/${id}/${m}">${l}</a>`).join("")}</div>`;
+  const tabs = `<div class="tabs">${[["cards", "🃏 Карточки"], ["list", "📋 Список"], ["write", "✍️ Перевод"]].map(([m, l]) => `<a class="btn ${mode === m ? "on" : ""}" href="#/vocab/${id}/${m}">${l}</a>`).join("")}</div>`;
   const head = `<a class="back" href="#/vocab">← Все темы</a><h1>${t.icon} ${t.title}</h1>${tabs}`;
   if (mode === "list") {
     $app.innerHTML = head + `<div class="card">${t.words.map(w => `<div class="list-item">${spk(w[0])}<div style="flex:1"><span class="en">${esc(w[0])}</span> — ${esc(w[1])}<div class="ru">${esc(w[2])}</div></div>${S.known[w[0]] ? '<span class="tag ok">знаю</span>' : ""}</div>`).join("")}</div>`;
     return;
   }
-  if (mode === "quiz") return vocabQuiz(t, head);
+  if (mode === "write") return sentenceRound(t, head);
   // карточки: сначала невыученные
   if (fc.topic !== id) { fc = { topic: id, order: shuffle(t.words.filter(w => !S.known[w[0]])).concat(shuffle(t.words.filter(w => S.known[w[0]]))), i: 0 }; }
   const w = fc.order[fc.i];
@@ -209,31 +210,85 @@ window.fcMark = known => {
   if (known) { S.known[w[0]] = true; delete S.again[w[0]]; T("pet.word", { w: w[0] }); } else { delete S.known[w[0]]; S.again[w[0]] = true; }
   save(); fc.i = (fc.i + 1) % fc.order.length; router();
 };
-function vocabQuiz(t, head) {
-  const W = allWords();
-  const qs = shuffle(t.words).slice(0, 10).map((w, i) => {
-    const enToRu = i % 2 === 0;
-    const wrong = shuffle(W.filter(x => x.en !== w[0])).slice(0, 3);
-    const opts = shuffle([{ v: enToRu ? w[1] : w[0], ok: true }].concat(wrong.map(x => ({ v: enToRu ? x.ru : x.en, ok: false }))));
-    return { q: enToRu ? `Как переводится «${w[0]}»?` : `Как по-английски «${w[1]}»?`, opts };
-  });
-  window._quiz = qs;
-  $app.innerHTML = head + `<div class="card" id="quiz">${qs.map((q, i) => `<div class="ex-q">${i + 1}. ${esc(q.q)}</div><div class="opts" data-q="${i}">${q.opts.map((o, j) => `<button class="opt" onclick="pick(this,${i},${j})">${esc(o.v)}</button>`).join("")}</div>`).join("")}
-  <div class="row" style="margin-top:16px"><button class="btn primary" onclick="finishVocabQuiz('${t.id}')">Проверить</button></div><div id="qres"></div></div>`;
+// Перевод предложений: круги по 10, пока в круге не будет 8 верных.
+const ROUND = 10, PASS = 8;
+let sFb = null; // разбор последнего ответа: { topic, text, r }
+const topicSentences = t => t.words.flatMap(w => ((t.sentences || {})[w[0]] || []).map((s, i) => ({ ...s, id: `${w[0]}#${i}`, word: w[0], tr: w[1] })));
+/** Сначала предложения с ошибкой, потом новые, потом уже верные. */
+function newRound(t, n) {
+  const all = topicSentences(t), st = x => S.sentences[x.id];
+  const list = [...shuffle(all.filter(x => st(x) === 0)), ...shuffle(all.filter(x => st(x) === undefined)), ...shuffle(all.filter(x => st(x) === 1))].slice(0, ROUND);
+  return S.sentRound[t.id] = { n, ids: shuffle(list).map(x => x.id), res: [] };
 }
-window.pick = (el, i, j) => { el.parentNode.querySelectorAll(".opt").forEach(o => o.classList.remove("sel")); el.classList.add("sel"); el.parentNode.dataset.sel = j; };
-window.finishVocabQuiz = id => {
-  let ok = 0;
-  window._quiz.forEach((q, i) => {
-    const box = document.querySelector(`.opts[data-q="${i}"]`), sel = box.dataset.sel;
-    box.querySelectorAll(".opt").forEach((o, j) => { if (q.opts[j].ok) o.classList.add("right"); else if (String(j) === sel) o.classList.add("wrong"); o.disabled = true; });
-    if (sel !== undefined && q.opts[sel].ok) ok++;
-  });
-  const p = pct(ok, window._quiz.length);
-  S.vocabQuiz[id] = Math.max(S.vocabQuiz[id] || 0, p); save(); T("vocab.quiz", { topic: id, score: p });
-  document.getElementById("qres").innerHTML = `<div class="${p >= 70 ? "good" : "badbox"}">Результат: <b>${ok} из ${window._quiz.length}</b> (${p}%). ${p >= 90 ? "Отлично! 🎉" : p >= 70 ? "Хорошо! Повторите ошибки." : "Повторите карточки и попробуйте снова."}</div>
-  <a class="btn" href="#/vocab/${id}/quiz" onclick="router();return false">Пройти ещё раз</a>`;
+function sentenceRound(t, head) {
+  const all = topicSentences(t), byId = Object.fromEntries(all.map(x => [x.id, x]));
+  if (!all.length) { $app.innerHTML = head + `<div class="info">Для этой темы пока нет предложений.</div>`; return; }
+  let r = S.sentRound[t.id];
+  if (!r || r.ids.some(id => !byId[id])) r = newRound(t, 1);
+  const size = r.ids.length, need = Math.min(PASS, Math.ceil(size * PASS / ROUND)), fb = sFb && sFb.topic === t.id ? sFb : null;
+  const learned = all.filter(x => S.sentences[x.id] === 1).length, ok = r.res.filter(Boolean).length;
+  const dots = `<div class="sdots" aria-label="Верно ${ok} из ${size}">${r.ids.map((x, i) => `<i class="${r.res[i] === undefined ? (i === r.res.length ? "now" : "") : r.res[i] ? "y" : "n"}">${r.res[i] === undefined ? "" : r.res[i] ? "✓" : "✗"}</i>`).join("")}</div>`;
+  const total = `<p class="center ru">Верно переведено в этой теме: ${learned} из ${all.length}</p>`;
+  if (r.res.length >= size && !fb) {
+    const passed = ok >= need, wrong = r.ids.filter((x, i) => !r.res[i]).map(id => byId[id]);
+    $app.innerHTML = head + `<div class="wordbox">${dots}<div class="card center"><div class="score-big" style="color:var(--${passed ? "ok" : "brand"})">${ok}<span style="font-size:24px;color:var(--muted)"> из ${size}</span></div>
+      <p style="margin-top:10px">${passed ? "Получилось! Круг пройден." : `Для зачёта нужно ${need}. Предложения с ошибками вернутся в следующем круге.`}</p>
+      <button class="btn primary block" id="snext" onclick="sentNewRound('${t.id}')">${passed ? "Следующие 10 предложений" : "Ещё один круг ♡"}</button></div>
+      ${wrong.length ? `<h2>Повторите перед новым кругом</h2><div class="card">${wrong.map(x => `<div class="list-item">${spk(model(x.en))}<div><div class="en">${esc(model(x.en))}</div><div class="ru">${esc(x.ru)}</div></div></div>`).join("")}</div>` : ""}${total}</div>`;
+    return;
+  }
+  const at = fb ? r.res.length - 1 : r.res.length, x = byId[r.ids[at]];
+  $app.innerHTML = head + `<div class="wordbox"><p class="center ru" style="margin:0 0 6px">Круг ${r.n}. Нужно ${need} верных из ${size}</p>${dots}
+  <div class="card"><div class="ru">Переведите на английский</div><div class="s-ru">${esc(x.ru)}</div>
+    ${fb ? sentFeedback(fb) : `<label class="hidden" for="sin">Ваш перевод</label><textarea id="sin" rows="2" lang="en" autocapitalize="sentences" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Напечатайте перевод"></textarea>
+    <div id="shint" class="ru hidden" style="margin-top:8px">Слово: <b>${esc(x.word)}</b> (${esc(x.tr)})</div>
+    <div class="row" style="margin-top:12px"><button class="btn primary" style="flex:1" onclick="sentCheck('${t.id}')">Проверить</button><button class="btn" onclick="document.getElementById('shint').classList.remove('hidden');document.getElementById('sin').focus()">Подсказка</button></div>`}
+  </div>${total}</div>`;
+  const ta = document.getElementById("sin");
+  if (ta) { ta.focus({ preventScroll: true }); ta.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); sentCheck(t.id); } }); }
+  const nb = document.getElementById("snext"); if (nb) nb.focus({ preventScroll: true });
+}
+function sentFeedback(fb) {
+  const c = fb.r, ok = c.ok || fb.forced;
+  const marks = { ok: p => esc(p.text), typo: p => `<del>${esc(p.text)}</del> <ins>${esc(p.fix)}</ins>`, bad: p => `<del>${esc(p.text)}</del>${p.fix ? ` <ins>${esc(p.fix)}</ins>` : ""}`, extra: p => `<del>${esc(p.text)}</del>`, miss: p => `<ins>${esc(p.text)}</ins>` };
+  const fixed = c.parts.map(p => marks[p.t](p)).join(" ");
+  return `<div class="${ok ? "good" : "badbox"}"><b>${fb.forced ? "Засчитано" : c.perfect ? "Верно!" : c.ok ? "Верно, есть мелочь" : "Есть ошибки"}</b>
+    <div class="s-you">${esc(fb.text || "—")}</div>
+    ${c.perfect || !fb.text ? "" : `<div class="ru">Правки</div><div class="s-fix">${fixed}</div>`}</div>
+  ${c.why.length ? `<ul class="s-why">${c.why.map(w => `<li>${esc(w)}</li>`).join("")}</ul>` : ""}
+  <div class="row s-best">${spk(c.best)}<div><div class="ru">Правильный вариант</div><b>${esc(c.best)}</b></div></div>
+  <div class="row"><button class="btn primary" style="flex:1" id="snext" onclick="sentNext()">Дальше</button>${!ok && fb.text && !hasCyr(fb.text) ? `<button class="btn" onclick="sentForce()">Мой ответ тоже верный</button>` : ""}</div>`;
+}
+window.sentCheck = id => {
+  const t = VOCAB.find(x => x.id === id), r = S.sentRound[id], text = document.getElementById("sin").value.trim();
+  const x = topicSentences(t).find(s => s.id === r.ids[r.res.length]);
+  if (!text) { document.getElementById("shint").classList.remove("hidden"); return document.getElementById("sin").focus(); }
+  const c = checkTranslation(text, x.en, x.note);
+  r.res.push(c.ok ? 1 : 0); S.sentences[x.id] = c.ok ? 1 : 0; sFb = { topic: id, text, r: c, sid: x.id }; save();
+  T("vocab.sentence", { id: x.id, ok: c.ok }); T("pet.answer", { ok: c.ok });
+  router();
 };
+/** Проверка знает не все варианты перевода, поэтому ученик может засчитать свой. Такие ответы видны в аналитике. */
+window.sentForce = () => {
+  const r = S.sentRound[sFb.topic]; r.res[r.res.length - 1] = 1; S.sentences[sFb.sid] = 1; sFb.forced = true; save();
+  T("vocab.sentence_accept", { id: sFb.sid, text: sFb.text.slice(0, 300) }); router();
+};
+window.sentNext = () => {
+  const id = sFb.topic, r = S.sentRound[id], size = r.ids.length; sFb = null;
+  if (r.res.length >= size) {
+    const p = pct(r.res.filter(Boolean).length, size);
+    S.vocabQuiz[id] = Math.max(S.vocabQuiz[id] || 0, p); save();
+    T("vocab.round", { topic: id, round: r.n, score: p });
+    if (p >= PASS / ROUND * 100) T("vocab.quiz", { topic: id, score: p });
+  }
+  router();
+};
+window.sentNewRound = id => {
+  const t = VOCAB.find(x => x.id === id), r = S.sentRound[id];
+  const passed = r.res.filter(Boolean).length >= r.ids.length * PASS / ROUND;
+  newRound(t, passed ? 1 : r.n + 1); save(); router();
+};
+window.pick = (el, i, j) => { el.parentNode.querySelectorAll(".opt").forEach(o => o.classList.remove("sel")); el.classList.add("sel"); el.parentNode.dataset.sel = j; };
 
 // ================= ФРАЗЫ =================
 function phrases(p) {
@@ -604,7 +659,7 @@ function verdict(t) {
   return { emoji: "🔴", text: "Пока рано. Пройдите план ещё раз, особенно фразы и ролевые чаты.", color: "red" };
 }
 const ADVICE = {
-  vocab: "Повторите карточки в разделе «Лексика», особенно слова с пометкой «Повторить», и пройдите квизы.",
+  vocab: "Повторите карточки в разделе «Лексика», особенно слова с пометкой «Повторить», и переводите предложения, пока не будет 8 верных из 10.",
   grammar: "Повторите темы в разделе «Грамматика», где результат ниже 70%.",
   situations: "Перечитайте «Фразы для чата» — особенно разделы «Эмпатия», «Плохие новости» и «Передача специалисту».",
   writing: "Больше практикуйтесь в «Ролевых чатах» без подсказок. Помните структуру: приветствие → эмпатия → вопрос/решение → завершение.",

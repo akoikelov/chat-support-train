@@ -69,6 +69,12 @@ pre.tpl { background: #fff6f8; border-color: var(--line); border-radius: 16px; }
 .art { width: 100%; flex: 1; min-height: 0; border-radius: 20px; display: grid; place-items: center; font-size: 116px; line-height: 1; margin-bottom: 8px; background: radial-gradient(circle at 18% 22%, #fff 0 5px, transparent 6px), radial-gradient(circle at 82% 28%, #fff 0 4px, transparent 5px), radial-gradient(circle at 76% 80%, #fff 0 6px, transparent 7px), radial-gradient(circle at 50% 50%, #fff6f9 0 32%, transparent 60%), linear-gradient(135deg, #ffd3df, #f7c3dc 55%, #e3cdf5); }
 .word-acts { justify-content: center; margin: 18px 0 10px; } .word-acts .btn:not(.round) { flex: 1; min-height: 52px; } .btn.round { width: 52px; height: 52px; padding: 0; font-size: 20px; flex-shrink: 0; }
 
+/* sentence translation */
+.sdots { display: flex; justify-content: center; gap: 6px; margin-bottom: 14px; } .sdots i { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-style: normal; font-size: 14px; font-weight: 800; background: #ffdfe8; color: #fff; } .sdots .now { box-shadow: inset 0 0 0 2.5px var(--pink); background: #fff; } .sdots .y { background: var(--ok); } .sdots .n { background: #c86a6a; }
+.s-ru { font-size: 22px; font-weight: 800; line-height: 1.3; margin: 4px 0 14px; text-wrap: balance; }
+.s-you { margin: 4px 0 8px; } .s-fix { font-size: 18px; font-weight: 600; line-height: 1.6; } .s-fix del { color: var(--red); text-decoration-thickness: 2px; } .s-fix ins { color: #23704f; background: #d3f0e0; border-radius: 7px; padding: 1px 6px; text-decoration: none; font-weight: 800; }
+.s-why { margin: 0 0 14px; padding-left: 20px; } .s-why li { margin: 5px 0; } .s-best { flex-wrap: nowrap; margin-bottom: 16px; } .s-best b { font-size: 18px; }
+
 /* feed */
 .post { border-color: #fff; border-radius: 24px; box-shadow: var(--shadow); } .stories { border-color: var(--line); } .story .ring { background: linear-gradient(45deg, #ffc58f, #f27a9e, #c79af0); } .story.seen .ring { background: #f0d5dd; } .dots i { background: #f3c9d5; } .dots i.on { background: var(--brand); } .post-b .tags { color: var(--brand-dark); }
 .th-green { background: linear-gradient(135deg, #2c7a63, #3f957a); } .th-teal { background: linear-gradient(135deg, #2d7380, #438c98); } .th-blue { background: linear-gradient(135deg, #4d5fa8, #6b78bd); }

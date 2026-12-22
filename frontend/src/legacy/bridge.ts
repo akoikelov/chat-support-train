@@ -7,6 +7,7 @@ import { track } from '../lib/track'
 import { Account } from '../lib/account'
 import { petEvent } from '../lib/pet'
 import { wordArt } from '../lib/wordArt'
+import { checkTranslation, model } from '../lib/checkTranslation'
 // @ts-expect-error plain JS module without types
 import { createTrainer } from './trainer.js'
 
@@ -28,7 +29,7 @@ function report(name: string, props: Record<string, unknown> = {}) {
 
 export function installContent(c: Content) {
   Object.assign(window as any, personalize(c))
-  trainer = createTrainer({ store: Store, track: report, wordArt }) as Trainer
+  trainer = createTrainer({ store: Store, track: report, wordArt, checkTranslation, model }) as Trainer
 }
 
 export function renderTrainer(el: HTMLElement) { trainer?.render(el) }

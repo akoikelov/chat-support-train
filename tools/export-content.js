@@ -6,13 +6,18 @@ const out = process.argv[3] || "backend/db/content/content.json";
 const ctx = { window: {} }; ctx.window.window = ctx.window; vm.createContext(ctx);
 const run = f => vm.runInContext(fs.readFileSync(path.join(dir, f), "utf8"), ctx, { filename: f });
 // GRAMMAR is used as a global by data-chunks.js
-["data-vocab.js", "data-grammar.js"].forEach(run);
+["data-vocab.js", "data-sentences.js", "data-grammar.js"].forEach(run);
 ctx.GRAMMAR = ctx.window.GRAMMAR;
 ["data-chunks.js", "data-interview.js", "data-roleplay.js", "data-exam.js", "data-tools.js", "data-feed.js"].forEach(run);
 const W = ctx.window, items = [];
 const add = (kind, key, data, position) => items.push({ kind, key: String(key).toLowerCase(), position, data: JSON.parse(JSON.stringify(data)) });
 const pad = i => String(i + 1).padStart(2, "0");
-W.VOCAB.forEach((t, i) => add("vocab", t.id, t, i));
+// Every word needs its sentences to translate: { word: [{ ru, en, note? }] }.
+W.VOCAB.forEach((t, i) => add("vocab", t.id, { ...t, sentences: Object.fromEntries(t.words.map(([w]) => {
+  const list = W.SENTENCES[w] || [];
+  if (list.length < 3) throw new Error(`data-sentences.js: "${w}" has ${list.length} sentences, needs at least 3`);
+  return [w, list];
+})) }, i));
 W.PHRASES.forEach((s, i) => add("phrases", s.id, s, i));
 W.GRAMMAR.forEach((g, i) => add("grammar", g.id, g, i));
 W.INTERVIEW.forEach((q, i) => add("interview", "q" + pad(i), q, i));
