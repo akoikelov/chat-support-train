@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+frontend/dist/
+backend/storage/*.sqlite3*
+backend/log/
+backend/tmp/
+backend/config/master.key
+.env
+chat-support-progress*.json
+backups/

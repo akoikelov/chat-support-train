@@ -1,0 +1,30 @@
+# Deploys to Fly.io on every push to master (settings: fly.toml, Dockerfile.fly).
+# Needs the repository secret FLY_API_TOKEN, see README «Хостинг на Fly.io».
+name: Deploy to Fly.io
+
+on:
+  push:
+    branches: [master]
+    paths-ignore: ['**.md']
+  workflow_dispatch: # manual run from the Actions tab
+
+permissions:
+  contents: read
+
+# One deploy at a time; a running one is never cut off halfway.
+concurrency:
+  group: fly-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: superfly/flyctl-actions/setup-flyctl@dfdfedc86b296f5e5384f755a18bf400409a15d0 # v1.4
+      - run: flyctl deploy --remote-only
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+      - name: Check the site
+        run: curl -fsS --retry 10 --retry-delay 5 --retry-all-errors -o /dev/null https://chat-support-train.fly.dev/up

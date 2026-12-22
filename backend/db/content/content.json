@@ -1,0 +1,6292 @@
+{
+ "items": [
+  {
+   "kind": "vocab",
+   "key": "basics",
+   "position": 0,
+   "data": {
+    "id": "basics",
+    "title": "Основы работы в поддержке",
+    "icon": "🎧",
+    "words": [
+     [
+      "customer",
+      "клиент, покупатель",
+      "The customer has a question about the order."
+     ],
+     [
+      "support agent",
+      "сотрудник поддержки",
+      "I am a support agent. How can I help you?"
+     ],
+     [
+      "support team",
+      "команда поддержки",
+      "Our support team works 24/7."
+     ],
+     [
+      "ticket",
+      "заявка, обращение (тикет)",
+      "I have created a ticket for your problem."
+     ],
+     [
+      "request",
+      "запрос, просьба",
+      "Thank you for your request."
+     ],
+     [
+      "issue",
+      "проблема, вопрос",
+      "I will help you solve this issue."
+     ],
+     [
+      "solution",
+      "решение",
+      "Here is a quick solution."
+     ],
+     [
+      "feedback",
+      "отзыв, обратная связь",
+      "Thank you for your feedback!"
+     ],
+     [
+      "shift",
+      "смена (рабочая)",
+      "My shift starts at 9 AM."
+     ],
+     [
+      "queue",
+      "очередь",
+      "There are 5 chats in the queue."
+     ],
+     [
+      "response time",
+      "время ответа",
+      "Our response time is 2 minutes."
+     ],
+     [
+      "escalate",
+      "передать выше (старшему специалисту)",
+      "I will escalate this to our technical team."
+     ],
+     [
+      "supervisor",
+      "руководитель смены, старший",
+      "Let me ask my supervisor."
+     ],
+     [
+      "policy",
+      "правила (компании)",
+      "According to our policy, refunds take 5 days."
+     ],
+     [
+      "knowledge base",
+      "база знаний",
+      "I found the answer in our knowledge base."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "key": "account",
+   "position": 1,
+   "data": {
+    "id": "account",
+    "title": "Аккаунт и вход",
+    "icon": "🔐",
+    "words": [
+     [
+      "account",
+      "аккаунт, учётная запись",
+      "I can see your account now."
+     ],
+     [
+      "username",
+      "имя пользователя, логин",
+      "What is your username?"
+     ],
+     [
+      "password",
+      "пароль",
+      "Please do not share your password."
+     ],
+     [
+      "log in",
+      "войти (в систему)",
+      "I can't log in to my account."
+     ],
+     [
+      "log out",
+      "выйти (из системы)",
+      "Please log out and log in again."
+     ],
+     [
+      "sign up",
+      "зарегистрироваться",
+      "You can sign up with your email."
+     ],
+     [
+      "reset",
+      "сбросить",
+      "You can reset your password here."
+     ],
+     [
+      "verify",
+      "подтвердить, проверить",
+      "I need to verify your identity."
+     ],
+     [
+      "verification code",
+      "код подтверждения",
+      "We sent a verification code to your phone."
+     ],
+     [
+      "email address",
+      "адрес электронной почты",
+      "Could you please confirm your email address?"
+     ],
+     [
+      "settings",
+      "настройки",
+      "Go to Settings and click Profile."
+     ],
+     [
+      "profile",
+      "профиль",
+      "You can change your name in your profile."
+     ],
+     [
+      "locked",
+      "заблокирован",
+      "Your account is locked for security reasons."
+     ],
+     [
+      "update",
+      "обновить; обновление",
+      "Please update your phone number."
+     ],
+     [
+      "security",
+      "безопасность",
+      "This is for your security."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "key": "orders",
+   "position": 2,
+   "data": {
+    "id": "orders",
+    "title": "Заказы и доставка",
+    "icon": "📦",
+    "words": [
+     [
+      "order",
+      "заказ; заказывать",
+      "When did you place the order?"
+     ],
+     [
+      "order number",
+      "номер заказа",
+      "Could you please send me your order number?"
+     ],
+     [
+      "item",
+      "товар, позиция",
+      "One item is missing."
+     ],
+     [
+      "shipping",
+      "доставка, отправка",
+      "Shipping is free for orders over $50."
+     ],
+     [
+      "delivery",
+      "доставка (получение)",
+      "The delivery takes 3–5 business days."
+     ],
+     [
+      "track",
+      "отслеживать",
+      "You can track your package here."
+     ],
+     [
+      "tracking number",
+      "трек-номер",
+      "Your tracking number is AB123."
+     ],
+     [
+      "package / parcel",
+      "посылка",
+      "Your package is on the way."
+     ],
+     [
+      "arrive",
+      "прибыть, прийти",
+      "It will arrive tomorrow."
+     ],
+     [
+      "delay",
+      "задержка",
+      "Sorry for the delay."
+     ],
+     [
+      "address",
+      "адрес",
+      "Is this your correct address?"
+     ],
+     [
+      "cancel",
+      "отменить",
+      "I can cancel your order for you."
+     ],
+     [
+      "out of stock",
+      "нет в наличии",
+      "This item is out of stock right now."
+     ],
+     [
+      "warehouse",
+      "склад",
+      "Your order is still in our warehouse."
+     ],
+     [
+      "estimated delivery date",
+      "ожидаемая дата доставки",
+      "The estimated delivery date is May 5."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "key": "billing",
+   "position": 3,
+   "data": {
+    "id": "billing",
+    "title": "Оплата и возвраты",
+    "icon": "💳",
+    "words": [
+     [
+      "payment",
+      "оплата, платёж",
+      "Your payment was successful."
+     ],
+     [
+      "charge",
+      "списание; списать деньги",
+      "I see two charges on your card."
+     ],
+     [
+      "invoice / bill",
+      "счёт",
+      "I will send you the invoice by email."
+     ],
+     [
+      "refund",
+      "возврат денег; вернуть деньги",
+      "I have processed your refund."
+     ],
+     [
+      "subscription",
+      "подписка",
+      "Your subscription renews every month."
+     ],
+     [
+      "credit card",
+      "кредитная карта",
+      "Which credit card did you use?"
+     ],
+     [
+      "discount",
+      "скидка",
+      "I can offer you a 20% discount."
+     ],
+     [
+      "promo code / coupon",
+      "промокод, купон",
+      "This promo code is expired."
+     ],
+     [
+      "fee",
+      "комиссия, плата",
+      "There is no extra fee."
+     ],
+     [
+      "receipt",
+      "чек, квитанция",
+      "You can find your receipt in your email."
+     ],
+     [
+      "transaction",
+      "транзакция, операция",
+      "The transaction was declined."
+     ],
+     [
+      "renew",
+      "продлить",
+      "Your plan will renew on June 1."
+     ],
+     [
+      "upgrade",
+      "перейти на тариф выше",
+      "You can upgrade to the Pro plan."
+     ],
+     [
+      "downgrade",
+      "перейти на тариф ниже",
+      "You can downgrade your plan anytime."
+     ],
+     [
+      "balance",
+      "баланс, остаток",
+      "Your balance is $10."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "key": "tech",
+   "position": 4,
+   "data": {
+    "id": "tech",
+    "title": "Технические проблемы",
+    "icon": "🛠️",
+    "words": [
+     [
+      "bug",
+      "ошибка в программе, баг",
+      "Thank you for reporting this bug."
+     ],
+     [
+      "error message",
+      "сообщение об ошибке",
+      "What does the error message say?"
+     ],
+     [
+      "app",
+      "приложение",
+      "Please update the app."
+     ],
+     [
+      "website",
+      "сайт",
+      "The website is working now."
+     ],
+     [
+      "browser",
+      "браузер",
+      "Which browser do you use?"
+     ],
+     [
+      "cache",
+      "кэш",
+      "Please clear your browser cache."
+     ],
+     [
+      "clear",
+      "очистить",
+      "Clear the cache and try again."
+     ],
+     [
+      "restart",
+      "перезапустить",
+      "Please restart your phone."
+     ],
+     [
+      "install / reinstall",
+      "установить / переустановить",
+      "Please reinstall the app."
+     ],
+     [
+      "screenshot",
+      "скриншот, снимок экрана",
+      "Could you send me a screenshot?"
+     ],
+     [
+      "crash",
+      "вылетать, падать (о программе)",
+      "The app crashes when I open it."
+     ],
+     [
+      "slow",
+      "медленный",
+      "The website is very slow today."
+     ],
+     [
+      "connection",
+      "соединение, подключение",
+      "Please check your internet connection."
+     ],
+     [
+      "device",
+      "устройство",
+      "What device are you using?"
+     ],
+     [
+      "troubleshoot",
+      "искать и устранять неисправность",
+      "Let's troubleshoot this together."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "key": "empathy",
+   "position": 5,
+   "data": {
+    "id": "empathy",
+    "title": "Эмпатия и вежливость",
+    "icon": "💛",
+    "words": [
+     [
+      "apologize",
+      "извиняться",
+      "I apologize for the inconvenience."
+     ],
+     [
+      "inconvenience",
+      "неудобство",
+      "Sorry for any inconvenience."
+     ],
+     [
+      "understand",
+      "понимать",
+      "I understand how you feel."
+     ],
+     [
+      "frustrating",
+      "неприятный, раздражающий",
+      "I know this is frustrating."
+     ],
+     [
+      "appreciate",
+      "ценить, быть благодарным",
+      "I appreciate your patience."
+     ],
+     [
+      "patience",
+      "терпение",
+      "Thank you for your patience."
+     ],
+     [
+      "unfortunately",
+      "к сожалению",
+      "Unfortunately, we can't do that."
+     ],
+     [
+      "happy to help",
+      "рад(а) помочь",
+      "I'm happy to help you with that."
+     ],
+     [
+      "certainly",
+      "конечно, безусловно",
+      "Certainly! Let me check."
+     ],
+     [
+      "of course",
+      "конечно",
+      "Of course, I can help."
+     ],
+     [
+      "glad",
+      "рад(а)",
+      "I'm glad the problem is solved."
+     ],
+     [
+      "concern",
+      "беспокойство, вопрос",
+      "I understand your concern."
+     ],
+     [
+      "assure",
+      "заверить",
+      "I assure you we will fix it."
+     ],
+     [
+      "recommend",
+      "рекомендовать",
+      "I recommend updating the app."
+     ],
+     [
+      "kindly",
+      "любезно, пожалуйста (вежл.)",
+      "Could you kindly wait a moment?"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "key": "verbs",
+   "position": 6,
+   "data": {
+    "id": "verbs",
+    "title": "Главные глаголы",
+    "icon": "⚡",
+    "words": [
+     [
+      "check",
+      "проверить",
+      "Let me check that for you."
+     ],
+     [
+      "confirm",
+      "подтвердить",
+      "Could you confirm your email, please?"
+     ],
+     [
+      "provide",
+      "предоставить",
+      "Could you provide your order number?"
+     ],
+     [
+      "send",
+      "отправить",
+      "I will send you a link."
+     ],
+     [
+      "resolve",
+      "решить (проблему)",
+      "The issue is resolved."
+     ],
+     [
+      "contact",
+      "связаться",
+      "Thank you for contacting us."
+     ],
+     [
+      "explain",
+      "объяснить",
+      "Let me explain how it works."
+     ],
+     [
+      "follow",
+      "следовать",
+      "Please follow these steps."
+     ],
+     [
+      "attach",
+      "прикрепить",
+      "Please attach a screenshot."
+     ],
+     [
+      "forward",
+      "переслать, передать",
+      "I will forward your request to our team."
+     ],
+     [
+      "receive",
+      "получить",
+      "Did you receive my email?"
+     ],
+     [
+      "require",
+      "требовать",
+      "This action requires a password."
+     ],
+     [
+      "process",
+      "обработать",
+      "Your refund is being processed."
+     ],
+     [
+      "replace",
+      "заменить",
+      "We will replace the item for free."
+     ],
+     [
+      "notice",
+      "заметить",
+      "Did you notice any error message?"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "key": "linkers",
+   "position": 7,
+   "data": {
+    "id": "linkers",
+    "title": "Время и связки",
+    "icon": "⏱️",
+    "words": [
+     [
+      "as soon as possible",
+      "как можно скорее",
+      "We will fix it as soon as possible."
+     ],
+     [
+      "within 24 hours",
+      "в течение 24 часов",
+      "You will get an answer within 24 hours."
+     ],
+     [
+      "business days",
+      "рабочие дни",
+      "The refund takes 3–5 business days."
+     ],
+     [
+      "currently",
+      "в данный момент",
+      "We are currently checking the issue."
+     ],
+     [
+      "already",
+      "уже",
+      "I have already sent the email."
+     ],
+     [
+      "yet",
+      "ещё (не); уже (в вопросах)",
+      "Have you received it yet?"
+     ],
+     [
+      "still",
+      "всё ещё",
+      "Is the problem still there?"
+     ],
+     [
+      "meanwhile / in the meantime",
+      "тем временем",
+      "In the meantime, you can use the website."
+     ],
+     [
+      "however",
+      "однако",
+      "However, I can offer you a discount."
+     ],
+     [
+      "also",
+      "также",
+      "I have also updated your address."
+     ],
+     [
+      "then",
+      "затем, потом",
+      "Click Save, then restart the app."
+     ],
+     [
+      "after that",
+      "после этого",
+      "After that, log in again."
+     ],
+     [
+      "right now",
+      "прямо сейчас",
+      "I'm checking it right now."
+     ],
+     [
+      "later",
+      "позже",
+      "Please try again later."
+     ],
+     [
+      "by the end of the day",
+      "к концу дня",
+      "You will get an update by the end of the day."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "phrases",
+   "key": "greet",
+   "position": 0,
+   "data": {
+    "id": "greet",
+    "title": "1. Приветствие",
+    "tip": "Всегда здоровайтесь, называйте своё имя и предлагайте помощь. Используйте имя клиента.",
+    "items": [
+     [
+      "Hi! Thank you for contacting us. My name is Aikol. How can I help you today?",
+      "Здравствуйте! Спасибо, что обратились к нам. Меня зовут Анна. Чем могу помочь?"
+     ],
+     [
+      "Hello, John! I'm happy to help you.",
+      "Здравствуйте, Джон! Я рада вам помочь."
+     ],
+     [
+      "Good morning! Welcome to our support chat.",
+      "Доброе утро! Добро пожаловать в чат поддержки."
+     ],
+     [
+      "Thank you for reaching out!",
+      "Спасибо, что написали нам!"
+     ],
+     [
+      "How are you today?",
+      "Как у вас дела?"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "phrases",
+   "key": "ask",
+   "position": 1,
+   "data": {
+    "id": "ask",
+    "title": "2. Уточнение информации",
+    "tip": "Задавайте вопросы вежливо: Could you please...? / May I have...?",
+    "items": [
+     [
+      "Could you please send me your order number?",
+      "Не могли бы вы прислать номер заказа?"
+     ],
+     [
+      "May I have your email address, please?",
+      "Можно ваш адрес электронной почты?"
+     ],
+     [
+      "Could you tell me more about the problem?",
+      "Не могли бы вы рассказать о проблеме подробнее?"
+     ],
+     [
+      "When did this problem start?",
+      "Когда началась эта проблема?"
+     ],
+     [
+      "What device and browser are you using?",
+      "Каким устройством и браузером вы пользуетесь?"
+     ],
+     [
+      "Could you send me a screenshot, please?",
+      "Не могли бы вы прислать скриншот?"
+     ],
+     [
+      "Just to confirm, you want to cancel your order, right?",
+      "Просто уточню: вы хотите отменить заказ, верно?"
+     ],
+     [
+      "Sorry, I didn't understand. Could you explain it again, please?",
+      "Извините, я не поняла. Не могли бы вы объяснить ещё раз?"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "phrases",
+   "key": "empathy",
+   "position": 2,
+   "data": {
+    "id": "empathy",
+    "title": "3. Эмпатия и извинения",
+    "tip": "Покажите, что вы понимаете чувства клиента, ДО решения проблемы.",
+    "items": [
+     [
+      "I'm sorry to hear that.",
+      "Мне жаль это слышать."
+     ],
+     [
+      "I understand how frustrating this is.",
+      "Я понимаю, как это неприятно."
+     ],
+     [
+      "I apologize for the inconvenience.",
+      "Приношу извинения за неудобства."
+     ],
+     [
+      "I completely understand your concern.",
+      "Я полностью понимаю ваше беспокойство."
+     ],
+     [
+      "Thank you for your patience.",
+      "Спасибо за ваше терпение."
+     ],
+     [
+      "Don't worry, I will help you with this.",
+      "Не волнуйтесь, я помогу вам с этим."
+     ],
+     [
+      "Thank you for letting us know.",
+      "Спасибо, что сообщили нам."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "phrases",
+   "key": "hold",
+   "position": 3,
+   "data": {
+    "id": "hold",
+    "title": "4. Попросить подождать",
+    "tip": "Никогда не пропадайте молча. Скажите, сколько ждать, и поблагодарите за ожидание.",
+    "items": [
+     [
+      "Let me check that for you.",
+      "Давайте я это проверю."
+     ],
+     [
+      "Could you please wait 2–3 minutes while I check?",
+      "Не могли бы вы подождать 2–3 минуты, пока я проверяю?"
+     ],
+     [
+      "One moment, please.",
+      "Одну минуту, пожалуйста."
+     ],
+     [
+      "Thank you for waiting.",
+      "Спасибо за ожидание."
+     ],
+     [
+      "I'm still checking. Thank you for your patience.",
+      "Я ещё проверяю. Спасибо за терпение."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "phrases",
+   "key": "solve",
+   "position": 4,
+   "data": {
+    "id": "solve",
+    "title": "5. Решение и инструкции",
+    "tip": "Давайте инструкции шаг за шагом: First... Then... After that...",
+    "items": [
+     [
+      "Good news! I have fixed the problem.",
+      "Хорошие новости! Я исправила проблему."
+     ],
+     [
+      "Please follow these steps:",
+      "Пожалуйста, выполните следующие шаги:"
+     ],
+     [
+      "First, go to Settings. Then, click Password.",
+      "Сначала зайдите в Настройки. Затем нажмите «Пароль»."
+     ],
+     [
+      "Please clear your cache and try again.",
+      "Пожалуйста, очистите кэш и попробуйте снова."
+     ],
+     [
+      "I have sent you an email with a link.",
+      "Я отправила вам письмо со ссылкой."
+     ],
+     [
+      "Your refund will arrive in 3–5 business days.",
+      "Возврат придёт в течение 3–5 рабочих дней."
+     ],
+     [
+      "Is it working now?",
+      "Теперь работает?"
+     ],
+     [
+      "Does that answer your question?",
+      "Это отвечает на ваш вопрос?"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "phrases",
+   "key": "bad",
+   "position": 5,
+   "data": {
+    "id": "bad",
+    "title": "6. Плохие новости и отказ",
+    "tip": "Не говорите просто «No». Скажите Unfortunately... и предложите альтернативу: However, I can...",
+    "items": [
+     [
+      "Unfortunately, this item is out of stock.",
+      "К сожалению, этого товара нет в наличии."
+     ],
+     [
+      "I'm afraid we can't do that because of our policy.",
+      "Боюсь, мы не можем этого сделать из-за наших правил."
+     ],
+     [
+      "However, I can offer you a 10% discount.",
+      "Однако я могу предложить вам скидку 10%."
+     ],
+     [
+      "What I can do is...",
+      "Что я могу сделать, так это..."
+     ],
+     [
+      "I understand this is not the answer you wanted.",
+      "Я понимаю, что это не тот ответ, которого вы ждали."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "phrases",
+   "key": "escalate",
+   "position": 6,
+   "data": {
+    "id": "escalate",
+    "title": "7. Передача специалисту",
+    "tip": "Если не можете решить сами — передайте и скажите, когда клиент получит ответ.",
+    "items": [
+     [
+      "I will forward your request to our technical team.",
+      "Я передам ваш запрос нашей технической команде."
+     ],
+     [
+      "I have created a ticket for you. The ticket number is 4521.",
+      "Я создала для вас заявку. Номер заявки 4521."
+     ],
+     [
+      "Our team will contact you within 24 hours.",
+      "Наша команда свяжется с вами в течение 24 часов."
+     ],
+     [
+      "Let me connect you with my supervisor.",
+      "Давайте я соединю вас с моим руководителем."
+     ],
+     [
+      "You will receive an email update.",
+      "Вы получите письмо с новостями."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "phrases",
+   "key": "close",
+   "position": 7,
+   "data": {
+    "id": "close",
+    "title": "8. Завершение чата",
+    "tip": "Всегда спросите, есть ли ещё вопросы, поблагодарите и попрощайтесь тепло.",
+    "items": [
+     [
+      "Is there anything else I can help you with?",
+      "Могу ли я помочь вам чем-то ещё?"
+     ],
+     [
+      "Thank you for contacting us!",
+      "Спасибо, что обратились к нам!"
+     ],
+     [
+      "Have a great day!",
+      "Хорошего дня!"
+     ],
+     [
+      "It was a pleasure helping you.",
+      "Было приятно вам помочь."
+     ],
+     [
+      "If you have any other questions, feel free to contact us.",
+      "Если будут ещё вопросы, смело пишите нам."
+     ],
+     [
+      "Since I haven't heard from you, I will close this chat now. Have a nice day!",
+      "Поскольку вы не отвечаете, я сейчас закрою чат. Хорошего дня!"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "grammar",
+   "key": "g1",
+   "position": 0,
+   "data": {
+    "id": "g1",
+    "title": "Глагол to be и Present Simple",
+    "why": "Чтобы рассказать о себе, о компании и о том, как всё обычно работает.",
+    "theory": "\n<p><b>To be</b> (быть) — am / is / are. В русском мы его опускаем («Я агент»), а в английском — <b>нельзя</b>: <i>I <b>am</b> an agent.</i></p>\n<table><tr><th>Кто</th><th>Форма</th><th>Пример</th></tr>\n<tr><td>I</td><td>am (I'm)</td><td>I'm happy to help.</td></tr>\n<tr><td>he / she / it</td><td>is (it's)</td><td>Your order is ready.</td></tr>\n<tr><td>you / we / they</td><td>are (you're)</td><td>We are open 24/7.</td></tr></table>\n<p><b>Present Simple</b> — регулярные действия, факты, правила: <i>Our team <b>works</b> every day. Refunds <b>take</b> 5 days.</i></p>\n<p>⚠️ С <b>he / she / it</b> добавляем <b>-s</b>: <i>The app work<b>s</b>. It cost<b>s</b> $10.</i></p>\n<p>Вопрос и отрицание — через <b>do / does</b>: <i><b>Do</b> you have an account? The app <b>doesn't</b> open.</i></p>",
+    "examples": [
+     [
+      "I'm a customer support agent.",
+      "Я агент поддержки."
+     ],
+     [
+      "Shipping is free.",
+      "Доставка бесплатная."
+     ],
+     [
+      "Does the app work now?",
+      "Приложение теперь работает?"
+     ],
+     [
+      "We don't charge any fees.",
+      "Мы не берём комиссию."
+     ],
+     [
+      "Our office is in New York.",
+      "Наш офис в Нью-Йорке."
+     ],
+     [
+      "The Pro plan costs $20 per month.",
+      "Тариф Pro стоит 20 долларов в месяц."
+     ],
+     [
+      "We ship to 50 countries.",
+      "Мы доставляем в 50 стран."
+     ],
+     [
+      "Do you have the app on your phone?",
+      "У вас есть приложение на телефоне?"
+     ],
+     [
+      "This feature doesn't exist yet.",
+      "Этой функции пока нет."
+     ],
+     [
+      "Is your email address correct?",
+      "Ваш email правильный?"
+     ],
+     [
+      "The refund usually takes 5 days.",
+      "Возврат обычно занимает 5 дней."
+     ],
+     [
+      "I'm not sure, but I'll check.",
+      "Я не уверена, но я проверю."
+     ]
+    ],
+    "exercises": [
+     {
+      "q": "I ___ happy to help you.",
+      "options": [
+       "am",
+       "is",
+       "are"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Your order ___ on the way.",
+      "options": [
+       "am",
+       "is",
+       "are"
+      ],
+      "a": 1
+     },
+     {
+      "q": "We ___ open 24 hours a day.",
+      "options": [
+       "is",
+       "are",
+       "be"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The app ___ on iPhone and Android.",
+      "options": [
+       "work",
+       "works",
+       "working"
+      ],
+      "a": 1
+     },
+     {
+      "q": "___ you have an account with us?",
+      "options": [
+       "Are",
+       "Does",
+       "Do"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The website ___ open. (не открывается)",
+      "options": [
+       "doesn't",
+       "don't",
+       "isn't"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Впишите: The refund usually ___ (take) 5 days.",
+      "input": true,
+      "answers": [
+       "takes"
+      ]
+     },
+     {
+      "q": "Впишите: My name ___ Aikol.",
+      "input": true,
+      "answers": [
+       "is"
+      ]
+     }
+    ],
+    "chunks": [
+     [
+      "I'm happy to help.",
+      "Рада помочь."
+     ],
+     [
+      "I'm here to help.",
+      "Я здесь, чтобы помочь."
+     ],
+     [
+      "It's my pleasure.",
+      "Мне приятно (помочь). / Не за что."
+     ],
+     [
+      "That's correct.",
+      "Всё верно."
+     ],
+     [
+      "That's right.",
+      "Правильно."
+     ],
+     [
+      "It doesn't matter.",
+      "Это не важно / ничего страшного."
+     ],
+     [
+      "It depends on your plan.",
+      "Это зависит от вашего тарифа."
+     ],
+     [
+      "Shipping is free of charge.",
+      "Доставка бесплатная."
+     ],
+     [
+      "We're available 24/7.",
+      "Мы работаем круглосуточно."
+     ],
+     [
+      "What does it say?",
+      "Что там написано?"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "grammar",
+   "key": "g2",
+   "position": 1,
+   "data": {
+    "id": "g2",
+    "title": "Вопросы: порядок слов",
+    "why": "В поддержке вы постоянно задаёте вопросы клиенту. Это главный навык!",
+    "theory": "\n<p>В английском вопрос строится <b>особым порядком</b>: вопросительное слово → вспомогательный глагол → подлежащее → глагол.</p>\n<table><tr><th>Вопр. слово</th><th>Вспом.</th><th>Кто</th><th>Глагол...</th></tr>\n<tr><td>What</td><td>is</td><td>your</td><td>order number?</td></tr>\n<tr><td>When</td><td>did</td><td>you</td><td>place the order?</td></tr>\n<tr><td>Which browser</td><td>do</td><td>you</td><td>use?</td></tr></table>\n<p>Вопросительные слова: <b>What</b> (что/какой), <b>When</b> (когда), <b>Where</b> (где), <b>Why</b> (почему), <b>How</b> (как), <b>Which</b> (который), <b>How long</b> (как долго), <b>How many</b> (сколько).</p>\n<p>💡 <b>Вежливые вопросы</b> для клиента: <i>Could you tell me <u>what the error says</u>?</i> — после <i>Could you tell me</i> порядок слов <b>прямой</b> (не «what does the error say»).</p>",
+    "examples": [
+     [
+      "What is your email address?",
+      "Какой у вас email?"
+     ],
+     [
+      "When did the problem start?",
+      "Когда началась проблема?"
+     ],
+     [
+      "How can I help you?",
+      "Чем могу помочь?"
+     ],
+     [
+      "Could you tell me when you placed the order?",
+      "Подскажите, когда вы сделали заказ?"
+     ],
+     [
+      "Where did you buy it?",
+      "Где вы это купили?"
+     ],
+     [
+      "Why do you want to cancel?",
+      "Почему вы хотите отменить?"
+     ],
+     [
+      "How many items are missing?",
+      "Сколько товаров не хватает?"
+     ],
+     [
+      "Which plan are you on?",
+      "На каком вы тарифе?"
+     ],
+     [
+      "Did you receive a confirmation email?",
+      "Вы получили письмо-подтверждение?"
+     ],
+     [
+      "Are you using the app or the website?",
+      "Вы пользуетесь приложением или сайтом?"
+     ],
+     [
+      "Could you tell me when the problem started?",
+      "Подскажите, когда началась проблема?"
+     ],
+     [
+      "What would you like to do?",
+      "Что бы вы хотели сделать?"
+     ]
+    ],
+    "exercises": [
+     {
+      "q": "___ is your order number?",
+      "options": [
+       "What",
+       "Where",
+       "Who"
+      ],
+      "a": 0
+     },
+     {
+      "q": "___ did you place the order? — Yesterday.",
+      "options": [
+       "Why",
+       "When",
+       "How"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Выберите правильный вопрос:",
+      "options": [
+       "What browser you use?",
+       "What browser do you use?",
+       "What do browser you use?"
+      ],
+      "a": 1
+     },
+     {
+      "q": "___ can I help you today?",
+      "options": [
+       "What",
+       "How",
+       "Which"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Выберите правильный вариант:",
+      "options": [
+       "Could you tell me what the error says?",
+       "Could you tell me what does the error say?",
+       "Could you tell me what says the error?"
+      ],
+      "a": 0
+     },
+     {
+      "q": "___ items did you order? — Three.",
+      "options": [
+       "How much",
+       "How many",
+       "How long"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Впишите вспомогательный глагол: ___ you receive my email?",
+      "input": true,
+      "answers": [
+       "did",
+       "Did"
+      ]
+     },
+     {
+      "q": "Впишите: ___ device are you using? (Какое устройство)",
+      "input": true,
+      "answers": [
+       "what",
+       "which",
+       "What",
+       "Which"
+      ]
+     }
+    ],
+    "chunks": [
+     [
+      "How can I help you today?",
+      "Чем могу помочь сегодня?"
+     ],
+     [
+      "What seems to be the problem?",
+      "В чём, похоже, проблема?"
+     ],
+     [
+      "What happens when you click the button?",
+      "Что происходит, когда вы нажимаете кнопку?"
+     ],
+     [
+      "How long has this been happening?",
+      "Как давно это происходит?"
+     ],
+     [
+      "Which email did you use?",
+      "Какой email вы использовали?"
+     ],
+     [
+      "What do you mean by ...?",
+      "Что вы имеете в виду под ...?"
+     ],
+     [
+      "Could you tell me what the error says?",
+      "Подскажите, что написано в ошибке?"
+     ],
+     [
+      "Do you know your order number?",
+      "Вы знаете номер заказа?"
+     ],
+     [
+      "Is that right?",
+      "Верно?"
+     ],
+     [
+      "Does that make sense?",
+      "Понятно? / Это логично?"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "grammar",
+   "key": "g3",
+   "position": 2,
+   "data": {
+    "id": "g3",
+    "title": "Present Continuous — «прямо сейчас»",
+    "why": "Чтобы сказать клиенту, что вы делаете в данный момент: «Я проверяю ваш аккаунт».",
+    "theory": "\n<p>Формула: <b>am / is / are + глагол-ing</b>.</p>\n<table><tr><th>Пример</th><th>Перевод</th></tr>\n<tr><td>I <b>am checking</b> your account.</td><td>Я проверяю ваш аккаунт (сейчас).</td></tr>\n<tr><td>We <b>are experiencing</b> technical problems.</td><td>У нас сейчас технические проблемы.</td></tr>\n<tr><td>Your order <b>is being prepared</b>.</td><td>Ваш заказ готовится.</td></tr></table>\n<p>Сравните: <i>I <b>work</b> in support</i> (вообще, постоянно) vs <i>I <b>am working</b> on your request</i> (сейчас).</p>\n<p>Слова-подсказки: <b>now, right now, at the moment, currently</b>.</p>",
+    "examples": [
+     [
+      "I'm looking into this right now.",
+      "Я разбираюсь с этим прямо сейчас."
+     ],
+     [
+      "Our team is working on the problem.",
+      "Наша команда работает над проблемой."
+     ],
+     [
+      "Are you using the latest version?",
+      "Вы пользуетесь последней версией?"
+     ],
+     [
+      "I'm checking your order history now.",
+      "Я сейчас смотрю историю ваших заказов."
+     ],
+     [
+      "Your package is waiting at the post office.",
+      "Ваша посылка ждёт на почте."
+     ],
+     [
+      "We're updating the website at the moment.",
+      "Мы сейчас обновляем сайт."
+     ],
+     [
+      "Is the page loading now?",
+      "Страница сейчас загружается?"
+     ],
+     [
+      "The courier is delivering your order today.",
+      "Курьер доставляет ваш заказ сегодня."
+     ],
+     [
+      "I'm not seeing any errors on my side.",
+      "У себя я не вижу ошибок."
+     ]
+    ],
+    "exercises": [
+     {
+      "q": "I ___ your account right now.",
+      "options": [
+       "check",
+       "am checking",
+       "checks"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Our team ___ on the issue at the moment.",
+      "options": [
+       "is working",
+       "are work",
+       "working"
+      ],
+      "a": 0
+     },
+     {
+      "q": "We ___ technical problems now.",
+      "options": [
+       "are experiencing",
+       "experiences",
+       "is experiencing"
+      ],
+      "a": 0
+     },
+     {
+      "q": "___ you using the mobile app?",
+      "options": [
+       "Do",
+       "Are",
+       "Is"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Выберите: «Я работаю в поддержке 2 года» (вообще, постоянно) — I ___ in support.",
+      "options": [
+       "am working now",
+       "work",
+       "working"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Впишите: I ___ (look) into it now.",
+      "input": true,
+      "answers": [
+       "am looking",
+       "'m looking"
+      ]
+     }
+    ],
+    "chunks": [
+     [
+      "I'm looking into it.",
+      "Я разбираюсь с этим."
+     ],
+     [
+      "I'm working on it right now.",
+      "Я сейчас над этим работаю."
+     ],
+     [
+      "We're currently experiencing high volume.",
+      "Сейчас у нас очень много обращений."
+     ],
+     [
+      "We're experiencing technical issues.",
+      "У нас технические неполадки."
+     ],
+     [
+      "Our team is working on a fix.",
+      "Команда работает над исправлением."
+     ],
+     [
+      "I'm still checking.",
+      "Я ещё проверяю."
+     ],
+     [
+      "Are you still having this issue?",
+      "Проблема ещё есть?"
+     ],
+     [
+      "Thank you for contacting us. You're speaking with Aikol.",
+      "Спасибо за обращение. С вами общается Айкол."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "grammar",
+   "key": "g4",
+   "position": 3,
+   "data": {
+    "id": "g4",
+    "title": "Past Simple — что случилось",
+    "why": "Клиенты рассказывают, что произошло. Вам нужно спрашивать и рассказывать о прошлом.",
+    "theory": "\n<p>Правильные глаголы: <b>+ed</b>: check → check<b>ed</b>, order → order<b>ed</b>, try → tri<b>ed</b>.</p>\n<p>Неправильные глаголы — учим наизусть (самые нужные в поддержке):</p>\n<table><tr><th>Глагол</th><th>Прошедшее</th><th>Перевод</th></tr>\n<tr><td>send</td><td>sent</td><td>отправить</td></tr><tr><td>get</td><td>got</td><td>получить</td></tr>\n<tr><td>pay</td><td>paid</td><td>заплатить</td></tr><tr><td>buy</td><td>bought</td><td>купить</td></tr>\n<tr><td>make</td><td>made</td><td>сделать</td></tr><tr><td>see</td><td>saw</td><td>увидеть</td></tr>\n<tr><td>forget</td><td>forgot</td><td>забыть</td></tr><tr><td>find</td><td>found</td><td>найти</td></tr></table>\n<p>Вопрос и отрицание — через <b>did</b> + глагол <u>в начальной форме</u>: <i><b>Did</b> you <b>receive</b> (не received!) the code? I <b>didn't get</b> an email.</i></p>",
+    "examples": [
+     [
+      "When did you order it?",
+      "Когда вы это заказали?"
+     ],
+     [
+      "I sent you a new link.",
+      "Я отправила вам новую ссылку."
+     ],
+     [
+      "I didn't receive the package.",
+      "Я не получил посылку."
+     ],
+     [
+      "I checked your account, and everything looks fine.",
+      "Я проверила аккаунт — всё в порядке."
+     ],
+     [
+      "You paid with PayPal, right?",
+      "Вы платили через PayPal, верно?"
+     ],
+     [
+      "The courier tried to deliver it yesterday.",
+      "Курьер пытался доставить вчера."
+     ],
+     [
+      "What did the error message say?",
+      "Что было в сообщении об ошибке?"
+     ],
+     [
+      "We sent the package on Monday.",
+      "Мы отправили посылку в понедельник."
+     ],
+     [
+      "I didn't see your second message.",
+      "Я не увидела ваше второе сообщение."
+     ],
+     [
+      "Did you change your password recently?",
+      "Вы недавно меняли пароль?"
+     ]
+    ],
+    "exercises": [
+     {
+      "q": "I ___ you an email five minutes ago.",
+      "options": [
+       "send",
+       "sent",
+       "sended"
+      ],
+      "a": 1
+     },
+     {
+      "q": "When ___ you place the order?",
+      "options": [
+       "did",
+       "do",
+       "was"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Did you ___ the verification code?",
+      "options": [
+       "received",
+       "receive",
+       "receives"
+      ],
+      "a": 1
+     },
+     {
+      "q": "I ___ for the order, but it didn't arrive.",
+      "options": [
+       "payed",
+       "paid",
+       "pay"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The customer ___ his password.",
+      "options": [
+       "forgot",
+       "forgeted",
+       "forget"
+      ],
+      "a": 0
+     },
+     {
+      "q": "We ___ get your payment. (не получили)",
+      "options": [
+       "didn't",
+       "don't",
+       "wasn't"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Впишите: I ___ (check) your account yesterday.",
+      "input": true,
+      "answers": [
+       "checked"
+      ]
+     },
+     {
+      "q": "Впишите: She ___ (buy) the Pro plan last week.",
+      "input": true,
+      "answers": [
+       "bought"
+      ]
+     }
+    ],
+    "chunks": [
+     [
+      "What happened?",
+      "Что случилось?"
+     ],
+     [
+      "When did it happen?",
+      "Когда это случилось?"
+     ],
+     [
+      "Did you get my message?",
+      "Вы получили моё сообщение?"
+     ],
+     [
+      "It was charged by mistake.",
+      "Это списали по ошибке."
+     ],
+     [
+      "I didn't mean that.",
+      "Я не это имела в виду."
+     ],
+     [
+      "Sorry, I missed your message.",
+      "Извините, я пропустила ваше сообщение."
+     ],
+     [
+      "It worked before the update.",
+      "До обновления всё работало."
+     ],
+     [
+      "You placed the order on May 5.",
+      "Вы сделали заказ 5 мая."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "grammar",
+   "key": "g5",
+   "position": 4,
+   "data": {
+    "id": "g5",
+    "title": "Present Perfect — «уже сделала»",
+    "why": "Самое частое время в поддержке, чтобы сказать о результате: «Я уже оформила возврат».",
+    "theory": "\n<p>Формула: <b>have / has + 3-я форма глагола</b> (V3).</p>\n<p>Используем, когда важен <b>результат сейчас</b>, а не точное время:</p>\n<table><tr><td>I <b>have refunded</b> your payment.</td><td>Я оформила возврат.</td></tr>\n<tr><td>I'<b>ve sent</b> you a new link.</td><td>Я отправила вам новую ссылку.</td></tr>\n<tr><td><b>Have</b> you <b>tried</b> restarting the app?</td><td>Вы пробовали перезапустить приложение?</td></tr>\n<tr><td>The package <b>has arrived</b>.</td><td>Посылка прибыла.</td></tr></table>\n<p>Слова-подсказки: <b>already</b> (уже), <b>just</b> (только что), <b>yet</b> (ещё/уже — в вопросах и отрицаниях), <b>ever</b>.</p>\n<p>⚠️ Если есть точное время (<i>yesterday, at 5 PM</i>) — используйте Past Simple: <i>I sent it yesterday.</i></p>\n<p>V3 частых глаголов: send → <b>sent</b>, do → <b>done</b>, fix → <b>fixed</b>, see → <b>seen</b>, make → <b>made</b>, receive → <b>received</b>.</p>",
+    "examples": [
+     [
+      "I've just updated your address.",
+      "Я только что обновила ваш адрес."
+     ],
+     [
+      "Have you received the email yet?",
+      "Вы уже получили письмо?"
+     ],
+     [
+      "The issue has been fixed.",
+      "Проблема исправлена."
+     ],
+     [
+      "I've updated your email address.",
+      "Я обновила ваш email."
+     ],
+     [
+      "We've received your payment.",
+      "Мы получили ваш платёж."
+     ],
+     [
+      "I've added 10% off to your next order.",
+      "Я добавила скидку 10% на следующий заказ."
+     ],
+     [
+      "Have you checked your spam folder?",
+      "Вы проверили папку «Спам»?"
+     ],
+     [
+      "The courier hasn't picked it up yet.",
+      "Курьер ещё не забрал посылку."
+     ],
+     [
+      "I've already reported this bug.",
+      "Я уже сообщила об этой ошибке."
+     ],
+     [
+      "Has the problem happened before?",
+      "Проблема уже случалась раньше?"
+     ]
+    ],
+    "exercises": [
+     {
+      "q": "I ___ already sent you the link.",
+      "options": [
+       "has",
+       "have",
+       "am"
+      ],
+      "a": 1
+     },
+     {
+      "q": "___ you tried clearing the cache?",
+      "options": [
+       "Have",
+       "Has",
+       "Did you"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Your package ___ arrived at the warehouse.",
+      "options": [
+       "have",
+       "has",
+       "is"
+      ],
+      "a": 1
+     },
+     {
+      "q": "I have ___ the problem.",
+      "options": [
+       "fix",
+       "fixed",
+       "fixing"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Выберите правильное: «Я отправила письмо вчера».",
+      "options": [
+       "I have sent the email yesterday.",
+       "I sent the email yesterday.",
+       "I send the email yesterday."
+      ],
+      "a": 1
+     },
+     {
+      "q": "Have you received the code ___?",
+      "options": [
+       "already",
+       "yet",
+       "just"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Впишите: I have just ___ (do) it for you.",
+      "input": true,
+      "answers": [
+       "done"
+      ]
+     }
+    ],
+    "chunks": [
+     [
+      "I've just sent it.",
+      "Я только что отправила."
+     ],
+     [
+      "I've fixed it for you.",
+      "Я исправила это для вас."
+     ],
+     [
+      "Have you tried restarting the app?",
+      "Вы пробовали перезапустить приложение?"
+     ],
+     [
+      "Has it arrived yet?",
+      "Уже пришло?"
+     ],
+     [
+      "I haven't heard from you.",
+      "Вы мне не ответили. (Я от вас ничего не слышала.)"
+     ],
+     [
+      "I've passed it on to our team.",
+      "Я передала это команде."
+     ],
+     [
+      "Your order has been shipped.",
+      "Ваш заказ отправлен."
+     ],
+     [
+      "It has already been done.",
+      "Это уже сделано."
+     ],
+     [
+      "Have you received the email yet?",
+      "Вы уже получили письмо?"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "grammar",
+   "key": "g6",
+   "position": 5,
+   "data": {
+    "id": "g6",
+    "title": "Будущее: will и I'll",
+    "why": "Обещания и следующие шаги: «Я проверю», «Вы получите письмо».",
+    "theory": "\n<p><b>will + глагол</b> — обещания, решения в момент речи, прогнозы.</p>\n<table><tr><td><b>I'll check</b> that for you.</td><td>Я проверю это для вас.</td></tr>\n<tr><td>You <b>will receive</b> an email.</td><td>Вы получите письмо.</td></tr>\n<tr><td>It <b>won't take</b> long.</td><td>Это не займёт много времени.</td></tr>\n<tr><td><b>Will</b> it arrive tomorrow?</td><td>Это придёт завтра?</td></tr></table>\n<p><b>won't</b> = will not. <b>I'll</b> = I will.</p>\n<p><b>be going to</b> — планы, уже принятые решения: <i>We <b>are going to</b> update the app next week.</i></p>\n<p>💡 В поддержке говорите <b>I'll...</b> вместо <i>I will try...</i> — звучит увереннее.</p>",
+    "examples": [
+     [
+      "I'll send you the details by email.",
+      "Я пришлю вам детали по email."
+     ],
+     [
+      "The refund will arrive in 5 days.",
+      "Возврат придёт через 5 дней."
+     ],
+     [
+      "Don't worry, it won't happen again.",
+      "Не волнуйтесь, это не повторится."
+     ],
+     [
+      "I'll send you the link now.",
+      "Я сейчас пришлю вам ссылку."
+     ],
+     [
+      "Your new card will arrive next week.",
+      "Новая карта придёт на следующей неделе."
+     ],
+     [
+      "We'll notify you by email.",
+      "Мы уведомим вас по email."
+     ],
+     [
+      "It will be fixed in the next update.",
+      "Это исправят в следующем обновлении."
+     ],
+     [
+      "I'll ask my supervisor and come back to you.",
+      "Я спрошу руководителя и вернусь к вам."
+     ],
+     [
+      "We're going to launch a new app in January.",
+      "В январе мы собираемся запустить новое приложение."
+     ],
+     [
+      "Will you be available tomorrow?",
+      "Вы будете на связи завтра?"
+     ]
+    ],
+    "exercises": [
+     {
+      "q": "Don't worry, I ___ check it for you.",
+      "options": [
+       "will",
+       "am",
+       "did"
+      ],
+      "a": 0
+     },
+     {
+      "q": "You will ___ an email in 5 minutes.",
+      "options": [
+       "receives",
+       "receive",
+       "received"
+      ],
+      "a": 1
+     },
+     {
+      "q": "It ___ take long. (не займёт)",
+      "options": [
+       "won't",
+       "doesn't will",
+       "isn't"
+      ],
+      "a": 0
+     },
+     {
+      "q": "___ the package arrive tomorrow?",
+      "options": [
+       "Do",
+       "Will",
+       "Is"
+      ],
+      "a": 1
+     },
+     {
+      "q": "We ___ update the app next week (уже запланировано).",
+      "options": [
+       "are going to",
+       "going to",
+       "will to"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Впишите сокращение: I will = ___",
+      "input": true,
+      "answers": [
+       "I'll",
+       "i'll",
+       "I’ll"
+      ]
+     }
+    ],
+    "chunks": [
+     [
+      "I'll look into it.",
+      "Я разберусь с этим."
+     ],
+     [
+      "I'll get back to you shortly.",
+      "Я скоро вернусь к вам с ответом."
+     ],
+     [
+      "I'll keep you posted.",
+      "Я буду держать вас в курсе."
+     ],
+     [
+      "I'll keep you updated.",
+      "Я буду сообщать вам новости."
+     ],
+     [
+      "I'll be right back.",
+      "Я сейчас вернусь."
+     ],
+     [
+      "It won't take long.",
+      "Это не займёт много времени."
+     ],
+     [
+      "It will be sorted out today.",
+      "Это решится сегодня."
+     ],
+     [
+      "You'll hear from us within 24 hours.",
+      "Мы свяжемся с вами в течение 24 часов."
+     ],
+     [
+      "I'll make sure it doesn't happen again.",
+      "Я позабочусь, чтобы это не повторилось."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "grammar",
+   "key": "g7",
+   "position": 6,
+   "data": {
+    "id": "g7",
+    "title": "Вежливость: can, could, would, may, should",
+    "why": "Вежливость — главный инструмент поддержки. Эти слова делают просьбы мягкими.",
+    "theory": "\n<table><tr><th>Слово</th><th>Когда</th><th>Пример</th></tr>\n<tr><td><b>Could you...?</b></td><td>вежливая просьба</td><td>Could you send me a screenshot, please?</td></tr>\n<tr><td><b>Can I...?</b></td><td>предложить/спросить</td><td>Can I help you with anything else?</td></tr>\n<tr><td><b>May I...?</b></td><td>очень вежливо спросить</td><td>May I have your order number?</td></tr>\n<tr><td><b>Would you like...?</b></td><td>предложить</td><td>Would you like a refund or a replacement?</td></tr>\n<tr><td><b>should</b></td><td>совет</td><td>You should update the app.</td></tr>\n<tr><td><b>need to / have to</b></td><td>необходимость</td><td>You need to verify your email.</td></tr></table>\n<p>⚠️ После этих слов глагол <b>без to</b> и <b>без -s</b>: <i>Could you <b>send</b>... (не to send / sends)</i>. Исключение: <b>would like <u>to</u></b>, <b>need <u>to</u></b>, <b>have <u>to</u></b>.</p>\n<p>❌ <i>Give me your email.</i> (грубо) → ✅ <i>Could you please give me your email?</i></p>",
+    "examples": [
+     [
+      "Would you like me to cancel the order?",
+      "Хотите, чтобы я отменила заказ?"
+     ],
+     [
+      "May I ask you a few questions?",
+      "Могу я задать вам несколько вопросов?"
+     ],
+     [
+      "You should receive it soon.",
+      "Вы должны скоро это получить."
+     ],
+     [
+      "Could you send me the order number, please?",
+      "Пришлите, пожалуйста, номер заказа."
+     ],
+     [
+      "Can I put you on hold for two minutes?",
+      "Можно попросить вас подождать две минуты?"
+     ],
+     [
+      "Would you like to upgrade to Pro?",
+      "Хотите перейти на Pro?"
+     ],
+     [
+      "You should receive the code in a minute.",
+      "Код должен прийти через минуту."
+     ],
+     [
+      "You need to confirm your email first.",
+      "Сначала нужно подтвердить email."
+     ],
+     [
+      "May I have your full name?",
+      "Можно ваше полное имя?"
+     ],
+     [
+      "We can't change the order after it is shipped.",
+      "Мы не можем изменить заказ после отправки."
+     ],
+     [
+      "Would you prefer a call or an email?",
+      "Вам удобнее звонок или email?"
+     ]
+    ],
+    "exercises": [
+     {
+      "q": "Самый вежливый вариант:",
+      "options": [
+       "Send me a screenshot.",
+       "Could you please send me a screenshot?",
+       "You must send a screenshot."
+      ],
+      "a": 1
+     },
+     {
+      "q": "Could you ___ your email address?",
+      "options": [
+       "to confirm",
+       "confirm",
+       "confirms"
+      ],
+      "a": 1
+     },
+     {
+      "q": "___ you like a refund or a replacement?",
+      "options": [
+       "Would",
+       "Do",
+       "Should"
+      ],
+      "a": 0
+     },
+     {
+      "q": "___ I have your order number, please?",
+      "options": [
+       "May",
+       "Would",
+       "Should"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Совет: You ___ restart your phone.",
+      "options": [
+       "should",
+       "would",
+       "may to"
+      ],
+      "a": 0
+     },
+     {
+      "q": "You need ___ verify your account.",
+      "options": [
+       "—",
+       "to",
+       "for"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Впишите: ___ I help you with anything else? (Могу ли я)",
+      "input": true,
+      "answers": [
+       "can",
+       "Can",
+       "may",
+       "May"
+      ]
+     }
+    ],
+    "chunks": [
+     [
+      "Could you bear with me for a moment?",
+      "Не могли бы вы немного подождать?"
+     ],
+     [
+      "Would you mind waiting a few minutes?",
+      "Вы не против подождать несколько минут?"
+     ],
+     [
+      "Would you like me to ...?",
+      "Хотите, чтобы я ...?"
+     ],
+     [
+      "May I ask ...?",
+      "Могу я спросить ...?"
+     ],
+     [
+      "Feel free to contact us.",
+      "Смело пишите нам."
+     ],
+     [
+      "You don't have to worry.",
+      "Вам не о чем беспокоиться."
+     ],
+     [
+      "You might want to clear your cache.",
+      "Возможно, стоит очистить кэш. (мягкий совет)"
+     ],
+     [
+      "I'd be happy to help.",
+      "Я буду рада помочь."
+     ],
+     [
+      "I'd recommend updating the app.",
+      "Я бы рекомендовала обновить приложение."
+     ],
+     [
+      "If you don't mind, ...",
+      "Если вы не против, ..."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "grammar",
+   "key": "g8",
+   "position": 7,
+   "data": {
+    "id": "g8",
+    "title": "Инструкции: повелительное наклонение и шаги",
+    "why": "Объяснить клиенту, куда нажать и что сделать по шагам.",
+    "theory": "\n<p>Повелительное наклонение = глагол в начальной форме. Добавляйте <b>please</b>: <i><b>Please click</b> the button. <b>Don't close</b> the page.</i></p>\n<p><b>Связки для шагов:</b> First (сначала) → Then (затем) → After that (после этого) → Finally (наконец).</p>\n<p><b>Глаголы интерфейса:</b> click (нажать мышкой), tap (нажать пальцем), go to (перейти), open, select / choose (выбрать), enter / type (ввести), scroll down (прокрутить вниз), save, download, upload.</p>\n<p><b>Предлоги места на экране:</b></p>\n<table><tr><td><b>at the top / at the bottom</b> of the page</td><td>вверху / внизу страницы</td></tr>\n<tr><td><b>in the</b> top right corner</td><td>в правом верхнем углу</td></tr>\n<tr><td><b>on the</b> left / right</td><td>слева / справа</td></tr>\n<tr><td><b>in the</b> menu / <b>on the</b> page / <b>in the</b> app</td><td>в меню / на странице / в приложении</td></tr></table>",
+    "examples": [
+     [
+      "First, open the app. Then, tap Settings.",
+      "Сначала откройте приложение. Затем нажмите «Настройки»."
+     ],
+     [
+      "Click the button in the top right corner.",
+      "Нажмите кнопку в правом верхнем углу."
+     ],
+     [
+      "Please don't refresh the page.",
+      "Пожалуйста, не обновляйте страницу."
+     ],
+     [
+      "Tap the three dots in the top right corner.",
+      "Нажмите на три точки в правом верхнем углу."
+     ],
+     [
+      "Scroll down and click Save.",
+      "Прокрутите вниз и нажмите «Сохранить»."
+     ],
+     [
+      "Enter the code and press Continue.",
+      "Введите код и нажмите «Продолжить»."
+     ],
+     [
+      "Choose your country from the list.",
+      "Выберите вашу страну из списка."
+     ],
+     [
+      "Don't share this code with anyone.",
+      "Никому не сообщайте этот код."
+     ],
+     [
+      "First, log out. After that, log in again.",
+      "Сначала выйдите. После этого войдите снова."
+     ],
+     [
+      "Finally, restart the app.",
+      "Наконец, перезапустите приложение."
+     ],
+     [
+      "Open the email and click the blue button.",
+      "Откройте письмо и нажмите синюю кнопку."
+     ]
+    ],
+    "exercises": [
+     {
+      "q": "___ click Save. (Пожалуйста, нажмите)",
+      "options": [
+       "Please",
+       "You please",
+       "Please to"
+      ],
+      "a": 0
+     },
+     {
+      "q": "___ close the page! (Не закрывайте)",
+      "options": [
+       "Not",
+       "Don't",
+       "No"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The button is ___ the top right corner.",
+      "options": [
+       "on",
+       "in",
+       "at"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Scroll down. The link is ___ the bottom of the page.",
+      "options": [
+       "at",
+       "in",
+       "on"
+      ],
+      "a": 0
+     },
+     {
+      "q": "First, go to Settings. ___, click Security.",
+      "options": [
+       "Then",
+       "Before",
+       "Finally first"
+      ],
+      "a": 0
+     },
+     {
+      "q": "On a phone we usually say:",
+      "options": [
+       "click",
+       "tap",
+       "push"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Впишите: Please ___ (ввести) your new password.",
+      "input": true,
+      "answers": [
+       "enter",
+       "type"
+      ]
+     }
+    ],
+    "chunks": [
+     [
+      "Please follow these steps:",
+      "Пожалуйста, выполните эти шаги:"
+     ],
+     [
+      "Give it a try.",
+      "Попробуйте."
+     ],
+     [
+      "Try it again, please.",
+      "Попробуйте ещё раз, пожалуйста."
+     ],
+     [
+      "Let me know if it works.",
+      "Дайте знать, сработало ли."
+     ],
+     [
+      "Let me know if you need anything else.",
+      "Сообщите, если нужно что-то ещё."
+     ],
+     [
+      "Take your time.",
+      "Не торопитесь."
+     ],
+     [
+      "Don't worry about it.",
+      "Не беспокойтесь об этом."
+     ],
+     [
+      "Make sure you are logged in.",
+      "Убедитесь, что вы вошли в аккаунт."
+     ],
+     [
+      "Click on the link below.",
+      "Нажмите на ссылку ниже."
+     ],
+     [
+      "Here is the link:",
+      "Вот ссылка:"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "grammar",
+   "key": "g9",
+   "position": 8,
+   "data": {
+    "id": "g9",
+    "title": "Пассив: «заказ отправлен»",
+    "why": "Сообщить статус: что сделано с заказом, оплатой, заявкой.",
+    "theory": "\n<p>Пассив = <b>be + V3</b>. Используем, когда неважно, <i>кто</i> сделал — важен результат.</p>\n<table><tr><th>Время</th><th>Формула</th><th>Пример</th></tr>\n<tr><td>сейчас (вообще)</td><td>is / are + V3</td><td>Shipping <b>is included</b>.</td></tr>\n<tr><td>прошлое</td><td>was / were + V3</td><td>Your payment <b>was declined</b>.</td></tr>\n<tr><td>результат</td><td>has / have been + V3</td><td>Your order <b>has been shipped</b>.</td></tr>\n<tr><td>будущее</td><td>will be + V3</td><td>The money <b>will be returned</b>.</td></tr>\n<tr><td>в процессе</td><td>is being + V3</td><td>Your refund <b>is being processed</b>.</td></tr></table>\n<p>Частые V3: shipped, delivered, processed, cancelled, refunded, sent, charged, declined, resolved, fixed.</p>",
+    "examples": [
+     [
+      "Your order has been cancelled.",
+      "Ваш заказ отменён."
+     ],
+     [
+      "You were charged twice.",
+      "С вас списали дважды."
+     ],
+     [
+      "The issue will be resolved today.",
+      "Проблема будет решена сегодня."
+     ],
+     [
+      "Your order was delivered at 3 PM.",
+      "Ваш заказ был доставлен в 15:00."
+     ],
+     [
+      "The money will be returned to your card.",
+      "Деньги вернутся на вашу карту."
+     ],
+     [
+      "Your subscription has been cancelled.",
+      "Ваша подписка отменена."
+     ],
+     [
+      "The item is being packed now.",
+      "Товар сейчас упаковывается."
+     ],
+     [
+      "The password was changed yesterday.",
+      "Пароль был изменён вчера."
+     ],
+     [
+      "All prices are shown in US dollars.",
+      "Все цены указаны в долларах США."
+     ],
+     [
+      "Your request has been forwarded to the billing team.",
+      "Ваш запрос передан отделу оплаты."
+     ]
+    ],
+    "exercises": [
+     {
+      "q": "Your order has been ___.",
+      "options": [
+       "ship",
+       "shipped",
+       "shipping"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Your payment ___ declined yesterday.",
+      "options": [
+       "was",
+       "is",
+       "has"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The refund ___ processed right now.",
+      "options": [
+       "is being",
+       "has",
+       "will"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The money will ___ returned in 5 days.",
+      "options": [
+       "is",
+       "be",
+       "been"
+      ],
+      "a": 1
+     },
+     {
+      "q": "You ___ charged twice. (прошлое)",
+      "options": [
+       "was",
+       "were",
+       "are being"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Впишите: Your ticket has ___ resolved.",
+      "input": true,
+      "answers": [
+       "been"
+      ]
+     }
+    ],
+    "chunks": [
+     [
+      "Your refund has been processed.",
+      "Ваш возврат оформлен."
+     ],
+     [
+      "Your account has been verified.",
+      "Ваш аккаунт подтверждён."
+     ],
+     [
+      "The issue has been resolved.",
+      "Проблема решена."
+     ],
+     [
+      "Your payment was declined.",
+      "Ваш платёж отклонён."
+     ],
+     [
+      "Shipping is included.",
+      "Доставка включена (в цену)."
+     ],
+     [
+      "You will be charged $10.",
+      "С вас спишут 10 долларов."
+     ],
+     [
+      "You won't be charged again.",
+      "С вас больше не будут списывать деньги."
+     ],
+     [
+      "It is not supported yet.",
+      "Это пока не поддерживается."
+     ],
+     [
+      "Your ticket has been escalated.",
+      "Ваша заявка передана выше."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "grammar",
+   "key": "g10",
+   "position": 9,
+   "data": {
+    "id": "g10",
+    "title": "Предлоги времени и сроки",
+    "why": "Сроки — частый вопрос клиентов: «Когда придёт? Через сколько?»",
+    "theory": "\n<table><tr><th>Предлог</th><th>С чем</th><th>Пример</th></tr>\n<tr><td><b>at</b></td><td>время на часах</td><td>at 5 PM, at noon</td></tr>\n<tr><td><b>on</b></td><td>дни и даты</td><td>on Monday, on May 5</td></tr>\n<tr><td><b>in</b></td><td>месяцы, годы; «через»</td><td>in June, in 2 days (через 2 дня)</td></tr>\n<tr><td><b>within</b></td><td>в пределах срока</td><td>within 24 hours</td></tr>\n<tr><td><b>by</b></td><td>не позже чем</td><td>by Friday (до пятницы)</td></tr>\n<tr><td><b>for</b></td><td>как долго</td><td>for 10 minutes</td></tr>\n<tr><td><b>ago</b></td><td>назад (ставится после)</td><td>2 days ago</td></tr></table>\n<p>⚠️ Не путайте: <i>«через 2 дня» = <b>in</b> 2 days</i> (не «after 2 days»).</p>",
+    "examples": [
+     [
+      "The package will arrive on Monday.",
+      "Посылка придёт в понедельник."
+     ],
+     [
+      "We will reply within 24 hours.",
+      "Мы ответим в течение 24 часов."
+     ],
+     [
+      "I placed the order 3 days ago.",
+      "Я сделал заказ 3 дня назад."
+     ],
+     [
+      "Our team is online from 9 AM to 9 PM.",
+      "Наша команда онлайн с 9 утра до 9 вечера."
+     ],
+     [
+      "The sale ends on Sunday.",
+      "Распродажа заканчивается в воскресенье."
+     ],
+     [
+      "You'll get the code in 5 minutes.",
+      "Код придёт через 5 минут."
+     ],
+     [
+      "Please reply by Friday.",
+      "Пожалуйста, ответьте до пятницы."
+     ],
+     [
+      "The order was placed 2 hours ago.",
+      "Заказ был сделан 2 часа назад."
+     ],
+     [
+      "The app was down for 10 minutes.",
+      "Приложение не работало 10 минут."
+     ],
+     [
+      "We'll call you at 4 PM on Tuesday.",
+      "Мы позвоним вам во вторник в 16:00."
+     ],
+     [
+      "Your plan renews in March.",
+      "Ваш тариф продлится в марте."
+     ]
+    ],
+    "exercises": [
+     {
+      "q": "Our support works from 9 AM ___ 6 PM.",
+      "options": [
+       "to",
+       "at",
+       "by"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The delivery will arrive ___ Monday.",
+      "options": [
+       "in",
+       "on",
+       "at"
+      ],
+      "a": 1
+     },
+     {
+      "q": "We will reply ___ 24 hours.",
+      "options": [
+       "within",
+       "on",
+       "at"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Через 3 дня = ___ 3 days",
+      "options": [
+       "after",
+       "in",
+       "on"
+      ],
+      "a": 1
+     },
+     {
+      "q": "I placed the order a week ___.",
+      "options": [
+       "ago",
+       "before",
+       "back"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Please pay ___ Friday (не позже пятницы).",
+      "options": [
+       "by",
+       "until on",
+       "at"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Впишите: The call is ___ 3 PM.",
+      "input": true,
+      "answers": [
+       "at"
+      ]
+     }
+    ],
+    "chunks": [
+     [
+      "in a few minutes",
+      "через несколько минут"
+     ],
+     [
+      "at the moment",
+      "в данный момент"
+     ],
+     [
+      "as soon as possible",
+      "как можно скорее"
+     ],
+     [
+      "in the meantime",
+      "тем временем"
+     ],
+     [
+      "within 3–5 business days",
+      "в течение 3–5 рабочих дней"
+     ],
+     [
+      "by the end of the day",
+      "до конца дня"
+     ],
+     [
+      "on time",
+      "вовремя (точно по графику)"
+     ],
+     [
+      "in time",
+      "вовремя (успеть, не опоздать)"
+     ],
+     [
+      "from time to time",
+      "время от времени"
+     ],
+     [
+      "for now",
+      "пока что"
+     ],
+     [
+      "any time / anytime",
+      "в любое время"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "grammar",
+   "key": "g11",
+   "position": 10,
+   "data": {
+    "id": "g11",
+    "title": "Фразовые глаголы поддержки",
+    "why": "Носители постоянно используют глагол + маленькое слово (look into, get back to). Без них сложно понимать клиентов и коллег.",
+    "theory": "\n<p><b>Фразовый глагол</b> = глагол + предлог/наречие. Смысл часто меняется полностью: <i>look</i> — смотреть, <i>look <b>into</b></i> — разобраться, <i>look <b>for</b></i> — искать.</p>\n<p>Учите их <b>целыми фразами</b>, как одно слово. Ниже — самые нужные в поддержке.</p>\n<table><tr><th>Фразовый глагол</th><th>Значение</th><th>Пример</th></tr>\n<tr><td>look into</td><td>разобраться, изучить</td><td>I'll look into it.</td></tr>\n<tr><td>get back to (sb)</td><td>вернуться с ответом</td><td>I'll get back to you soon.</td></tr>\n<tr><td>follow up</td><td>написать повторно, уточнить</td><td>I'm following up on your request.</td></tr>\n<tr><td>reach out</td><td>обратиться, связаться</td><td>Thank you for reaching out!</td></tr>\n<tr><td>deal with</td><td>разобраться с, заниматься</td><td>I'll deal with it right away.</td></tr>\n<tr><td>sort out</td><td>уладить, решить</td><td>Let's sort this out.</td></tr>\n<tr><td>figure out</td><td>понять, выяснить</td><td>Let me figure out what happened.</td></tr>\n<tr><td>find out</td><td>узнать</td><td>I'll find out for you.</td></tr>\n<tr><td>set up</td><td>настроить</td><td>Let's set up your account.</td></tr>\n<tr><td>log in / log out</td><td>войти / выйти</td><td>Please log out and log in again.</td></tr>\n<tr><td>sign up / sign in</td><td>зарегистрироваться / войти</td><td>You can sign up for free.</td></tr>\n<tr><td>fill in / fill out</td><td>заполнить (форму)</td><td>Please fill out this form.</td></tr>\n<tr><td>hold on / hang on</td><td>подождать</td><td>Hold on a second, please.</td></tr>\n<tr><td>pass on</td><td>передать</td><td>I'll pass it on to our team.</td></tr>\n<tr><td>go through</td><td>пройти (о платеже); просмотреть</td><td>The payment didn't go through.</td></tr>\n<tr><td>run out of</td><td>закончиться (о запасе)</td><td>We've run out of size M.</td></tr>\n<tr><td>turn on / turn off</td><td>включить / выключить</td><td>Turn off your phone and turn it on again.</td></tr>\n<tr><td>come up</td><td>возникнуть (о проблеме)</td><td>If any issue comes up, let us know.</td></tr></table>\n<p>💡 Если клиент пишет <i>«The payment didn't go through»</i> — это значит «платёж не прошёл», а не «не прошёл через».</p>",
+    "examples": [
+     [
+      "Thank you for reaching out! I'll look into it.",
+      "Спасибо, что обратились! Я разберусь."
+     ],
+     [
+      "I'll get back to you within an hour.",
+      "Я вернусь к вам с ответом в течение часа."
+     ],
+     [
+      "I'm following up on your ticket.",
+      "Пишу повторно по вашей заявке."
+     ],
+     [
+      "Your payment didn't go through.",
+      "Ваш платёж не прошёл."
+     ]
+    ],
+    "chunks": [
+     [
+      "I'll look into it right away.",
+      "Я сразу же этим займусь."
+     ],
+     [
+      "I'll get back to you as soon as I can.",
+      "Я вернусь к вам, как только смогу."
+     ],
+     [
+      "Just following up on my last message.",
+      "Просто напоминаю о моём прошлом сообщении."
+     ],
+     [
+      "Thanks for reaching out!",
+      "Спасибо, что написали!"
+     ],
+     [
+      "Let's sort this out together.",
+      "Давайте решим это вместе."
+     ],
+     [
+      "Hold on a moment, please.",
+      "Минутку, пожалуйста."
+     ],
+     [
+      "I'll pass your feedback on to the team.",
+      "Я передам ваш отзыв команде."
+     ],
+     [
+      "We've run out of this item.",
+      "Этот товар закончился."
+     ]
+    ],
+    "exercises": [
+     {
+      "q": "I'll ___ it and get back to you. (разберусь)",
+      "options": [
+       "look into",
+       "look for",
+       "look at"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Thank you for ___ out!",
+      "options": [
+       "reaching",
+       "getting",
+       "taking"
+      ],
+      "a": 0
+     },
+     {
+      "q": "I'll get ___ to you in 10 minutes.",
+      "options": [
+       "up",
+       "back",
+       "out"
+      ],
+      "a": 1
+     },
+     {
+      "q": "«The payment didn't go through» означает:",
+      "options": [
+       "Платёж не прошёл",
+       "Платёж прошёл",
+       "Платёж отменили вы"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Please ___ out this form.",
+      "options": [
+       "fill",
+       "full",
+       "feel"
+      ],
+      "a": 0
+     },
+     {
+      "q": "We have ___ out of size S.",
+      "options": [
+       "run",
+       "gone",
+       "made"
+      ],
+      "a": 0
+     },
+     {
+      "q": "I'll ___ your request on to our technical team.",
+      "options": [
+       "pass",
+       "give",
+       "send"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Впишите: Let me find ___ for you. (узнаю)",
+      "input": true,
+      "answers": [
+       "out"
+      ]
+     },
+     {
+      "q": "Впишите: Please hold ___ a second.",
+      "input": true,
+      "answers": [
+       "on"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "kind": "grammar",
+   "key": "g12",
+   "position": 11,
+   "data": {
+    "id": "g12",
+    "title": "Устойчивые выражения и сочетания",
+    "why": "В английском слова «дружат» парами: place an order, process a refund. Дословный перевод с русского часто звучит странно.",
+    "theory": "\n<p><b>Коллокации</b> — слова, которые обычно используются вместе. Их не нужно «понимать» — их нужно <b>запомнить парой</b>.</p>\n<h3>Глагол + существительное</h3>\n<table><tr><th>Говорим так ✅</th><th>Не так ❌</th><th>Перевод</th></tr>\n<tr><td><b>place</b> an order</td><td>make an order</td><td>сделать заказ</td></tr>\n<tr><td><b>process</b> a refund</td><td>do a refund</td><td>оформить возврат</td></tr>\n<tr><td><b>issue</b> a refund</td><td>give back money</td><td>выдать возврат</td></tr>\n<tr><td><b>make</b> a mistake</td><td>do a mistake</td><td>сделать ошибку</td></tr>\n<tr><td><b>make</b> a payment</td><td>do a payment</td><td>произвести оплату</td></tr>\n<tr><td><b>take</b> a look</td><td>make a look</td><td>посмотреть</td></tr>\n<tr><td><b>open / raise</b> a ticket</td><td>make a ticket</td><td>создать заявку</td></tr>\n<tr><td><b>file</b> a complaint</td><td>write a complaint</td><td>подать жалобу</td></tr>\n<tr><td><b>solve / resolve</b> an issue</td><td>decide a problem</td><td>решить проблему</td></tr>\n<tr><td><b>give</b> an update</td><td>make an update to the client</td><td>сообщить новости</td></tr>\n<tr><td><b>have</b> a question</td><td>be a question</td><td>иметь вопрос</td></tr></table>\n<h3>Готовые выражения</h3>\n<table><tr><td><b>on hold</b></td><td>на удержании, в ожидании</td></tr>\n<tr><td><b>in stock / out of stock</b></td><td>в наличии / нет в наличии</td></tr>\n<tr><td><b>on the way</b></td><td>в пути</td></tr>\n<tr><td><b>by mistake</b></td><td>по ошибке</td></tr>\n<tr><td><b>for free / free of charge</b></td><td>бесплатно</td></tr>\n<tr><td><b>at no extra cost</b></td><td>без доплаты</td></tr>\n<tr><td><b>in advance</b></td><td>заранее</td></tr>\n<tr><td><b>on behalf of</b></td><td>от имени</td></tr>\n<tr><td><b>in that case</b></td><td>в таком случае</td></tr>\n<tr><td><b>just in case</b></td><td>на всякий случай</td></tr>\n<tr><td><b>as far as I know</b></td><td>насколько я знаю</td></tr>\n<tr><td><b>to be honest</b></td><td>честно говоря</td></tr></table>\n<p>⚠️ <b>make</b> vs <b>do</b>: make — создаём результат (a mistake, a payment, a decision); do — выполняем действие (do your best, do me a favor, do a test).</p>",
+    "examples": [
+     [
+      "You placed the order on Monday.",
+      "Вы сделали заказ в понедельник."
+     ],
+     [
+      "I've processed your refund.",
+      "Я оформила ваш возврат."
+     ],
+     [
+      "Let me take a look.",
+      "Давайте я посмотрю."
+     ],
+     [
+      "The item is on the way.",
+      "Товар в пути."
+     ],
+     [
+      "Just in case, here is the link again.",
+      "На всякий случай, вот ссылка ещё раз."
+     ]
+    ],
+    "chunks": [
+     [
+      "Let me take a quick look.",
+      "Давайте я быстро посмотрю."
+     ],
+     [
+      "I've opened a ticket for you.",
+      "Я создала для вас заявку."
+     ],
+     [
+      "We'll replace it at no extra cost.",
+      "Мы заменим это без доплаты."
+     ],
+     [
+      "It was charged by mistake.",
+      "Это списали по ошибке."
+     ],
+     [
+      "In that case, I can offer you a refund.",
+      "В таком случае я могу предложить возврат."
+     ],
+     [
+      "As far as I know, it's available in the Pro plan.",
+      "Насколько я знаю, это есть в тарифе Pro."
+     ],
+     [
+      "Thank you in advance!",
+      "Заранее спасибо!"
+     ],
+     [
+      "I'm writing on behalf of the support team.",
+      "Пишу от имени команды поддержки."
+     ],
+     [
+      "It's a common question.",
+      "Это частый вопрос."
+     ],
+     [
+      "No worries at all!",
+      "Совсем не беспокойтесь! / Ничего страшного!"
+     ],
+     [
+      "Sorry for the wait.",
+      "Извините за ожидание."
+     ],
+     [
+      "You're all set!",
+      "Всё готово! (всё настроено/сделано)"
+     ]
+    ],
+    "exercises": [
+     {
+      "q": "When did you ___ the order?",
+      "options": [
+       "make",
+       "place",
+       "do"
+      ],
+      "a": 1
+     },
+     {
+      "q": "I'm sorry, I ___ a mistake.",
+      "options": [
+       "did",
+       "made",
+       "had"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Let me ___ a look.",
+      "options": [
+       "take",
+       "make",
+       "do"
+      ],
+      "a": 0
+     },
+     {
+      "q": "I have ___ your refund. (оформила)",
+      "options": [
+       "processed",
+       "made",
+       "decided"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The item is ___ stock right now. (в наличии)",
+      "options": [
+       "on",
+       "in",
+       "at"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Your package is ___ the way.",
+      "options": [
+       "in",
+       "on",
+       "at"
+      ],
+      "a": 1
+     },
+     {
+      "q": "We were charged ___ mistake.",
+      "options": [
+       "by",
+       "on",
+       "with"
+      ],
+      "a": 0
+     },
+     {
+      "q": "«Всё готово!» клиенту:",
+      "options": [
+       "You're all set!",
+       "You're all ready done!",
+       "It is all made!"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Впишите: We'll replace it at no extra ___. (без доплаты)",
+      "input": true,
+      "answers": [
+       "cost",
+       "charge"
+      ]
+     },
+     {
+      "q": "Впишите: Thank you in ___! (заранее)",
+      "input": true,
+      "answers": [
+       "advance"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q01",
+   "position": 0,
+   "data": {
+    "q": "Tell me about yourself.",
+    "ru": "Расскажите о себе.",
+    "tip": "Самый первый вопрос почти всегда. 4–5 предложений: имя, откуда, опыт/навыки, почему поддержка. Не рассказывайте о семье и хобби подробно.",
+    "model": "My name is Aikol. I'm from Kyrgyzstan. I'm a friendly and patient person, and I like helping people. I have good computer skills and I type fast. I want to work in customer support because I enjoy solving problems and talking with people.",
+    "template": "My name is ___. I'm from ___. I'm a ___ and ___ person. I have experience in ___. I want to work in customer support because ___.",
+    "keys": [
+     [
+      "name|i'm|i am",
+      "имя / кто вы"
+     ],
+     [
+      "from",
+      "откуда вы"
+     ],
+     [
+      "experience|skills|work",
+      "опыт или навыки"
+     ],
+     [
+      "support|help|customer",
+      "почему поддержка"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q02",
+   "position": 1,
+   "data": {
+    "q": "Why do you want to work in customer support?",
+    "ru": "Почему вы хотите работать в поддержке клиентов?",
+    "tip": "Покажите, что вам нравится помогать людям и решать проблемы. Можно упомянуть удалённую работу как плюс, но не как главную причину.",
+    "model": "I like helping people and solving problems. When a customer is happy after our chat, I feel happy too. I'm patient and I like to learn new things. Customer support is a great job for me.",
+    "template": "I like ___. When a customer ___, I feel ___. I'm ___ and ___.",
+    "keys": [
+     [
+      "help|helping",
+      "помогать людям"
+     ],
+     [
+      "problem|solve|solving",
+      "решать проблемы"
+     ],
+     [
+      "like|enjoy|love",
+      "что вам нравится"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q03",
+   "position": 2,
+   "data": {
+    "q": "Do you have any experience in customer support?",
+    "ru": "У вас есть опыт в поддержке клиентов?",
+    "tip": "Если опыта нет — не говорите просто «No». Расскажите о похожем опыте: работа с людьми, продажи, помощь друзьям с техникой, обучение. Скажите, что быстро учитесь.",
+    "model": "I don't have official experience in customer support yet, but I have worked with people before. I often help my friends and family with apps and online problems. I learn fast, and I have studied customer service phrases and tools.",
+    "template": "I don't have official experience yet, but I ___. I often help ___. I learn fast and I have studied ___.",
+    "keys": [
+     [
+      "experience",
+      "слово experience"
+     ],
+     [
+      "but|however",
+      "«но» — переход к плюсам"
+     ],
+     [
+      "learn|learning|fast|quickly",
+      "быстро учитесь"
+     ],
+     [
+      "help|worked|work",
+      "похожий опыт"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q04",
+   "position": 3,
+   "data": {
+    "q": "What is good customer service for you?",
+    "ru": "Что для вас хороший сервис?",
+    "tip": "Назовите 3–4 качества: быстро, вежливо, понятно, решить проблему, проявить эмпатию.",
+    "model": "Good customer service is fast, polite and clear. The agent listens to the customer, shows empathy and solves the problem. The customer should feel happy and respected after the chat.",
+    "template": "Good customer service is ___, ___ and ___. The agent ___ and ___.",
+    "keys": [
+     [
+      "fast|quick",
+      "скорость"
+     ],
+     [
+      "polite|friendly|kind",
+      "вежливость"
+     ],
+     [
+      "solve|solution|help",
+      "решение проблемы"
+     ],
+     [
+      "listen|empathy|understand",
+      "эмпатия"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q05",
+   "position": 4,
+   "data": {
+    "q": "How do you deal with an angry customer?",
+    "ru": "Как вы работаете с рассерженным клиентом?",
+    "tip": "Очень важный вопрос! Формула: сохраняю спокойствие → слушаю → извиняюсь и показываю понимание → предлагаю решение → проверяю, доволен ли клиент.",
+    "model": "First, I stay calm and I don't take it personally. I listen to the customer carefully. Then I apologize and show that I understand the problem. After that, I find a solution or I ask my supervisor for help. Finally, I check that the customer is happy.",
+    "template": "First, I stay ___. I ___ carefully. Then I ___. After that, I ___. Finally, I ___.",
+    "keys": [
+     [
+      "calm",
+      "сохраняю спокойствие"
+     ],
+     [
+      "listen",
+      "слушаю"
+     ],
+     [
+      "sorry|apologi|understand|empathy",
+      "извинения / понимание"
+     ],
+     [
+      "solution|solve|fix|help",
+      "решение"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q06",
+   "position": 5,
+   "data": {
+    "q": "What do you do if you don't know the answer to a customer's question?",
+    "ru": "Что вы делаете, если не знаете ответа на вопрос клиента?",
+    "tip": "Никогда не выдумывайте ответ! Скажите: проверю в базе знаний, спрошу коллегу/руководителя, попрошу клиента подождать, держу клиента в курсе.",
+    "model": "I never guess. I ask the customer to wait a moment, and I check our knowledge base. If I still can't find the answer, I ask my supervisor or my team. I keep the customer updated.",
+    "template": "I never ___. I ask the customer to ___. I check ___. If I can't find the answer, I ask ___.",
+    "keys": [
+     [
+      "check|knowledge base|look",
+      "проверю информацию"
+     ],
+     [
+      "ask|supervisor|team|colleague",
+      "спрошу команду"
+     ],
+     [
+      "wait|moment",
+      "попрошу подождать"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q07",
+   "position": 6,
+   "data": {
+    "q": "Can you handle several chats at the same time?",
+    "ru": "Можете ли вы вести несколько чатов одновременно?",
+    "tip": "Работодатели часто спрашивают про 2–3 чата одновременно и скорость печати. Узнайте свою скорость в разделе «Печать» и назовите её.",
+    "model": "Yes, I can. I'm organized and I type fast, about 40 words per minute. I use saved replies, and I always check the name and the problem before I answer, so I don't mix up customers.",
+    "template": "Yes, I can. I'm ___ and I type ___ words per minute. I use ___.",
+    "keys": [
+     [
+      "yes|can",
+      "да, могу"
+     ],
+     [
+      "type|typing|words per minute|wpm",
+      "скорость печати"
+     ],
+     [
+      "organized|organised|focus|attention",
+      "организованность"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q08",
+   "position": 7,
+   "data": {
+    "q": "What are your strengths?",
+    "ru": "Ваши сильные стороны?",
+    "tip": "Назовите 2–3 качества и коротко докажите каждое. Подходящие: patient, friendly, responsible, fast learner, attention to detail, good with computers.",
+    "model": "I'm patient and friendly. I'm also a fast learner. For example, I learn new apps very quickly. I'm responsible, and I always finish my work on time.",
+    "template": "I'm ___ and ___. I'm also ___. For example, ___.",
+    "keys": [
+     [
+      "patient|friendly|responsible|learner|organized|kind|calm",
+      "качества"
+     ],
+     [
+      "example|for example|because",
+      "пример/доказательство"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q09",
+   "position": 8,
+   "data": {
+    "q": "What is your weakness?",
+    "ru": "Ваша слабая сторона?",
+    "tip": "Назовите реальную, но не критичную слабость и скажите, что вы с ней делаете. Для вас отличный честный вариант — английский, который вы активно улучшаете.",
+    "model": "My English is not perfect yet, but I'm working on it every day. I study customer service phrases and I practice with role-plays. My writing is better every week.",
+    "template": "My weakness is ___, but I'm working on it. I ___ every day.",
+    "keys": [
+     [
+      "but",
+      "«но» — переход к улучшению"
+     ],
+     [
+      "work|working|improve|practice|study|learn",
+      "как вы работаете над этим"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q10",
+   "position": 9,
+   "data": {
+    "q": "Why should we hire you?",
+    "ru": "Почему мы должны нанять вас?",
+    "tip": "Коротко объедините свои плюсы: навыки + характер + мотивация + доступность.",
+    "model": "I'm patient, polite and I learn fast. I really want to grow in customer support. I'm available full-time, and I have a quiet place to work and fast internet. I will do my best for your customers.",
+    "template": "I'm ___, ___ and ___. I really want ___. I'm available ___.",
+    "keys": [
+     [
+      "patient|polite|friendly|fast|responsible",
+      "ваши качества"
+     ],
+     [
+      "available|time|hours",
+      "доступность"
+     ],
+     [
+      "want|motivated|best",
+      "мотивация"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q11",
+   "position": 10,
+   "data": {
+    "q": "What hours can you work? Can you work night shifts or weekends?",
+    "ru": "В какие часы вы можете работать? Ночные смены, выходные?",
+    "tip": "Клиенты на Upwork часто из США. Знайте разницу во времени: Бишкек (GMT+6) на 11 часов впереди Нью-Йорка зимой. Назовите конкретные часы.",
+    "model": "I'm available full-time, 40 hours per week. I can work in US time zones, including night shifts. I can also work on weekends if needed.",
+    "template": "I'm available ___ hours per week. I can work ___. I can also ___.",
+    "keys": [
+     [
+      "hours|full-time|full time|part-time",
+      "количество часов"
+     ],
+     [
+      "night|shift|weekend|time zone|timezone",
+      "смены / часовой пояс"
+     ],
+     [
+      "can|available",
+      "доступность"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q12",
+   "position": 11,
+   "data": {
+    "q": "How do you work under pressure?",
+    "ru": "Как вы работаете под давлением / в стрессе?",
+    "tip": "Покажите, что вы сохраняете спокойствие и умеете расставлять приоритеты.",
+    "model": "I stay calm and I focus on one task at a time. I make a list and start with the most important things. I also take short breaks to stay fresh.",
+    "template": "I stay ___ and I focus on ___. I start with ___.",
+    "keys": [
+     [
+      "calm",
+      "спокойствие"
+     ],
+     [
+      "focus|priorit|important|list",
+      "приоритеты"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q13",
+   "position": 12,
+   "data": {
+    "q": "Tell me about a time you solved a difficult problem.",
+    "ru": "Расскажите о случае, когда вы решили сложную проблему.",
+    "tip": "Используйте Past Simple и схему: Ситуация → Что я сделала → Результат. Можно взять пример из жизни.",
+    "model": "Last year my friend couldn't log in to her bank app. She was very upset. I stayed calm, I asked her some questions, and we reset her password together. After that, the app worked and she was very happy.",
+    "template": "Last year ___. He/She was ___. I ___ and ___. After that, ___.",
+    "keys": [
+     [
+      "was|were|had|couldn't|could not",
+      "Past Simple — ситуация"
+     ],
+     [
+      "i (asked|helped|found|checked|reset|called|stayed|fixed|solved)",
+      "что вы сделали"
+     ],
+     [
+      "after that|finally|result|happy|worked",
+      "результат"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q14",
+   "position": 13,
+   "data": {
+    "q": "What tools or software do you know?",
+    "ru": "Какие программы и инструменты вы знаете?",
+    "tip": "Популярные в поддержке: Zendesk, Intercom, Freshdesk, LiveChat, HubSpot, Gorgias (e-commerce), Slack, Google Docs/Sheets, Trello. Посмотрите видео-обзоры 2–3 из них до собеседования.",
+    "model": "I know Google Docs, Google Sheets and Slack. I have also learned the basics of Zendesk and Intercom. I learn new tools very quickly.",
+    "template": "I know ___ and ___. I have also learned the basics of ___. I learn new tools ___.",
+    "keys": [
+     [
+      "google|slack|zendesk|intercom|freshdesk|livechat|hubspot|excel|trello|gorgias",
+      "названия программ"
+     ],
+     [
+      "learn|quick|fast",
+      "быстро осваиваете"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q15",
+   "position": 14,
+   "data": {
+    "q": "What is your expected rate?",
+    "ru": "Какую ставку вы ожидаете?",
+    "tip": "На Upwork обычно ставка в час. Для старта новичку реально $4–8/час. Назовите цифру спокойно и добавьте, что вы открыты к обсуждению.",
+    "model": "My rate is 6 dollars per hour. But I'm open to discussing it, and I'm flexible for a long-term project.",
+    "template": "My rate is ___ dollars per hour. But I'm open to ___.",
+    "keys": [
+     [
+      "dollar|\\$|\\d",
+      "сумма"
+     ],
+     [
+      "hour",
+      "в час"
+     ],
+     [
+      "open|flexible|discuss",
+      "открыты к обсуждению"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q16",
+   "position": 15,
+   "data": {
+    "q": "Do you have any questions for us?",
+    "ru": "У вас есть к нам вопросы?",
+    "tip": "Всегда задавайте 1–2 вопроса — это показывает интерес. Хорошие вопросы ниже в модельном ответе.",
+    "model": "Yes, thank you. What does a typical day look like in this job? And which tools does your team use?",
+    "template": "Yes, thank you. What does ___? And which ___?",
+    "keys": [
+     [
+      "\\?",
+      "вопрос (со знаком ?)"
+     ],
+     [
+      "what|which|how|when|who",
+      "вопросительное слово"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q17",
+   "position": 16,
+   "data": {
+    "q": "Tell me about your workplace and internet connection.",
+    "ru": "Расскажите о вашем рабочем месте и интернете.",
+    "tip": "Для удалённой работы это важно. Упомяните тихое место, ноутбук, стабильный интернет, наушники с микрофоном, резервный интернет.",
+    "model": "I have a quiet room, a laptop and a headset. My internet is fast and stable. I also have mobile internet as a backup.",
+    "template": "I have a quiet ___, a ___ and a ___. My internet is ___. I also have ___.",
+    "keys": [
+     [
+      "quiet|room|office|desk",
+      "рабочее место"
+     ],
+     [
+      "internet|connection",
+      "интернет"
+     ],
+     [
+      "laptop|computer|headset|backup",
+      "техника / резерв"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "interview",
+   "key": "q18",
+   "position": 17,
+   "data": {
+    "q": "A customer asks for a refund, but company policy doesn't allow it. What do you do?",
+    "ru": "Клиент просит возврат, но правила компании не позволяют. Что вы сделаете?",
+    "tip": "Покажите вежливый отказ: эмпатия → объяснение правила → альтернатива.",
+    "model": "I show empathy first. Then I politely explain our policy. After that, I offer an alternative, for example a discount or a replacement. If the customer is still unhappy, I ask my supervisor.",
+    "template": "I show ___ first. Then I politely explain ___. After that, I offer ___.",
+    "keys": [
+     [
+      "empathy|sorry|understand|apologi",
+      "эмпатия"
+     ],
+     [
+      "explain|policy",
+      "объяснение правил"
+     ],
+     [
+      "offer|alternative|discount|replacement|instead",
+      "альтернатива"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "survival",
+   "key": "main",
+   "position": 0,
+   "data": {
+    "items": [
+     [
+      "Sorry, could you repeat that, please?",
+      "Извините, не могли бы вы повторить?"
+     ],
+     [
+      "Could you speak a little slower, please?",
+      "Не могли бы вы говорить чуть медленнее?"
+     ],
+     [
+      "Sorry, I didn't catch that.",
+      "Извините, я не расслышала."
+     ],
+     [
+      "Do you mean ...?",
+      "Вы имеете в виду ...?"
+     ],
+     [
+      "That's a good question. Let me think for a second.",
+      "Хороший вопрос. Дайте подумать секунду."
+     ],
+     [
+      "Could you write it in the chat, please?",
+      "Не могли бы вы написать это в чат?"
+     ],
+     [
+      "Sorry, my internet connection is unstable. Can you hear me now?",
+      "Извините, интернет нестабилен. Вы меня слышите?"
+     ],
+     [
+      "Thank you for your time. I look forward to hearing from you.",
+      "Спасибо за ваше время. Жду вашего ответа."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "upwork",
+   "key": "main",
+   "position": 0,
+   "data": {
+    "title": [
+     "Customer Support Agent | Live Chat & Email Support",
+     "Friendly Chat Support Specialist | Zendesk, Intercom",
+     "Live Chat Agent | E-commerce Customer Service"
+    ],
+    "overview": "Hi! I'm Aikol, a friendly and patient customer support agent.\n\nI can help your business with:\n- Live chat support\n- Email support and tickets\n- Order, shipping and refund questions\n- Simple technical problems (login, passwords, app issues)\n\nWhy work with me:\n- I reply fast and politely\n- I type about 40 words per minute\n- I'm available full-time, including US hours and weekends\n- I have a quiet workplace and stable internet\n- I learn new tools quickly (Zendesk, Intercom, Google Docs, Slack)\n\nLet's talk about how I can help your customers!",
+    "proposal": "Hi [Client name],\n\nI read your job post, and I'm interested in the chat support position.\n\nI'm a patient and friendly person, and I enjoy solving customer problems. I can handle [orders / refunds / technical questions] in live chat and email. I'm available [full-time / your hours], and I have stable internet and a quiet workplace.\n\nI'm ready to start this week, and I'm happy to do a short test chat.\n\nThank you for your time!\nAikol",
+    "tips": [
+     "Фото профиля: светлый фон, улыбка, деловая одежда — это сильно повышает доверие.",
+     "Подавайтесь на вакансии с пометкой «Entry level» и на свежие (до 24 часов) — там меньше конкурентов.",
+     "Отвечайте на первый вопрос из вакансии в начале письма — это показывает, что вы прочитали пост.",
+     "Пишите письмо коротко: 5–8 предложений. Клиенты не читают длинные письма.",
+     "Многие клиенты дают тестовое задание: ответить на 3–5 сообщений клиента письменно. Тренируйтесь в разделе «Ролевые чаты».",
+     "Пройдите в Upwork бесплатные «Skill tests» по английскому и customer service, если они доступны, и добавьте в профиль навыки: Customer Support, Live Chat, Email Support, Zendesk.",
+     "Сделайте 10–15 откликов в неделю. Первый заказ — самый трудный; ставку можно поднять после 2–3 хороших отзывов."
+    ]
+   }
+  },
+  {
+   "kind": "roleplay",
+   "key": "r1",
+   "position": 0,
+   "data": {
+    "id": "r1",
+    "title": "Где мой заказ?",
+    "level": 1,
+    "customer": "Emily",
+    "avatar": "👩",
+    "situation": "Клиентка ждёт заказ 10 дней. Обещали 5–7. В системе: заказ #5521 задержан на складе, отправят завтра, придёт через 3 дня.",
+    "steps": [
+     {
+      "customer": "Hi, I ordered a dress 10 days ago and it still hasn't arrived. Where is my order??",
+      "goal": "Поздоровайтесь, представьтесь, проявите эмпатию и попросите номер заказа.",
+      "checks": [
+       "greet",
+       "empathy",
+       "question",
+       [
+        "order number|order id|number",
+        "просите номер заказа"
+       ]
+      ],
+      "model": "Hi Emily! My name is Aikol. I'm sorry to hear that your order hasn't arrived yet. Could you please send me your order number?"
+     },
+     {
+      "customer": "It's 5521.",
+      "goal": "Поблагодарите и попросите подождать, пока вы проверяете.",
+      "checks": [
+       "thanks",
+       "hold"
+      ],
+      "model": "Thank you! Let me check that for you. Could you please wait a moment?"
+     },
+     {
+      "customer": "Ok, I'm waiting.",
+      "goal": "Объясните: была задержка на складе, заказ отправят завтра, он придёт через 3 дня. Извинитесь.",
+      "checks": [
+       [
+        "delay|delayed",
+        "слово delay"
+       ],
+       [
+        "warehouse",
+        "склад"
+       ],
+       [
+        "tomorrow",
+        "отправят завтра"
+       ],
+       [
+        "3 days|three days|in 3|within 3",
+        "срок 3 дня"
+       ],
+       "empathy"
+      ],
+      "model": "Thank you for waiting. I checked your order. Unfortunately, there was a delay in our warehouse. Your order will be shipped tomorrow, and it will arrive in 3 days. I apologize for the inconvenience."
+     },
+     {
+      "customer": "Ok, thanks. Can I get the tracking number?",
+      "goal": "Скажите, что пришлёте трек-номер по email, как только заказ отправят. Спросите, есть ли ещё вопросы.",
+      "checks": [
+       [
+        "tracking",
+        "трек-номер"
+       ],
+       [
+        "email",
+        "по email"
+       ],
+       "closing"
+      ],
+      "model": "Of course! I will send you the tracking number by email as soon as your order is shipped. Is there anything else I can help you with?"
+     },
+     {
+      "customer": "No, that's all. Thank you!",
+      "goal": "Тепло попрощайтесь.",
+      "checks": [
+       "thanks",
+       [
+        "great day|nice day|good day|bye|take care|wonderful",
+        "пожелание / прощание"
+       ]
+      ],
+      "model": "You're welcome, Emily! Thank you for contacting us. Have a great day!"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "roleplay",
+   "key": "r2",
+   "position": 1,
+   "data": {
+    "id": "r2",
+    "title": "Не могу войти в аккаунт",
+    "level": 1,
+    "customer": "Mark",
+    "avatar": "👨",
+    "situation": "Клиент забыл пароль. Решение: нажать «Forgot password?» на странице входа, ввести email, открыть письмо и создать новый пароль.",
+    "steps": [
+     {
+      "customer": "Hello. I can't log in to my account. It says my password is wrong.",
+      "goal": "Поздоровайтесь, проявите эмпатию и уточните email аккаунта.",
+      "checks": [
+       "greet",
+       "empathy",
+       [
+        "email",
+        "спросите email"
+       ]
+      ],
+      "model": "Hi Mark! I'm sorry for the trouble. I'm happy to help. Could you please confirm the email address for your account?"
+     },
+     {
+      "customer": "mark.brown@gmail.com",
+      "goal": "Поблагодарите и дайте инструкцию по шагам (First... Then...): нажать Forgot password, ввести email, проверить почту.",
+      "checks": [
+       "thanks",
+       [
+        "forgot password|reset",
+        "Forgot password / reset"
+       ],
+       [
+        "first|then|after that|step",
+        "шаги: First / Then"
+       ],
+       [
+        "click|tap|go to|enter|open",
+        "глаголы-инструкции"
+       ]
+      ],
+      "model": "Thank you! Please follow these steps: First, go to the login page and click \"Forgot password?\". Then, enter your email address. After that, open the email from us and create a new password."
+     },
+     {
+      "customer": "I did it but I didn't get any email.",
+      "goal": "Посоветуйте проверить папку «Спам» и подождать пару минут. Предложите отправить ссылку ещё раз.",
+      "checks": [
+       [
+        "spam|junk",
+        "папка Спам"
+       ],
+       [
+        "minute|wait",
+        "подождать"
+       ],
+       [
+        "send|resend|again",
+        "отправить снова"
+       ]
+      ],
+      "model": "I understand. Please check your spam folder and wait 2–3 minutes. If the email is still not there, I can send the link again for you."
+     },
+     {
+      "customer": "Oh, it was in spam! It works now. Thanks a lot!",
+      "goal": "Порадуйтесь за клиента, спросите про другие вопросы и попрощайтесь.",
+      "checks": [
+       [
+        "glad|great|happy|good news|awesome|perfect",
+        "радость за клиента"
+       ],
+       "closing"
+      ],
+      "model": "I'm glad it works now! Is there anything else I can help you with? Have a nice day, Mark!"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "roleplay",
+   "key": "r3",
+   "position": 2,
+   "data": {
+    "id": "r3",
+    "title": "Списали деньги дважды",
+    "level": 2,
+    "customer": "Sarah",
+    "avatar": "👩‍💼",
+    "situation": "С карты клиентки списали $29 два раза. Вы видите двойное списание. Вы оформляете возврат одного платежа, деньги придут за 3–5 рабочих дней.",
+    "steps": [
+     {
+      "customer": "I was charged twice for my subscription this month! $29 two times. This is not ok.",
+      "goal": "Поздоровайтесь, извинитесь, проявите понимание и скажите, что проверите.",
+      "checks": [
+       "greet",
+       "empathy",
+       [
+        "check|look",
+        "скажите, что проверите"
+       ]
+      ],
+      "model": "Hi Sarah! I'm really sorry about this, and I understand your concern. Let me check your account right now."
+     },
+     {
+      "customer": "Ok please be quick.",
+      "goal": "Подтвердите, что видите двойное списание, и скажите, что уже оформили возврат (Present Perfect: I have...).",
+      "checks": [
+       [
+        "twice|two charges|double|charged",
+        "подтверждение двойного списания"
+       ],
+       [
+        "refund",
+        "возврат"
+       ],
+       [
+        "have|'ve|has been",
+        "Present Perfect (I have refunded...)"
+       ]
+      ],
+      "model": "Thank you for waiting. I can see that you were charged twice. I have already refunded one payment of $29."
+     },
+     {
+      "customer": "When will I get my money back?",
+      "goal": "Назовите срок: 3–5 рабочих дней. Скажите, что пришлёте подтверждение на email.",
+      "checks": [
+       [
+        "business days|working days|3-5|3–5|3 to 5",
+        "срок 3–5 рабочих дней"
+       ],
+       [
+        "email|confirmation",
+        "подтверждение"
+       ]
+      ],
+      "model": "The money will be back on your card in 3–5 business days. I will also send you a confirmation email."
+     },
+     {
+      "customer": "Fine. Thank you.",
+      "goal": "Ещё раз извинитесь за неудобство и завершите чат.",
+      "checks": [
+       [
+        "sorry|apologi|inconvenience",
+        "извинение"
+       ],
+       "closing"
+      ],
+      "model": "You're welcome! Again, I apologize for the inconvenience. Is there anything else I can help you with?"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "roleplay",
+   "key": "r4",
+   "position": 3,
+   "data": {
+    "id": "r4",
+    "title": "Хочу отменить подписку",
+    "level": 2,
+    "customer": "David",
+    "avatar": "🧔",
+    "situation": "Клиент хочет отменить подписку, потому что дорого. Правило: сначала предложите скидку 30% на 3 месяца. Если откажется — отмените, доступ остаётся до конца оплаченного периода (до 30-го числа).",
+    "steps": [
+     {
+      "customer": "Hi. I want to cancel my subscription. It's too expensive for me.",
+      "goal": "Поздоровайтесь, покажите понимание и предложите скидку 30% на 3 месяца (Would you like...?).",
+      "checks": [
+       "greet",
+       "empathy",
+       [
+        "30|discount",
+        "скидка 30%"
+       ],
+       [
+        "would you like|do you want|are you interested",
+        "предложение (Would you like...?)"
+       ]
+      ],
+      "model": "Hi David! I understand. Before you cancel, I can offer you a 30% discount for the next 3 months. Would you like to try it?"
+     },
+     {
+      "customer": "No thanks, I just want to cancel.",
+      "goal": "Скажите, что без проблем, и подтвердите отмену. Объясните, что доступ остаётся до 30-го.",
+      "checks": [
+       [
+        "no problem|of course|sure|certainly|okay|ok",
+        "согласие"
+       ],
+       [
+        "cancel",
+        "отмена"
+       ],
+       [
+        "30|end of|until",
+        "доступ до 30-го"
+       ]
+      ],
+      "model": "No problem, I have cancelled your subscription. You can still use your account until the 30th of this month."
+     },
+     {
+      "customer": "Will you charge me again?",
+      "goal": "Заверьте, что больше списаний не будет. Предложите вернуться в любое время. Завершите вежливо.",
+      "checks": [
+       [
+        "won't|will not|no more|not be charged|no charge",
+        "больше не спишем"
+       ],
+       "closing"
+      ],
+      "model": "No, you won't be charged again. You are welcome back anytime! Is there anything else I can help you with?"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "roleplay",
+   "key": "r5",
+   "position": 4,
+   "data": {
+    "id": "r5",
+    "title": "Приложение вылетает",
+    "level": 2,
+    "customer": "Tom",
+    "avatar": "🧑",
+    "situation": "Приложение закрывается при открытии. Шаги: обновить приложение, перезагрузить телефон. Если не помогло — создать заявку для техкоманды (ответ в течение 24 часов).",
+    "steps": [
+     {
+      "customer": "your app keeps crashing every time i open it",
+      "goal": "Поздоровайтесь, извинитесь и задайте уточняющие вопросы: какое устройство и версия приложения.",
+      "checks": [
+       "greet",
+       "empathy",
+       [
+        "device|phone|iphone|android",
+        "вопрос об устройстве"
+       ],
+       "question"
+      ],
+      "model": "Hi Tom! I'm sorry the app is not working. Could you tell me what device you are using and which version of the app you have?"
+     },
+     {
+      "customer": "iPhone 12. I don't know the version.",
+      "goal": "Дайте шаги: обновить приложение в App Store, перезапустить телефон. Спросите, помогло ли.",
+      "checks": [
+       [
+        "update",
+        "обновить"
+       ],
+       [
+        "restart|reboot|turn off",
+        "перезапуск"
+       ],
+       [
+        "first|then|after that",
+        "шаги"
+       ],
+       "question"
+      ],
+      "model": "Thank you! Please try these steps: First, update the app in the App Store. Then, restart your phone. After that, open the app again. Is it working now?"
+     },
+     {
+      "customer": "No, still crashing.",
+      "goal": "Извинитесь, скажите, что передадите проблему тех. команде (ticket / forward / escalate), назовите срок 24 часа.",
+      "checks": [
+       "empathy",
+       [
+        "ticket|forward|escalate|technical team|tech team",
+        "передача тех. команде"
+       ],
+       [
+        "24 hours|within",
+        "срок ответа"
+       ]
+      ],
+      "model": "I'm sorry the problem is still there. I have created a ticket for our technical team. They will contact you by email within 24 hours."
+     },
+     {
+      "customer": "ok",
+      "goal": "Поблагодарите за терпение и завершите чат.",
+      "checks": [
+       [
+        "patience|understanding|waiting",
+        "благодарность за терпение"
+       ],
+       "closing"
+      ],
+      "model": "Thank you for your patience, Tom. Is there anything else I can help you with? Have a nice day!"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "roleplay",
+   "key": "r6",
+   "position": 5,
+   "data": {
+    "id": "r6",
+    "title": "Пришёл не тот товар",
+    "level": 2,
+    "customer": "Linda",
+    "avatar": "👵",
+    "situation": "Клиентка заказала синюю кофту размера M, пришла красная размера L. Решение: бесплатная замена, курьер заберёт неправильный товар, новый придёт за 5 рабочих дней.",
+    "steps": [
+     {
+      "customer": "Hello, I ordered a blue sweater, size M. But I got a red one, size L!",
+      "goal": "Поздоровайтесь, извинитесь за ошибку, попросите номер заказа и фото товара.",
+      "checks": [
+       "greet",
+       "empathy",
+       [
+        "order number|order",
+        "номер заказа"
+       ],
+       [
+        "photo|picture|screenshot|image",
+        "фото"
+       ]
+      ],
+      "model": "Hello Linda! I'm so sorry for this mistake. Could you please send me your order number and a photo of the item?"
+     },
+     {
+      "customer": "Order 7834. Here is the photo.",
+      "goal": "Поблагодарите и предложите выбор: замена или возврат денег (Would you like...?).",
+      "checks": [
+       "thanks",
+       [
+        "replace|replacement|exchange",
+        "замена"
+       ],
+       [
+        "refund|money back",
+        "возврат"
+       ],
+       "question"
+      ],
+      "model": "Thank you, Linda. I can see the mistake. Would you like a replacement or a refund?"
+     },
+     {
+      "customer": "A replacement, please.",
+      "goal": "Объясните: замена бесплатная, курьер заберёт неправильный товар, новый придёт за 5 рабочих дней.",
+      "checks": [
+       [
+        "free",
+        "бесплатно"
+       ],
+       [
+        "courier|pick up|collect|return",
+        "курьер заберёт товар"
+       ],
+       [
+        "5|five",
+        "срок 5 дней"
+       ]
+      ],
+      "model": "Of course! The replacement is free. Our courier will pick up the red sweater, and your blue sweater in size M will arrive in 5 business days."
+     },
+     {
+      "customer": "Great, thank you so much!",
+      "goal": "Завершите чат вежливо.",
+      "checks": [
+       "closing"
+      ],
+      "model": "You're welcome! Is there anything else I can help you with? Have a wonderful day!"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "roleplay",
+   "key": "r7",
+   "position": 6,
+   "data": {
+    "id": "r7",
+    "title": "Злой клиент требует менеджера",
+    "level": 3,
+    "customer": "Robert",
+    "avatar": "😠",
+    "situation": "Клиент в третий раз пишет о неработающей доставке и требует менеджера. Действия: сохранить спокойствие, извиниться, не спорить, предложить решение — бесплатная экспресс-доставка + передать руководителю, если клиент настаивает.",
+    "steps": [
+     {
+      "customer": "THIS IS THE THIRD TIME I'M WRITING TO YOU!!! Your service is terrible. I want to talk to a manager NOW.",
+      "goal": "Сохраняйте спокойствие. Извинитесь, покажите, что понимаете его чувства, и попросите шанс помочь.",
+      "checks": [
+       [
+        "sorry|apologi",
+        "извинение"
+       ],
+       [
+        "understand|frustrat|upset",
+        "понимание чувств"
+       ],
+       [
+        "help|resolve|fix|chance",
+        "предложение помочь"
+       ]
+      ],
+      "model": "I'm really sorry, Robert. I understand that this is very frustrating, especially after writing three times. I want to help you and resolve this today. Could you please give me a chance?"
+     },
+     {
+      "customer": "Fine. My order 3390 is two weeks late.",
+      "goal": "Поблагодарите, скажите, что проверите (попросите подождать).",
+      "checks": [
+       "thanks",
+       "hold"
+      ],
+      "model": "Thank you, Robert. Let me check your order right now. One moment, please."
+     },
+     {
+      "customer": "...",
+      "goal": "Скажите, что вы отправили новый заказ бесплатной экспресс-доставкой, он придёт завтра.",
+      "checks": [
+       [
+        "free",
+        "бесплатно"
+       ],
+       [
+        "express|fast|priority",
+        "экспресс-доставка"
+       ],
+       [
+        "tomorrow",
+        "завтра"
+       ]
+      ],
+      "model": "Thank you for waiting. I have sent a new order with free express shipping. It will arrive tomorrow."
+     },
+     {
+      "customer": "Ok. But I still want a manager to know about this.",
+      "goal": "Согласитесь и скажите, что передадите случай руководителю. Завершите чат.",
+      "checks": [
+       [
+        "supervisor|manager",
+        "руководитель"
+       ],
+       [
+        "forward|share|tell|report|escalate|inform",
+        "передадите информацию"
+       ],
+       "closing"
+      ],
+      "model": "Of course. I will forward your case to my supervisor. Thank you for your patience. Is there anything else I can help you with?"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "roleplay",
+   "key": "r8",
+   "position": 7,
+   "data": {
+    "id": "r8",
+    "title": "Изменить адрес доставки",
+    "level": 1,
+    "customer": "Kate",
+    "avatar": "👱‍♀️",
+    "situation": "Клиентка хочет поменять адрес доставки. Заказ ещё не отправлен — адрес можно поменять.",
+    "steps": [
+     {
+      "customer": "Hi! Can I change my delivery address? I moved last week.",
+      "goal": "Поздоровайтесь и попросите номер заказа и новый адрес.",
+      "checks": [
+       "greet",
+       [
+        "order",
+        "номер заказа"
+       ],
+       [
+        "address",
+        "новый адрес"
+       ],
+       "polite"
+      ],
+      "model": "Hi Kate! Sure, I can help with that. Could you please send me your order number and your new address?"
+     },
+     {
+      "customer": "Order 2210. New address: 45 Green Street, Boston.",
+      "goal": "Скажите, что обновили адрес (Present Perfect), и повторите новый адрес для подтверждения.",
+      "checks": [
+       [
+        "updated|changed",
+        "адрес обновлён"
+       ],
+       [
+        "have|'ve|has been",
+        "Present Perfect"
+       ],
+       [
+        "45 green",
+        "повтор адреса"
+       ]
+      ],
+      "model": "Thank you! I have updated your address. Your order will be delivered to 45 Green Street, Boston."
+     },
+     {
+      "customer": "Perfect, thanks!",
+      "goal": "Завершите чат.",
+      "checks": [
+       "closing"
+      ],
+      "model": "You're welcome! Is there anything else I can help you with? Have a great day!"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "roleplay",
+   "key": "r9",
+   "position": 8,
+   "data": {
+    "id": "r9",
+    "title": "Промокод не работает",
+    "level": 2,
+    "customer": "Alex",
+    "avatar": "🧑‍🦱",
+    "situation": "Промокод SUMMER20 закончился вчера. По правилам его применить нельзя, но вы можете дать новый код WELCOME10 на 10%.",
+    "steps": [
+     {
+      "customer": "Hey, your promo code SUMMER20 doesn't work!",
+      "goal": "Поздоровайтесь, извинитесь и скажите, что проверите.",
+      "checks": [
+       "greet",
+       "empathy",
+       [
+        "check|look",
+        "проверю"
+       ]
+      ],
+      "model": "Hi Alex! I'm sorry for the trouble. Let me check this code for you."
+     },
+     {
+      "customer": "ok",
+      "goal": "Вежливо сообщите плохую новость (Unfortunately...): код закончился вчера. Предложите альтернативу (However...): код WELCOME10 на 10%.",
+      "checks": [
+       [
+        "unfortunately|i'm afraid|i am afraid",
+        "мягкий отказ (Unfortunately)"
+       ],
+       [
+        "expired|ended|yesterday|not valid",
+        "код закончился"
+       ],
+       [
+        "however|but|instead",
+        "переход к альтернативе"
+       ],
+       [
+        "welcome10",
+        "новый код"
+       ],
+       [
+        "10",
+        "10%"
+       ]
+      ],
+      "model": "Thank you for waiting. Unfortunately, the code SUMMER20 expired yesterday. However, I can give you a new code: WELCOME10. It gives you 10% off your order."
+     },
+     {
+      "customer": "Better than nothing. Thanks.",
+      "goal": "Завершите чат.",
+      "checks": [
+       "closing"
+      ],
+      "model": "You're welcome! Is there anything else I can help you with? Have a nice day!"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "roleplay",
+   "key": "r10",
+   "position": 9,
+   "data": {
+    "id": "r10",
+    "title": "Вопрос, на который вы не знаете ответа",
+    "level": 3,
+    "customer": "Maria",
+    "avatar": "👩‍🦰",
+    "situation": "Клиентка спрашивает, можно ли подключить аккаунт к их CRM-системе. Вы не знаете. Нужно: не выдумывать, попросить подождать, спросить коллег. Ответ команды: да, интеграция есть в тарифе Pro.",
+    "steps": [
+     {
+      "customer": "Hi, can I connect my account to my CRM system? We use Salesforce.",
+      "goal": "Поздоровайтесь. Не выдумывайте ответ: скажите, что уточните у команды, и попросите подождать пару минут.",
+      "checks": [
+       "greet",
+       [
+        "check|ask|confirm|find out",
+        "уточните"
+       ],
+       [
+        "team|colleague|specialist|supervisor",
+        "у команды"
+       ],
+       [
+        "wait|minute|moment",
+        "попросите подождать"
+       ]
+      ],
+      "model": "Hi Maria! That's a great question. Let me check this with our technical team. Could you please wait 2–3 minutes?"
+     },
+     {
+      "customer": "Sure, no problem.",
+      "goal": "Поблагодарите за ожидание и ответьте: да, интеграция с Salesforce есть в тарифе Pro. Предложите перейти на него.",
+      "checks": [
+       [
+        "thank you for waiting|thanks for waiting|thank you for your patience",
+        "спасибо за ожидание"
+       ],
+       [
+        "pro",
+        "тариф Pro"
+       ],
+       [
+        "upgrade|would you like|switch",
+        "предложение перейти"
+       ]
+      ],
+      "model": "Thank you for waiting! Yes, you can connect Salesforce, but this feature is available in the Pro plan. Would you like to upgrade?"
+     },
+     {
+      "customer": "Maybe later. Thanks for the info!",
+      "goal": "Скажите, что всегда рады помочь, и завершите чат.",
+      "checks": [
+       "closing"
+      ],
+      "model": "You're welcome! Feel free to contact us anytime. Is there anything else I can help you with?"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "exam",
+   "key": "main",
+   "position": 0,
+   "data": {
+    "grammar": [
+     {
+      "q": "Our team ___ 24 hours a day.",
+      "options": [
+       "work",
+       "works",
+       "working"
+      ],
+      "a": 1
+     },
+     {
+      "q": "I ___ checking your order now.",
+      "options": [
+       "am",
+       "is",
+       "do"
+      ],
+      "a": 0
+     },
+     {
+      "q": "When ___ you buy the product?",
+      "options": [
+       "do",
+       "did",
+       "have"
+      ],
+      "a": 1
+     },
+     {
+      "q": "I have ___ the link to your email.",
+      "options": [
+       "send",
+       "sent",
+       "sended"
+      ],
+      "a": 1
+     },
+     {
+      "q": "___ you tried restarting the app?",
+      "options": [
+       "Did",
+       "Have",
+       "Are"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Don't worry, I ___ fix it for you.",
+      "options": [
+       "will",
+       "am",
+       "have"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Could you ___ me a screenshot?",
+      "options": [
+       "send",
+       "to send",
+       "sending"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Your order has ___ shipped.",
+      "options": [
+       "be",
+       "been",
+       "being"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Your refund ___ processed yesterday.",
+      "options": [
+       "is",
+       "was",
+       "has"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The package will arrive ___ Friday.",
+      "options": [
+       "in",
+       "on",
+       "at"
+      ],
+      "a": 1
+     },
+     {
+      "q": "We will answer ___ 24 hours.",
+      "options": [
+       "within",
+       "at",
+       "on"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Выберите правильный вопрос:",
+      "options": [
+       "What you need help with?",
+       "What do you need help with?",
+       "What need you help with?"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Выберите правильно: «Я отправила это 5 минут назад».",
+      "options": [
+       "I have sent it 5 minutes ago.",
+       "I sent it 5 minutes ago.",
+       "I send it 5 minutes ago."
+      ],
+      "a": 1
+     },
+     {
+      "q": "Please ___ close this window.",
+      "options": [
+       "not",
+       "don't",
+       "no"
+      ],
+      "a": 1
+     },
+     {
+      "q": "___ you like me to cancel the order?",
+      "options": [
+       "Do",
+       "Would",
+       "Will"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The button is ___ the top of the page.",
+      "options": [
+       "at",
+       "on",
+       "in"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The app ___ open on my phone.",
+      "options": [
+       "don't",
+       "doesn't",
+       "isn't"
+      ],
+      "a": 1
+     },
+     {
+      "q": "I didn't ___ the verification code.",
+      "options": [
+       "get",
+       "got",
+       "gets"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Have you received the email ___?",
+      "options": [
+       "already",
+       "yet",
+       "ago"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Could you tell me ___?",
+      "options": [
+       "what is your email",
+       "what your email is",
+       "what your email"
+      ],
+      "a": 1
+     }
+    ],
+    "situations": [
+     {
+      "q": "Клиент: «Your app is terrible! Nothing works!» Лучший первый ответ:",
+      "options": [
+       "Our app is good. You are wrong.",
+       "I'm sorry you're having trouble. I understand how frustrating this is. Let me help you.",
+       "What?"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Вам нужно 3 минуты, чтобы проверить информацию. Что написать?",
+      "options": [
+       "Wait.",
+       "Could you please wait 2–3 minutes while I check this for you?",
+       "I don't know."
+      ],
+      "a": 1
+     },
+     {
+      "q": "Вы не знаете ответа на вопрос клиента. Лучший вариант:",
+      "options": [
+       "I think yes, maybe.",
+       "Let me check this with my team. One moment, please.",
+       "Ask Google."
+      ],
+      "a": 1
+     },
+     {
+      "q": "Клиент просит то, что запрещено правилами. Лучший вариант:",
+      "options": [
+       "No.",
+       "Unfortunately, I can't do that because of our policy. However, I can offer you...",
+       "This is impossible, sorry, bye."
+      ],
+      "a": 1
+     },
+     {
+      "q": "Как начать чат?",
+      "options": [
+       "Hi! Thank you for contacting us. My name is Aikol. How can I help you today?",
+       "Yes?",
+       "Write your problem."
+      ],
+      "a": 0
+     },
+     {
+      "q": "Как завершить чат?",
+      "options": [
+       "Bye.",
+       "Is there anything else I can help you with? Have a great day!",
+       "Ok, chat closed."
+      ],
+      "a": 1
+     },
+     {
+      "q": "Клиент не отвечает 5 минут. Что написать?",
+      "options": [
+       "Hello?? Where are you?",
+       "Are you still there? If I don't hear from you, I will close this chat. Feel free to contact us anytime.",
+       "Ok, I'm leaving."
+      ],
+      "a": 1
+     },
+     {
+      "q": "Вам нужен номер заказа. Как вежливо спросить?",
+      "options": [
+       "Give me the order number.",
+       "Order number!",
+       "Could you please provide your order number?"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Вы не поняли сообщение клиента. Что написать?",
+      "options": [
+       "I'm sorry, could you please explain it in more detail?",
+       "Your English is bad.",
+       "What do you want?"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Проблема сложная, её решит тех. команда. Что сказать?",
+      "options": [
+       "I can't help you.",
+       "I have created a ticket for our technical team. They will contact you within 24 hours.",
+       "Try again tomorrow."
+      ],
+      "a": 1
+     },
+     {
+      "q": "Клиент благодарит: «Thank you so much!» Ваш ответ:",
+      "options": [
+       "Ok.",
+       "You're welcome! I'm glad I could help.",
+       "Yes."
+      ],
+      "a": 1
+     },
+     {
+      "q": "Вы ждали ответа команды. Чем начать сообщение после ожидания?",
+      "options": [
+       "Thank you for waiting!",
+       "Finally.",
+       "Sorry, I was busy."
+      ],
+      "a": 0
+     },
+     {
+      "q": "Клиент пишет: «I was charged twice». Хороший вопрос-уточнение:",
+      "options": [
+       "Are you sure?",
+       "Could you tell me the date and the amount of the charges?",
+       "Why?"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Как предложить клиенту выбор?",
+      "options": [
+       "Refund or replacement. Choose.",
+       "Would you like a refund or a replacement?",
+       "You need a refund."
+      ],
+      "a": 1
+     },
+     {
+      "q": "Клиент очень зол и требует менеджера. Первый шаг:",
+      "options": [
+       "Stay calm, apologize and show empathy.",
+       "Close the chat.",
+       "Tell him to be polite."
+      ],
+      "a": 0
+     }
+    ],
+    "writing": [
+     {
+      "customer": "Hi, I can't find my order confirmation email. I paid 2 hours ago.",
+      "task": "Начните чат: поздоровайтесь, представьтесь, проявите эмпатию и попросите email, на который сделан заказ.",
+      "checks": [
+       "greet",
+       "name",
+       "empathy",
+       "polite",
+       [
+        "email",
+        "просите email"
+       ]
+      ],
+      "model": "Hi! Thank you for contacting us. My name is Aikol. I'm sorry you can't find the email. Could you please tell me the email address you used for the order?"
+     },
+     {
+      "customer": "The website shows an error when I try to pay. What should I do?",
+      "task": "Дайте инструкцию по шагам: очистить кэш, перезапустить браузер, попробовать снова. Спросите, помогло ли.",
+      "checks": [
+       [
+        "cache",
+        "очистить кэш"
+       ],
+       [
+        "restart|reopen|close",
+        "перезапуск браузера"
+       ],
+       [
+        "first|then|after that",
+        "шаги First/Then"
+       ],
+       [
+        "again",
+        "попробовать снова"
+       ],
+       "question"
+      ],
+      "model": "I'm sorry for the trouble. Please try these steps: First, clear your browser cache. Then, restart your browser. After that, try to pay again. Does it work now?"
+     },
+     {
+      "customer": "Can I get a refund? I bought the course 2 months ago.",
+      "task": "Возврат возможен только в течение 30 дней. Вежливо откажите и предложите альтернативу: скидку 50% на следующий курс.",
+      "checks": [
+       "empathy",
+       [
+        "unfortunately|i'm afraid|i am afraid",
+        "мягкий отказ"
+       ],
+       [
+        "30 days|policy",
+        "правило 30 дней"
+       ],
+       [
+        "however|but|instead",
+        "переход к альтернативе"
+       ],
+       [
+        "50|discount",
+        "скидка 50%"
+       ]
+      ],
+      "model": "I understand your concern. Unfortunately, we can only give refunds within 30 days, according to our policy. However, I can offer you a 50% discount on your next course."
+     },
+     {
+      "customer": "Ok, I got it. Thanks for your help!",
+      "task": "Завершите чат: ответьте на благодарность, спросите, есть ли ещё вопросы, попрощайтесь.",
+      "checks": [
+       [
+        "welcome|pleasure|glad|happy",
+        "ответ на благодарность"
+       ],
+       "closing",
+       [
+        "great day|nice day|good day|wonderful day|bye|take care",
+        "прощание"
+       ]
+      ],
+      "model": "You're welcome! I'm glad I could help. Is there anything else I can help you with? Have a great day!"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "plan",
+   "key": "week1",
+   "position": 0,
+   "data": {
+    "week": 1,
+    "title": "Неделя 1. Фундамент: знакомство с клиентом",
+    "goal": "Научиться начинать чат, задавать вопросы и рассказывать о себе.",
+    "days": [
+     [
+      "Лексика: «Основы работы в поддержке»",
+      "Грамматика: to be и Present Simple",
+      "Фразы: 1. Приветствие",
+      "Собеседование: вопрос 1 — Tell me about yourself (выучить ответ)"
+     ],
+     [
+      "Лексика: «Аккаунт и вход»",
+      "Грамматика: Вопросы — порядок слов",
+      "Фразы: 2. Уточнение информации",
+      "Печать: 1 тест скорости"
+     ],
+     [
+      "Повторить лексику дней 1–2 (карточки «Повторить»)",
+      "Грамматика: Present Continuous",
+      "Собеседование: вопрос 2 — Why customer support?"
+     ],
+     [
+      "Лексика: «Заказы и доставка»",
+      "Фразы: 3. Эмпатия и извинения",
+      "Ролевой чат: «Изменить адрес доставки»"
+     ],
+     [
+      "Грамматика: Past Simple",
+      "Собеседование: вопросы 3–4 (опыт, хороший сервис)",
+      "Печать: 1 тест"
+     ],
+     [
+      "Ролевой чат: «Где мой заказ?»",
+      "Фразы: 4. Попросить подождать",
+      "Повторить все карточки «Повторить»"
+     ],
+     [
+      "Мини-проверка: квизы по 3 темам лексики",
+      "Повторить вопросы 1–4 вслух (с микрофоном)",
+      "Отдых 🙂"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "plan",
+   "key": "week2",
+   "position": 1,
+   "data": {
+    "week": 2,
+    "title": "Неделя 2. Решение проблем",
+    "goal": "Объяснять решение по шагам, сообщать результат, работать с оплатой.",
+    "days": [
+     [
+      "Лексика: «Оплата и возвраты»",
+      "Грамматика: Present Perfect",
+      "Фразы: 5. Решение и инструкции"
+     ],
+     [
+      "Лексика: «Технические проблемы»",
+      "Грамматика: Инструкции и шаги",
+      "Ролевой чат: «Не могу войти в аккаунт»"
+     ],
+     [
+      "Грамматика: Будущее will",
+      "Собеседование: вопрос 5 — angry customer",
+      "Ролевой чат: «Списали деньги дважды»"
+     ],
+     [
+      "Лексика: «Эмпатия и вежливость»",
+      "Собеседование: вопросы 6–7",
+      "Печать: 2 теста"
+     ],
+     [
+      "Ролевой чат: «Приложение вылетает»",
+      "Фразы: тренировка перевода RU→EN (разделы 1–5)"
+     ],
+     [
+      "Собеседование: вопросы 8–9 (сильные/слабые стороны)",
+      "Ролевой чат: «Пришёл не тот товар»"
+     ],
+     [
+      "Программы поддержки: платформы и термины",
+      "Квизы по всей лексике недели",
+      "Upwork: заполнить профиль по шаблону"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "plan",
+   "key": "week3",
+   "position": 2,
+   "data": {
+    "week": 3,
+    "title": "Неделя 3. Сложные ситуации",
+    "goal": "Вежливый отказ, злые клиенты, передача специалистам, собеседование целиком.",
+    "days": [
+     [
+      "Лексика: «Главные глаголы»",
+      "Грамматика: Вежливость — could, would, may",
+      "Фразы: 6. Плохие новости и отказ"
+     ],
+     [
+      "Лексика: «Время и связки»",
+      "Грамматика: Пассив",
+      "Ролевой чат: «Промокод не работает»"
+     ],
+     [
+      "Грамматика: Предлоги времени",
+      "Фразы: 7. Передача специалисту",
+      "Ролевой чат: «Хочу отменить подписку»"
+     ],
+     [
+      "Ролевой чат: «Злой клиент требует менеджера»",
+      "Собеседование: вопросы 10–13",
+      "Печать: 2 теста"
+     ],
+     [
+      "Ролевой чат: «Вопрос, на который вы не знаете ответа»",
+      "Фразы: 8. Завершение чата",
+      "Собеседование: вопросы 14–18"
+     ],
+     [
+      "Пробный экзамен (цель — 60+ баллов)",
+      "Разобрать ошибки и повторить слабые темы"
+     ],
+     [
+      "Программы поддержки: фразы для команды + квиз",
+      "Зарегистрироваться в пробной версии Zendesk или Gorgias и попробовать ответить на тестовый тикет",
+      "Upwork: 5 откликов по шаблону письма",
+      "Выучить фразы-спасатели для собеседования"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "plan",
+   "key": "week4",
+   "position": 3,
+   "data": {
+    "week": 4,
+    "title": "Неделя 4. Готовность к работе",
+    "goal": "Скорость, уверенность, отклики на вакансии, финальный экзамен.",
+    "days": [
+     [
+      "Пройти все ролевые чаты ещё раз без подсказок (цель 80%+)",
+      "Печать: 2 теста"
+     ],
+     [
+      "Режим «Мок-интервью»: 5 случайных вопросов вслух",
+      "Upwork: 3–5 откликов"
+     ],
+     [
+      "Повторить все карточки «Повторить»",
+      "Перевод фраз RU→EN — все разделы",
+      "Грамматика: Фразовые глаголы поддержки"
+     ],
+     [
+      "Мок-интервью ещё раз",
+      "Ролевые чаты уровня 3",
+      "Грамматика: Устойчивые выражения и сочетания"
+     ],
+     [
+      "Пробный экзамен",
+      "Upwork: 3–5 откликов"
+     ],
+     [
+      "Слабые темы по результатам экзамена",
+      "Мок-интервью (попросите друга задать вопросы)"
+     ],
+     [
+      "🎓 ФИНАЛЬНЫЙ ЭКЗАМЕН (цель 80+ баллов)",
+      "Upwork: продолжать отклики 10–15 в неделю"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "tools",
+   "key": "main",
+   "position": 0,
+   "data": {
+    "platforms": [
+     {
+      "group": "Хелпдески и чаты (главные рабочие программы)",
+      "items": [
+       {
+        "name": "Zendesk",
+        "url": "https://www.zendesk.com",
+        "what": "Самый популярный хелпдеск. Все обращения (email, чат, соцсети) приходят как тикеты в одно окно.",
+        "who": "Средние и крупные компании, SaaS, e-commerce. Чаще всего встречается в вакансиях.",
+        "terms": [
+         "ticket",
+         "macro (готовый ответ)",
+         "view (список тикетов)",
+         "status: New / Open / Pending / Solved",
+         "internal note",
+         "assignee"
+        ],
+        "how": "Открыть тикет → прочитать историю клиента → ответить (или применить macro) → поставить статус Pending или Solved."
+       },
+       {
+        "name": "Intercom",
+        "url": "https://www.intercom.com",
+        "what": "Живой чат на сайте и в приложении + ИИ-бот (Fin). Разговоры называются conversations, а не тикеты.",
+        "who": "SaaS, стартапы, мобильные приложения.",
+        "terms": [
+         "conversation",
+         "inbox",
+         "saved reply",
+         "snooze (отложить)",
+         "close",
+         "assign to teammate",
+         "note"
+        ],
+        "how": "Взять разговор из inbox → ответить → при необходимости snooze (вернуться позже) → close."
+       },
+       {
+        "name": "Freshdesk / Freshchat",
+        "url": "https://www.freshworks.com",
+        "what": "Хелпдеск, похожий на Zendesk. Freshchat — живой чат той же компании.",
+        "who": "Малый и средний бизнес.",
+        "terms": [
+         "ticket",
+         "canned response",
+         "priority: Low / Medium / High / Urgent",
+         "SLA",
+         "merge tickets"
+        ],
+        "how": "Отфильтровать тикеты по приоритету → ответить → сменить статус."
+       },
+       {
+        "name": "Gorgias",
+        "url": "https://www.gorgias.com",
+        "what": "Хелпдеск для интернет-магазинов. Рядом с чатом видно заказы клиента из Shopify — можно вернуть деньги или поменять адрес прямо в тикете.",
+        "who": "Магазины на Shopify — очень частая вакансия на Upwork!",
+        "terms": [
+         "ticket",
+         "macro",
+         "order",
+         "refund",
+         "tags",
+         "rules (автоматизация)"
+        ],
+        "how": "Открыть тикет → справа найти заказ клиента → сделать действие (refund, cancel) → ответить через macro."
+       },
+       {
+        "name": "LiveChat",
+        "url": "https://www.livechat.com",
+        "what": "Простой живой чат на сайте. Видно, на какой странице сейчас клиент.",
+        "who": "Интернет-магазины, онлайн-сервисы.",
+        "terms": [
+         "chat",
+         "canned response",
+         "transfer chat",
+         "archives",
+         "visitor"
+        ],
+        "how": "Принять чат → поздороваться → ответить, используя canned responses (# + слово) → завершить чат."
+       },
+       {
+        "name": "HubSpot Service Hub",
+        "url": "https://www.hubspot.com",
+        "what": "CRM + хелпдеск. Видна вся история клиента: покупки, письма, звонки.",
+        "who": "Компании, которые используют HubSpot для продаж.",
+        "terms": [
+         "CRM",
+         "contact",
+         "ticket",
+         "pipeline",
+         "snippet (готовый текст)"
+        ],
+        "how": "Найти контакт → посмотреть историю → ответить / создать тикет."
+       },
+       {
+        "name": "Help Scout / Front / Zoho Desk / Tidio / Crisp",
+        "url": "",
+        "what": "Другие хелпдески и чаты. Устроены почти одинаково: входящие обращения, готовые ответы, статусы, заметки.",
+        "who": "Малые компании и стартапы.",
+        "terms": [
+         "shared inbox",
+         "saved reply",
+         "assign",
+         "tag",
+         "note"
+        ],
+        "how": "Если знаете Zendesk или Intercom — освоите любой из них за 1–2 дня."
+       }
+      ]
+     },
+     {
+      "group": "Магазины и оплата (часто нужно смотреть заказы)",
+      "items": [
+       {
+        "name": "Shopify (админка)",
+        "url": "https://www.shopify.com",
+        "what": "Платформа интернет-магазинов. Агент смотрит заказы, статус доставки, делает возвраты.",
+        "who": "E-commerce — огромная часть вакансий chat support на Upwork.",
+        "terms": [
+         "Orders",
+         "fulfilled / unfulfilled (отправлен / не отправлен)",
+         "refund",
+         "tracking number",
+         "customer"
+        ],
+        "how": "Orders → найти заказ по номеру или email → посмотреть статус → Refund или изменить адрес."
+       },
+       {
+        "name": "Stripe / PayPal",
+        "url": "https://stripe.com",
+        "what": "Платёжные системы. Агент проверяет платежи и делает возвраты.",
+        "who": "SaaS, онлайн-сервисы с подпиской.",
+        "terms": [
+         "payment",
+         "charge",
+         "refund",
+         "dispute (спор / чарджбэк)",
+         "subscription",
+         "failed payment"
+        ],
+        "how": "Найти платёж по email клиента → проверить статус → Refund (если разрешено правилами)."
+       }
+      ]
+     },
+     {
+      "group": "Общение с командой и задачи",
+      "items": [
+       {
+        "name": "Slack",
+        "url": "https://slack.com",
+        "what": "Рабочий мессенджер. Там вы общаетесь с командой, задаёте вопросы, передаёте проблемы.",
+        "who": "Почти все удалённые команды.",
+        "terms": [
+         "channel (#support)",
+         "thread (ветка)",
+         "mention (@name)",
+         "DM (личное сообщение)",
+         "status"
+        ],
+        "how": "Вопрос коллегам — в канале команды, ответ — в треде (thread), а не новым сообщением."
+       },
+       {
+        "name": "Jira / Trello / Linear",
+        "url": "https://www.atlassian.com/software/jira",
+        "what": "Трекеры задач. Сюда агент передаёт баги для разработчиков.",
+        "who": "IT-компании, SaaS.",
+        "terms": [
+         "bug report",
+         "issue",
+         "board",
+         "card",
+         "priority",
+         "steps to reproduce"
+        ],
+        "how": "Создать задачу: что случилось, шаги, скриншот, устройство/браузер, email клиента."
+       },
+       {
+        "name": "Google Workspace",
+        "url": "https://workspace.google.com",
+        "what": "Gmail, Google Docs, Sheets, Drive. Часто здесь лежат инструкции и таблицы смен.",
+        "who": "Почти все.",
+        "terms": [
+         "shared doc",
+         "spreadsheet",
+         "comment",
+         "Drive folder"
+        ],
+        "how": "Читать инструкции в Docs, заполнять отчёты в Sheets."
+       },
+       {
+        "name": "Zoom / Google Meet",
+        "url": "https://zoom.us",
+        "what": "Видеозвонки — собеседования, обучение, встречи команды.",
+        "who": "Все.",
+        "terms": [
+         "meeting link",
+         "mute / unmute",
+         "share screen",
+         "camera on"
+        ],
+        "how": "Проверьте микрофон и камеру заранее. Заходите за 2–3 минуты до начала."
+       }
+      ]
+     },
+     {
+      "group": "Помощники для скорости и грамотности",
+      "items": [
+       {
+        "name": "Grammarly / LanguageTool",
+        "url": "https://www.grammarly.com",
+        "what": "Проверяют орфографию и грамматику прямо в браузере. Очень полезно на уровне Elementary!",
+        "who": "Вам — установите сразу.",
+        "terms": [
+         "spelling",
+         "grammar",
+         "tone"
+        ],
+        "how": "Установите расширение для Chrome — оно подчёркивает ошибки в любом поле ввода."
+       },
+       {
+        "name": "Text Blaze / Magical (сниппеты)",
+        "url": "https://blaze.today",
+        "what": "Вставка готовых фраз по сокращению: пишете /hi — появляется приветствие целиком.",
+        "who": "Агенты, которые ведут много чатов.",
+        "terms": [
+         "snippet",
+         "shortcut"
+        ],
+        "how": "Создайте сниппеты для 10–15 самых частых фраз из раздела «Фразы для чата»."
+       },
+       {
+        "name": "Loom / Lightshot",
+        "url": "https://www.loom.com",
+        "what": "Запись экрана и скриншоты — чтобы показать клиенту или разработчику, куда нажать.",
+        "who": "Все.",
+        "terms": [
+         "screenshot",
+         "screen recording",
+         "link"
+        ],
+        "how": "Сделать скриншот → выделить нужное → отправить ссылку."
+       }
+      ]
+     }
+    ],
+    "glossary": [
+     [
+      "helpdesk",
+      "система поддержки",
+      "Программа, куда приходят все обращения клиентов."
+     ],
+     [
+      "ticket",
+      "тикет, заявка",
+      "Одно обращение клиента с историей переписки."
+     ],
+     [
+      "inbox",
+      "входящие",
+      "Список новых обращений."
+     ],
+     [
+      "assign / assignee",
+      "назначить / ответственный",
+      "Assign the ticket to me — назначить тикет на меня."
+     ],
+     [
+      "macro / canned response / saved reply / snippet",
+      "готовый ответ, шаблон",
+      "Заранее написанный ответ на частый вопрос."
+     ],
+     [
+      "internal note",
+      "внутренняя заметка",
+      "Комментарий для коллег. Клиент её НЕ видит."
+     ],
+     [
+      "public reply",
+      "публичный ответ",
+      "Ответ, который увидит клиент. Не перепутайте с note!"
+     ],
+     [
+      "tag",
+      "метка",
+      "Помогает сортировать тикеты: refund, bug, shipping."
+     ],
+     [
+      "status: open / pending / on hold / solved / closed",
+      "статус: открыт / ждём клиента / ждём другой отдел / решён / закрыт",
+      "Pending — ждём ответа клиента; On hold — ждём третью сторону."
+     ],
+     [
+      "priority",
+      "приоритет",
+      "Low, Normal, High, Urgent."
+     ],
+     [
+      "merge",
+      "объединить",
+      "Объединить два тикета от одного клиента об одной проблеме."
+     ],
+     [
+      "escalate / escalation",
+      "передать выше",
+      "Передать тикет на 2-ю линию, тех. команде или руководителю."
+     ],
+     [
+      "Tier 1 / Tier 2",
+      "1-я / 2-я линия поддержки",
+      "Tier 1 — первые ответы, простые вопросы. Tier 2 — сложные технические."
+     ],
+     [
+      "triage",
+      "сортировка",
+      "Быстро разобрать входящие: что срочно, кому передать."
+     ],
+     [
+      "SLA (Service Level Agreement)",
+      "норматив по времени",
+      "Например: ответить на чат за 1 минуту, на email — за 24 часа."
+     ],
+     [
+      "FRT (First Response Time)",
+      "время первого ответа",
+      "Сколько клиент ждал первого ответа."
+     ],
+     [
+      "AHT (Average Handle Time)",
+      "среднее время обработки",
+      "Сколько в среднем длится один чат."
+     ],
+     [
+      "CSAT (Customer Satisfaction)",
+      "удовлетворённость клиента",
+      "Оценка после чата, например 1–5 звёзд или 👍/👎."
+     ],
+     [
+      "NPS (Net Promoter Score)",
+      "индекс лояльности",
+      "Готов ли клиент рекомендовать компанию."
+     ],
+     [
+      "FCR (First Contact Resolution)",
+      "решение с первого обращения",
+      "Проблема решена в первом же чате."
+     ],
+     [
+      "backlog",
+      "очередь нерешённых",
+      "Тикеты, которые ещё ждут ответа."
+     ],
+     [
+      "knowledge base / help center / FAQ",
+      "база знаний / справочный центр",
+      "Статьи с ответами. Отправляйте клиенту ссылку на статью."
+     ],
+     [
+      "chatbot / AI agent",
+      "чат-бот / ИИ-агент",
+      "Отвечает на простые вопросы, сложные передаёт человеку (handoff)."
+     ],
+     [
+      "handoff",
+      "передача",
+      "Бот передаёт разговор живому агенту."
+     ],
+     [
+      "concurrent chats",
+      "одновременные чаты",
+      "Сколько чатов вы ведёте одновременно (обычно 2–4)."
+     ],
+     [
+      "chargeback / dispute",
+      "оспаривание платежа",
+      "Клиент требует деньги назад через банк."
+     ],
+     [
+      "omnichannel",
+      "все каналы в одном месте",
+      "Email, чат, соцсети и телефон в одной программе."
+     ],
+     [
+      "QA (Quality Assurance)",
+      "контроль качества",
+      "Руководитель проверяет ваши чаты и ставит оценку."
+     ]
+    ],
+    "teamPhrases": [
+     [
+      "I've added an internal note to the ticket.",
+      "Я добавила внутреннюю заметку в тикет."
+     ],
+     [
+      "Could you take a look at ticket #4521, please?",
+      "Можешь посмотреть тикет #4521?"
+     ],
+     [
+      "I'm escalating this to Tier 2. The customer can't log in after the reset.",
+      "Передаю это на 2-ю линию. Клиент не может войти после сброса."
+     ],
+     [
+      "I've set the ticket to Pending. Waiting for the customer's reply.",
+      "Я поставила тикет в Pending. Жду ответа клиента."
+     ],
+     [
+      "I merged two tickets from the same customer.",
+      "Я объединила два тикета от одного клиента."
+     ],
+     [
+      "Is there a macro for this question?",
+      "Есть ли готовый ответ (macro) на этот вопрос?"
+     ],
+     [
+      "Bug report: the app crashes on iPhone 12 after the update. Steps to reproduce: open the app, tap Profile. Screenshot attached.",
+      "Баг-репорт: приложение падает на iPhone 12 после обновления. Шаги: открыть приложение, нажать «Профиль». Скриншот приложен."
+     ],
+     [
+      "My shift is over. I've handed over 3 open chats to Maria.",
+      "Моя смена закончилась. Я передала 3 открытых чата Марии."
+     ]
+    ],
+    "tips": [
+     "В вакансиях на Upwork часто пишут: «Experience with Zendesk / Gorgias / Intercom is a plus». Если вы знаете основы — смело пишите это в отклике и профиле.",
+     "У большинства хелпдесков есть бесплатный пробный период. Зарегистрируйтесь в 1–2 (например, Zendesk и Gorgias или Freshdesk), отправьте себе тестовое письмо и попробуйте: ответить, применить macro, добавить note, поменять статус.",
+     "Посмотрите на YouTube 2–3 коротких видео «Zendesk agent tutorial», «Intercom inbox tutorial», «Gorgias tutorial for agents» — 20 минут, и вы понимаете интерфейс.",
+     "Главная ошибка новичков: написать клиенту во внутреннюю заметку или, наоборот, отправить клиенту заметку для коллег. Всегда проверяйте, какая вкладка выбрана: Public reply или Internal note.",
+     "Установите Grammarly или LanguageTool в браузер — они исправят опечатки до того, как клиент их увидит."
+    ],
+    "quiz": [
+     {
+      "q": "Клиент ответил, вы ждёте от него скриншот. Какой статус поставить тикету?",
+      "options": [
+       "Solved",
+       "Pending",
+       "New"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Вы хотите написать коллеге комментарий внутри тикета, чтобы клиент его не видел. Что использовать?",
+      "options": [
+       "Public reply",
+       "Internal note",
+       "Macro"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Как называется готовый шаблон ответа в Zendesk?",
+      "options": [
+       "Macro",
+       "Tag",
+       "View"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Что означает CSAT?",
+      "options": [
+       "Время первого ответа",
+       "Удовлетворённость клиента",
+       "Количество тикетов"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Что означает FRT?",
+      "options": [
+       "First Response Time — время первого ответа",
+       "Final Ticket — последний тикет",
+       "Free Refund Time"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Какой хелпдеск создан специально для магазинов на Shopify?",
+      "options": [
+       "Jira",
+       "Gorgias",
+       "Slack"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Где обычно задают вопросы коллегам в удалённой команде?",
+      "options": [
+       "Slack",
+       "Shopify",
+       "Stripe"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Один клиент написал 2 письма об одной проблеме. Что сделать с тикетами?",
+      "options": [
+       "Escalate",
+       "Merge",
+       "Delete"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Куда передают баг для разработчиков?",
+      "options": [
+       "Jira / Trello",
+       "Zoom",
+       "Grammarly"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Что такое SLA?",
+      "options": [
+       "Норматив по времени ответа",
+       "Скидка для клиента",
+       "Тип чат-бота"
+      ],
+      "a": 0
+     },
+     {
+      "q": "В Shopify статус «unfulfilled» значит:",
+      "options": [
+       "Заказ отменён",
+       "Заказ ещё не отправлен",
+       "Заказ доставлен"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Бот передаёт разговор живому агенту. Как это называется?",
+      "options": [
+       "Handoff",
+       "Backlog",
+       "Merge"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Tier 1 — это:",
+      "options": [
+       "Первая линия поддержки",
+       "Руководитель",
+       "Тип оплаты"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Как сказать коллеге «Передаю это на 2-ю линию»?",
+      "options": [
+       "I'm escalating this to Tier 2.",
+       "I'm merging this to Tier 2.",
+       "I'm tagging Tier 2."
+      ],
+      "a": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "feed_accounts",
+   "key": "main",
+   "position": 0,
+   "data": {
+    "accounts": {
+     "support": {
+      "name": "support.english",
+      "avatar": "💬",
+      "color": "#14a800"
+     },
+     "mistakes": {
+      "name": "no.mistakes.en",
+      "avatar": "✏️",
+      "color": "#e11d48"
+     },
+     "upwork": {
+      "name": "upwork.start",
+      "avatar": "🟢",
+      "color": "#0d7a00"
+     },
+     "helpdesk": {
+      "name": "helpdesk.pro",
+      "avatar": "🖥️",
+      "color": "#2563eb"
+     },
+     "grammar": {
+      "name": "grammar.bites",
+      "avatar": "🧩",
+      "color": "#7c3aed"
+     },
+     "mindset": {
+      "name": "calm.agent",
+      "avatar": "🧘",
+      "color": "#d97706"
+     }
+    }
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h01",
+   "position": 0,
+   "data": {
+    "acc": "mistakes",
+    "theme": "rose",
+    "caption": "Самая частая ошибка русскоговорящих в чате 👇 Сохрани, чтобы не забыть!",
+    "tags": "#ошибки #грамматика",
+    "slides": [
+     {
+      "emoji": "❌",
+      "label": "Так НЕ пишем",
+      "big": "I am agree with you."
+     },
+     {
+      "emoji": "✅",
+      "label": "Правильно",
+      "big": "I agree with you.",
+      "ru": "agree — уже глагол, am не нужен."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h02",
+   "position": 1,
+   "data": {
+    "acc": "mistakes",
+    "theme": "rose",
+    "caption": "Клиенту «Give me» звучит как приказ 😬",
+    "tags": "#вежливость",
+    "slides": [
+     {
+      "emoji": "❌",
+      "label": "Грубо",
+      "big": "Give me your order number."
+     },
+     {
+      "emoji": "✅",
+      "label": "Вежливо",
+      "big": "Could you please send me your order number?",
+      "ru": "Could you please...? — ваша волшебная формула."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h03",
+   "position": 2,
+   "data": {
+    "acc": "mistakes",
+    "theme": "rose",
+    "caption": "Делаем возврат правильно 💸",
+    "tags": "#оплата",
+    "slides": [
+     {
+      "emoji": "❌",
+      "label": "Ошибка",
+      "big": "I made a return of money."
+     },
+     {
+      "emoji": "✅",
+      "label": "Правильно",
+      "big": "I have refunded your payment.",
+      "ru": "refund — «вернуть деньги». return — вернуть товар."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h04",
+   "position": 3,
+   "data": {
+    "acc": "mistakes",
+    "theme": "rose",
+    "caption": "Да, это кажется логичным, но нет 🙈",
+    "tags": "#ошибки",
+    "slides": [
+     {
+      "emoji": "❌",
+      "label": "Ошибка",
+      "big": "Wait please 5 minutes."
+     },
+     {
+      "emoji": "✅",
+      "label": "Правильно",
+      "big": "Could you please wait 5 minutes?",
+      "ru": "Или: Please wait a few minutes."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h05",
+   "position": 4,
+   "data": {
+    "acc": "mistakes",
+    "theme": "rose",
+    "caption": "«Через 2 дня» — запомни один раз и навсегда",
+    "tags": "#предлоги",
+    "slides": [
+     {
+      "emoji": "❌",
+      "label": "Ошибка",
+      "big": "It will arrive after 2 days."
+     },
+     {
+      "emoji": "✅",
+      "label": "Правильно",
+      "big": "It will arrive in 2 days.",
+      "ru": "in + срок = «через». after — «после чего-то»."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h06",
+   "position": 5,
+   "data": {
+    "acc": "mistakes",
+    "theme": "rose",
+    "caption": "Did + глагол в начальной форме. Всегда!",
+    "tags": "#pastsimple",
+    "slides": [
+     {
+      "emoji": "❌",
+      "label": "Ошибка",
+      "big": "Did you received the email?"
+     },
+     {
+      "emoji": "✅",
+      "label": "Правильно",
+      "big": "Did you receive the email?",
+      "ru": "Прошедшее время уже «сидит» в did."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h07",
+   "position": 6,
+   "data": {
+    "acc": "mistakes",
+    "theme": "rose",
+    "caption": "Клиенту не говорят «You are wrong» 🙅‍♀️",
+    "tags": "#эмпатия",
+    "slides": [
+     {
+      "emoji": "❌",
+      "label": "Так нельзя",
+      "big": "You are wrong. The item was delivered."
+     },
+     {
+      "emoji": "✅",
+      "label": "Мягко",
+      "big": "I can see that the item was marked as delivered. Let me check this with our delivery team.",
+      "ru": "Факты — без обвинений. И сразу действие."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h08",
+   "position": 7,
+   "data": {
+    "acc": "mistakes",
+    "theme": "rose",
+    "caption": "Information — неисчисляемое!",
+    "tags": "#грамматика",
+    "slides": [
+     {
+      "emoji": "❌",
+      "label": "Ошибка",
+      "big": "Thank you for the informations."
+     },
+     {
+      "emoji": "✅",
+      "label": "Правильно",
+      "big": "Thank you for the information.",
+      "ru": "Также без -s: advice, feedback, equipment."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h09",
+   "position": 8,
+   "data": {
+    "acc": "mistakes",
+    "theme": "rose",
+    "caption": "Ловушка для русскоговорящих: «объясните мне»",
+    "tags": "#ошибки",
+    "slides": [
+     {
+      "emoji": "❌",
+      "label": "Ошибка",
+      "big": "Could you explain me the problem?"
+     },
+     {
+      "emoji": "✅",
+      "label": "Правильно",
+      "big": "Could you explain the problem to me?",
+      "ru": "explain something TO someone."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h10",
+   "position": 9,
+   "data": {
+    "acc": "mistakes",
+    "theme": "rose",
+    "caption": "Ещё одна классика 😅",
+    "tags": "#ошибки",
+    "slides": [
+     {
+      "emoji": "❌",
+      "label": "Ошибка",
+      "big": "I didn't understand you. Repeat."
+     },
+     {
+      "emoji": "✅",
+      "label": "Правильно",
+      "big": "Sorry, I didn't quite understand. Could you explain it in a different way?",
+      "ru": "Не стесняйтесь переспрашивать — это профессионально."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h11",
+   "position": 10,
+   "data": {
+    "acc": "support",
+    "theme": "green",
+    "caption": "Один и тот же ответ: до и после ✨ Листай →",
+    "tags": "#доипосле #chatsupport",
+    "slides": [
+     {
+      "label": "Клиент",
+      "chat": [
+       [
+        "c",
+        "My package didn't arrive!"
+       ]
+      ]
+     },
+     {
+      "label": "❌ До",
+      "chat": [
+       [
+        "c",
+        "My package didn't arrive!"
+       ],
+       [
+        "a",
+        "Order number?"
+       ]
+      ]
+     },
+     {
+      "label": "✅ После",
+      "chat": [
+       [
+        "c",
+        "My package didn't arrive!"
+       ],
+       [
+        "a",
+        "I'm sorry to hear that! I'll help you find it. Could you please send me your order number?"
+       ]
+      ],
+      "ru": "Эмпатия + обещание помочь + вежливый вопрос."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h12",
+   "position": 11,
+   "data": {
+    "acc": "support",
+    "theme": "green",
+    "caption": "Отказ, после которого клиент не злится 🤝",
+    "tags": "#доипосле",
+    "slides": [
+     {
+      "label": "❌ До",
+      "chat": [
+       [
+        "c",
+        "Can I get a refund?"
+       ],
+       [
+        "a",
+        "No. Refund is only 30 days."
+       ]
+      ]
+     },
+     {
+      "label": "✅ После",
+      "chat": [
+       [
+        "c",
+        "Can I get a refund?"
+       ],
+       [
+        "a",
+        "I understand. Unfortunately, refunds are possible only within 30 days. However, I can offer you a 20% discount on your next order."
+       ]
+      ],
+      "ru": "Формула: эмпатия → Unfortunately → However + альтернатива."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h13",
+   "position": 12,
+   "data": {
+    "acc": "support",
+    "theme": "green",
+    "caption": "Не пропадай молча, пока проверяешь ⏳",
+    "tags": "#доипосле",
+    "slides": [
+     {
+      "label": "❌ До",
+      "chat": [
+       [
+        "c",
+        "Is my refund processed?"
+       ],
+       [
+        "a",
+        "(молчание 5 минут)"
+       ]
+      ]
+     },
+     {
+      "label": "✅ После",
+      "chat": [
+       [
+        "c",
+        "Is my refund processed?"
+       ],
+       [
+        "a",
+        "Let me check that for you. It will take about 2 minutes."
+       ],
+       [
+        "a",
+        "Thank you for waiting! Yes, your refund was processed today."
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h14",
+   "position": 13,
+   "data": {
+    "acc": "support",
+    "theme": "green",
+    "caption": "Завершение чата — то, что клиент запомнит 💚",
+    "tags": "#доипосле",
+    "slides": [
+     {
+      "label": "❌ До",
+      "chat": [
+       [
+        "c",
+        "Thanks!"
+       ],
+       [
+        "a",
+        "Ok. Bye."
+       ]
+      ]
+     },
+     {
+      "label": "✅ После",
+      "chat": [
+       [
+        "c",
+        "Thanks!"
+       ],
+       [
+        "a",
+        "You're welcome! Is there anything else I can help you with? Have a great day! 😊"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h15",
+   "position": 14,
+   "data": {
+    "acc": "grammar",
+    "theme": "violet",
+    "caption": "Проверь себя! Ответ на втором слайде 👉",
+    "tags": "#квиз",
+    "quiz": true,
+    "slides": [
+     {
+      "emoji": "🤔",
+      "label": "Квиз",
+      "big": "I ___ already sent you the link.",
+      "ru": "has / have / am ?"
+     },
+     {
+      "emoji": "✅",
+      "label": "Ответ",
+      "big": "I have already sent you the link.",
+      "ru": "I → have. He/she/it → has."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h16",
+   "position": 15,
+   "data": {
+    "acc": "grammar",
+    "theme": "violet",
+    "caption": "Какой предлог? Пиши в уме, потом листай 👉",
+    "tags": "#квиз",
+    "quiz": true,
+    "slides": [
+     {
+      "emoji": "🤔",
+      "label": "Квиз",
+      "big": "We will reply ___ 24 hours.",
+      "ru": "in / within / on ?"
+     },
+     {
+      "emoji": "✅",
+      "label": "Ответ",
+      "big": "within 24 hours",
+      "ru": "within — «в пределах», не позже чем через 24 часа."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h17",
+   "position": 16,
+   "data": {
+    "acc": "grammar",
+    "theme": "violet",
+    "caption": "Present Simple или Continuous?",
+    "tags": "#квиз",
+    "quiz": true,
+    "slides": [
+     {
+      "emoji": "🤔",
+      "label": "Квиз",
+      "big": "Please wait, I ___ your account right now.",
+      "ru": "check / am checking ?"
+     },
+     {
+      "emoji": "✅",
+      "label": "Ответ",
+      "big": "I am checking",
+      "ru": "right now → Present Continuous."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h18",
+   "position": 17,
+   "data": {
+    "acc": "grammar",
+    "theme": "violet",
+    "caption": "Пассив в поддержке — везде!",
+    "tags": "#квиз",
+    "quiz": true,
+    "slides": [
+     {
+      "emoji": "🤔",
+      "label": "Квиз",
+      "big": "Your order has ___ shipped.",
+      "ru": "be / been / being ?"
+     },
+     {
+      "emoji": "✅",
+      "label": "Ответ",
+      "big": "has been shipped",
+      "ru": "has been + V3 = «уже отправлен»."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h19",
+   "position": 18,
+   "data": {
+    "acc": "helpdesk",
+    "theme": "blue",
+    "caption": "Знаешь статусы тикетов? 🎫",
+    "tags": "#квиз #zendesk",
+    "quiz": true,
+    "slides": [
+     {
+      "emoji": "🤔",
+      "label": "Квиз",
+      "big": "You are waiting for the customer's screenshot. Status?",
+      "ru": "Open / Pending / Solved ?"
+     },
+     {
+      "emoji": "✅",
+      "label": "Ответ",
+      "big": "Pending",
+      "ru": "Pending — ждём ответа клиента."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h20",
+   "position": 19,
+   "data": {
+    "acc": "upwork",
+    "theme": "dark",
+    "caption": "5 вещей, которые повышают шанс получить первый заказ 🚀 Сохрани!",
+    "tags": "#upwork #фриланс",
+    "slides": [
+     {
+      "emoji": "📸",
+      "big": "1. Фото",
+      "ru": "Светлый фон, улыбка, лицо крупно. Без фото доверие падает в разы."
+     },
+     {
+      "emoji": "⚡",
+      "big": "2. Скорость",
+      "ru": "Откликайтесь на вакансии, которым меньше 24 часов."
+     },
+     {
+      "emoji": "🎯",
+      "big": "3. Первая строка",
+      "ru": "Начните отклик с ответа на задачу клиента, а не с «Hello, my name is»."
+     },
+     {
+      "emoji": "✂️",
+      "big": "4. Коротко",
+      "ru": "5–8 предложений. Клиенты читают 100 откликов в день."
+     },
+     {
+      "emoji": "🧪",
+      "big": "5. Тест",
+      "ru": "Предложите короткий тестовый чат — это снимает страх нанять новичка."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h21",
+   "position": 20,
+   "data": {
+    "acc": "upwork",
+    "theme": "dark",
+    "caption": "Ключевые слова, которые ищут клиенты 🔍",
+    "tags": "#upwork #профиль",
+    "slides": [
+     {
+      "emoji": "🔍",
+      "big": "Добавь в профиль",
+      "ru": "Customer Support · Live Chat · Email Support · Zendesk · Gorgias · Shopify · Ticketing · Data Entry"
+     },
+     {
+      "emoji": "💡",
+      "big": "Почему?",
+      "ru": "Клиенты ищут исполнителей по навыкам. Нет слова в профиле — вас не найдут."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h22",
+   "position": 21,
+   "data": {
+    "acc": "upwork",
+    "theme": "dark",
+    "caption": "Первая строка отклика решает всё",
+    "tags": "#upwork #proposal",
+    "slides": [
+     {
+      "label": "❌ Скучно",
+      "big": "Hello, my name is Aikol and I am interested in your job."
+     },
+     {
+      "label": "✅ Цепляет",
+      "big": "Hi! I can reply to your Shopify customers in live chat during US hours, starting this week.",
+      "ru": "Сразу о пользе для клиента."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h23",
+   "position": 22,
+   "data": {
+    "acc": "upwork",
+    "theme": "dark",
+    "caption": "Вопросы, которые часто задают в тестовом задании 📝",
+    "tags": "#upwork #тест",
+    "slides": [
+     {
+      "emoji": "📝",
+      "big": "Тестовое задание",
+      "ru": "Клиент присылает 3–5 сообщений «злых» клиентов и просит ответить письменно."
+     },
+     {
+      "emoji": "✅",
+      "big": "Как сдать",
+      "ru": "Эмпатия в каждом ответе, вежливые вопросы, решение по шагам, завершение. Проверьте Grammarly перед отправкой!"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h24",
+   "position": 23,
+   "data": {
+    "acc": "upwork",
+    "theme": "dark",
+    "caption": "Часовые пояса — важно для смен 🌍",
+    "tags": "#upwork #смены",
+    "slides": [
+     {
+      "emoji": "🕐",
+      "big": "Бишкек = GMT+6",
+      "ru": "Нью-Йорк (EST) зимой = GMT−5 → разница 11 часов. 9:00 в Нью-Йорке = 20:00 в Бишкеке."
+     },
+     {
+      "emoji": "💡",
+      "big": "Совет",
+      "ru": "Ночные смены по США — это меньше конкуренции и часто выше ставка."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h25",
+   "position": 24,
+   "data": {
+    "acc": "helpdesk",
+    "theme": "blue",
+    "caption": "Главная ошибка новичка в Zendesk 😱",
+    "tags": "#zendesk #helpdesk",
+    "slides": [
+     {
+      "emoji": "⚠️",
+      "big": "Public reply vs Internal note",
+      "ru": "Ответ клиенту — Public reply. Комментарий для коллег — Internal note."
+     },
+     {
+      "emoji": "😱",
+      "big": "Что бывает",
+      "ru": "Клиент видит заметку «этот клиент опять жалуется». Всегда проверяйте вкладку перед отправкой!"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h26",
+   "position": 25,
+   "data": {
+    "acc": "helpdesk",
+    "theme": "blue",
+    "caption": "Метрики, о которых спросят на собеседовании 📊",
+    "tags": "#метрики",
+    "slides": [
+     {
+      "emoji": "⏱️",
+      "big": "FRT",
+      "ru": "First Response Time — как быстро вы ответили первый раз."
+     },
+     {
+      "emoji": "⭐",
+      "big": "CSAT",
+      "ru": "Customer Satisfaction — оценка клиента после чата."
+     },
+     {
+      "emoji": "🎯",
+      "big": "FCR",
+      "ru": "First Contact Resolution — решили с первого раза."
+     },
+     {
+      "emoji": "⌛",
+      "big": "AHT",
+      "ru": "Average Handle Time — средняя длина чата."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h27",
+   "position": 26,
+   "data": {
+    "acc": "helpdesk",
+    "theme": "blue",
+    "caption": "Сниппеты = скорость x2 ⚡",
+    "tags": "#продуктивность",
+    "slides": [
+     {
+      "emoji": "⌨️",
+      "big": "/hi",
+      "ru": "→ Hi! Thank you for contacting us. My name is Aikol. How can I help you today?"
+     },
+     {
+      "emoji": "⌨️",
+      "big": "/bye",
+      "ru": "→ Is there anything else I can help you with? Have a great day!"
+     },
+     {
+      "emoji": "💡",
+      "big": "Где сделать",
+      "ru": "Macros в Zendesk, Saved replies в Intercom или расширение Text Blaze."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h28",
+   "position": 27,
+   "data": {
+    "acc": "helpdesk",
+    "theme": "blue",
+    "caption": "Как написать баг-репорт, который поймут разработчики 🐞",
+    "tags": "#jira #bug",
+    "slides": [
+     {
+      "emoji": "🐞",
+      "big": "Bug report",
+      "ru": "1. Что случилось\n2. Steps to reproduce\n3. Устройство и браузер\n4. Скриншот\n5. Email клиента / номер тикета"
+     },
+     {
+      "emoji": "✍️",
+      "label": "Пример",
+      "big": "App crashes on iPhone 12 (iOS 17) after tapping Profile. Screenshot attached. Ticket #4521."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h29",
+   "position": 28,
+   "data": {
+    "acc": "mindset",
+    "theme": "amber",
+    "caption": "Клиент злится не на вас 🧘‍♀️",
+    "tags": "#злойклиент",
+    "slides": [
+     {
+      "emoji": "😤",
+      "big": "Он злится на ситуацию",
+      "ru": "Не принимайте на свой счёт. Вы — человек, который поможет."
+     },
+     {
+      "emoji": "🧘",
+      "big": "Формула",
+      "ru": "Спокойствие → Извинение → «Я понимаю» → Решение → «Всё ли в порядке?»"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h30",
+   "position": 29,
+   "data": {
+    "acc": "mindset",
+    "theme": "amber",
+    "caption": "Elementary — это не приговор 💪",
+    "tags": "#мотивация",
+    "slides": [
+     {
+      "emoji": "💪",
+      "big": "Вам не нужен идеальный английский",
+      "ru": "В чате 80% ответов — это 50–100 готовых фраз. Выучите их — и вы уже работаете."
+     },
+     {
+      "emoji": "📈",
+      "big": "Каждый день по чуть-чуть",
+      "ru": "20 минут ролевых чатов каждый день > 3 часа раз в неделю."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h31",
+   "position": 30,
+   "data": {
+    "acc": "mindset",
+    "theme": "amber",
+    "caption": "Не знаешь ответа? Это нормально!",
+    "tags": "#советы",
+    "slides": [
+     {
+      "emoji": "🤷‍♀️",
+      "big": "Never guess",
+      "ru": "Не выдумывайте ответ — ошибка стоит компании денег."
+     },
+     {
+      "emoji": "✅",
+      "big": "Let me check this with my team.",
+      "ru": "Попросите подождать, спросите коллег, вернитесь с ответом."
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h32",
+   "position": 31,
+   "data": {
+    "acc": "mindset",
+    "theme": "amber",
+    "caption": "Собеседование через 10 минут? Сделай это 👇",
+    "tags": "#собеседование",
+    "slides": [
+     {
+      "emoji": "🎧",
+      "big": "Проверь технику",
+      "ru": "Микрофон, камера, интернет, зарядка."
+     },
+     {
+      "emoji": "🗣️",
+      "big": "Разогрей язык",
+      "ru": "Произнеси вслух ответ на «Tell me about yourself»."
+     },
+     {
+      "emoji": "🆘",
+      "big": "Держи фразу-спасатель",
+      "ru": "Sorry, could you repeat that, please?"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h33",
+   "position": 32,
+   "data": {
+    "acc": "support",
+    "theme": "green",
+    "caption": "Реальный чат за 30 секунд: смена пароля 🔐",
+    "tags": "#диалог",
+    "slides": [
+     {
+      "chat": [
+       [
+        "c",
+        "I forgot my password 😩"
+       ],
+       [
+        "a",
+        "No worries! Please click \"Forgot password?\" on the login page."
+       ],
+       [
+        "c",
+        "Done!"
+       ],
+       [
+        "a",
+        "Great! Now check your email for the reset link."
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h34",
+   "position": 33,
+   "data": {
+    "acc": "support",
+    "theme": "green",
+    "caption": "Чат: клиент хочет поменять размер 👕",
+    "tags": "#диалог #ecommerce",
+    "slides": [
+     {
+      "chat": [
+       [
+        "c",
+        "Can I change the size? I ordered M, I need L."
+       ],
+       [
+        "a",
+        "Of course! Your order hasn't been shipped yet, so I can change it now."
+       ],
+       [
+        "a",
+        "Done! I've changed the size to L. 😊"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "kind": "post",
+   "key": "h35",
+   "position": 34,
+   "data": {
+    "acc": "support",
+    "theme": "green",
+    "caption": "Клиент не отвечает. Что писать? 👻",
+    "tags": "#диалог",
+    "slides": [
+     {
+      "chat": [
+       [
+        "a",
+        "Are you still there? 😊"
+       ],
+       [
+        "a",
+        "Since I haven't heard from you, I'll close this chat now. Feel free to contact us anytime. Have a nice day!"
+       ]
+      ],
+      "ru": "Подождите 2–3 минуты между сообщениями."
+     }
+    ]
+   }
+  }
+ ]
+}

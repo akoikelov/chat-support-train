@@ -1,0 +1,15 @@
+**/node_modules
+frontend/dist
+backend/storage/*
+backend/log/*
+backend/tmp/*
+backend/.bundle
+backend/vendor/bundle
+backend/.env*
+js
+css
+tools
+index.html
+.env
+.git
+backups

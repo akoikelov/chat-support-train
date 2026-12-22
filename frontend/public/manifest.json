@@ -1,0 +1,2 @@
+{ "name": "Meow English", "short_name": "Meow English", "start_url": "/", "display": "standalone",
+  "background_color": "#fff5f8", "theme_color": "#fde4ec", "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }] }

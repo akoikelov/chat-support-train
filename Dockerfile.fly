@@ -1,0 +1,30 @@
+# One image for Fly.io: Rails serves the API and the built React app (public/) from one port.
+FROM node:22-slim AS web
+WORKDIR /src/frontend
+COPY frontend/package.json frontend/package-lock.json ./
+RUN npm ci
+COPY frontend/ ./
+RUN npm run build
+
+FROM ruby:3.3.6 AS build
+ENV BUNDLE_WITHOUT="development:test" BUNDLE_DEPLOYMENT=1 BUNDLE_PATH=/usr/local/bundle
+WORKDIR /app
+COPY backend/Gemfile backend/Gemfile.lock ./
+RUN bundle install && rm -rf "${BUNDLE_PATH}"/ruby/*/cache
+COPY backend/ ./
+RUN bundle exec bootsnap precompile app/ lib/
+
+FROM ruby:3.3.6-slim
+ENV RAILS_ENV=production BUNDLE_WITHOUT="development:test" BUNDLE_DEPLOYMENT=1 BUNDLE_PATH=/usr/local/bundle \
+    SERVE_WEB_APP=1 RAILS_LOG_TO_STDOUT=1
+WORKDIR /app
+RUN useradd --create-home --shell /bin/bash rails
+COPY --from=build /usr/local/bundle /usr/local/bundle
+COPY --from=build --chown=rails:rails /app /app
+COPY --from=web --chown=rails:rails /src/frontend/dist /app/public
+# Files copied from a Mac can be owner-only (600); make sure the app user can read and run them.
+RUN chmod -R u+rwX,a+rX /app && chmod +x bin/* && mkdir -p storage log tmp && chown -R rails:rails storage log tmp
+USER rails
+EXPOSE 3000
+ENTRYPOINT ["bin/docker-entrypoint"]
+CMD ["bin/rails", "server", "-b", "0.0.0.0", "-p", "3000"]
