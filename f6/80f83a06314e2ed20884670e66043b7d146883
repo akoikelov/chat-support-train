@@ -1,0 +1,50 @@
+js/data-sentences.js
+  s_2304c3e77cac87::t_1692a36cc51c53 304-305
+  s_2304c3e77cac87::t_26e29fa3cab6bd 1-303,306-497
+backend/db/content/content.json
+  s_2304c3e77cac87::t_1692a36cc51c53 87-305,392-608,695-911,998-1212,1299-1518,1605-1824,1911-2131,2218-2438
+  s_2304c3e77cac87::t_07aeef81e36b56 6330,6376
+frontend/public/content-fallback.json
+  s_2304c3e77cac87::t_07aeef81e36b56 6330,6376
+  s_2304c3e77cac87::t_1692a36cc51c53 87-305,392-608,695-911,998-1212,1299-1518,1605-1824,1911-2131,2218-2438
+frontend/src/lib/checkTranslation.ts
+  s_2304c3e77cac87::t_26e29fa3cab6bd 1-32,35-157,160,163
+  s_2304c3e77cac87::t_1692a36cc51c53 33-34,158-159,161-162
+frontend/src/styles/meow.css
+  s_2304c3e77cac87::t_1692a36cc51c53 72-77
+README.md
+  s_2304c3e77cac87::t_1692a36cc51c53 90
+tools/export-content.js
+  s_2304c3e77cac87::t_1692a36cc51c53 9,15-20
+frontend/src/legacy/bridge.ts
+  s_2304c3e77cac87::t_1692a36cc51c53 10,32
+backend/test/integration/content_test.rb
+  s_2304c3e77cac87::t_1692a36cc51c53 38-48
+frontend/src/legacy/trainer.js
+  s_2304c3e77cac87::t_1692a36cc51c53 5,9,177,179,183,185,191,213-289,291,662
+frontend/src/lib/pet.ts
+  s_2304c3e77cac87::t_1692a36cc51c53 153
+js/data-exam.js
+  s_2304c3e77cac87::t_07aeef81e36b56 73,83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f680f83a06314e2ed20884670e66043b7d146883",
+  "prompts": {},
+  "humans": {
+    "h_c4faabe64bde4c": {
+      "author": "Aikol Koikelov <aikol.koikelov@railsware.com>"
+    }
+  },
+  "sessions": {
+    "s_2304c3e77cac87": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ab28df8d-0c0f-44a8-ad03-4924826929aa",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aikol Koikelov <aikol.koikelov@railsware.com>"
+    }
+  }
+}
