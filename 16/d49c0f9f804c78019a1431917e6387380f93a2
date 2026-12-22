@@ -1,0 +1,126 @@
+frontend/package.json
+  s_2304c3e77cac87::t_1aa60f3ed7e489 13-14
+  s_2304c3e77cac87::t_e54dbecca4ca43 1-12,15-27
+frontend/src/App.tsx
+  s_2304c3e77cac87::t_4620e1fe54dc4a 5-82
+  s_2304c3e77cac87::t_939183014af9ee 1-4,83-85
+frontend/src/screens/Lessons.tsx
+  s_2304c3e77cac87::t_09d0a2c6c309f3 1-44
+frontend/src/lib/pet.ts
+  s_2304c3e77cac87::t_f7901b902829d9 17,71-72,218-219
+  s_2304c3e77cac87::t_20f337a1aad796 1-16,18-70,73-217,220-221,223-251
+  s_2304c3e77cac87::t_09d0a2c6c309f3 222
+frontend/src/lib/wordArt.ts
+  s_2304c3e77cac87::t_f7901b902829d9 3
+  s_2304c3e77cac87::t_4620e1fe54dc4a 1-2,4-5
+frontend/src/main.tsx
+  s_2304c3e77cac87::t_4620e1fe54dc4a 3-7
+  s_2304c3e77cac87::t_01a524886a6c7e 1-2,8-10
+frontend/src/screens/Rewards.tsx
+  s_2304c3e77cac87::t_09d0a2c6c309f3 1-14,16-33
+  s_2304c3e77cac87::t_5710b35a72eab9 15
+.dockerignore
+  s_2304c3e77cac87::t_e08f1043d3e0cb 15
+  s_2304c3e77cac87::t_7cf45afb5075f6 1-14
+frontend/src/screens/Profile.tsx
+  s_2304c3e77cac87::t_4620e1fe54dc4a 11-56
+  s_2304c3e77cac87::t_569de0d23e5dc5 1-10,57-75
+frontend/.dockerignore
+  s_2304c3e77cac87::t_a744251375f839 1-3
+frontend/src/screens/Home.tsx
+  s_2304c3e77cac87::t_09d0a2c6c309f3 1-50
+.idea/chat-support-train.iml
+  s_2304c3e77cac87::t_64a3e7549ded28 9-11
+  s_2304c3e77cac87::t_0ace49bf10396a 1-8,12
+frontend/src/components/Scene.tsx
+  s_2304c3e77cac87::t_09d0a2c6c309f3 1-41
+.env.example
+  s_2304c3e77cac87::t_a177fee422dedc 1-10
+frontend/src/components/Icon.tsx
+  s_2304c3e77cac87::t_09d0a2c6c309f3 1-14,16-21
+  s_2304c3e77cac87::t_4f1aa429954d6f 15
+frontend/src/legacy/bridge.ts
+  s_2304c3e77cac87::t_4620e1fe54dc4a 8-32
+  s_2304c3e77cac87::t_62ac1174110909 1-7,33-35
+frontend/Dockerfile
+  s_2304c3e77cac87::t_a744251375f839 1-12
+docker-compose.yml
+  s_2304c3e77cac87::t_a177fee422dedc 3-4,7-21,31-33
+  s_2304c3e77cac87::t_a744251375f839 1-2,5-6,22-30
+frontend/index.html
+  s_2304c3e77cac87::t_4620e1fe54dc4a 6-11
+  s_2304c3e77cac87::t_cc4d56f1ee87a7 1-5,12-17
+frontend/src/legacy/trainer.js
+  s_2304c3e77cac87::t_4620e1fe54dc4a 5-601
+  s_2304c3e77cac87::t_5f454ba025336f 1-4,602-766
+frontend/src/components/CatGirl.tsx
+  s_2304c3e77cac87::t_4f1aa429954d6f 20,70-72,107
+  s_2304c3e77cac87::t_75a3490d57091e 1-19,21-23,31-39,41-69,73-106,108-139
+  s_2304c3e77cac87::t_cf85e322765c15 24-30,40
+frontend/nginx.conf
+  s_2304c3e77cac87::t_a744251375f839 1-17
+.github/workflows/deploy.yml
+  s_2304c3e77cac87::t_565ce66bbbdd46 1-30
+frontend/public/favicon.svg
+  s_2304c3e77cac87::t_4620e1fe54dc4a 1
+frontend/src/screens/Login.tsx
+  s_2304c3e77cac87::t_4620e1fe54dc4a 4-40
+  s_2304c3e77cac87::t_723578858cb84d 1-3,41-55
+.gitignore
+  s_2304c3e77cac87::t_e08f1043d3e0cb 10
+  s_2304c3e77cac87::t_0b63c3f2189756 1-9
+frontend/src/styles/meow.css
+  s_2304c3e77cac87::t_4f1aa429954d6f 81
+  s_2304c3e77cac87::t_f7901b902829d9 140
+  s_2304c3e77cac87::t_cf85e322765c15 122
+  s_2304c3e77cac87::t_4620e1fe54dc4a 1-80,82-101,103-121,123-139,141-144
+  s_2304c3e77cac87::t_99154e385a3d42 102
+backend/Dockerfile
+  s_2304c3e77cac87::t_a744251375f839 1-21
+frontend/src/components/Overlays.tsx
+  s_2304c3e77cac87::t_09d0a2c6c309f3 1-61
+frontend/src/screens/Progress.tsx
+  s_2304c3e77cac87::t_09d0a2c6c309f3 1-42
+frontend/public/manifest.json
+  s_2304c3e77cac87::t_4620e1fe54dc4a 1-2
+frontend/src/lib/nav.ts
+  s_2304c3e77cac87::t_4620e1fe54dc4a 1-9
+README.md
+  s_2304c3e77cac87::t_565ce66bbbdd46 79
+  s_2304c3e77cac87::t_fed9d37f51ff5b 10,18-28,31-54,56-57,59,61-62,69,77,100,103
+  s_2304c3e77cac87::t_a744251375f839 55,58,60,63
+  s_2304c3e77cac87::t_476185bb4bab31 1,3,5,7-9,11-17,64-68,70-76,78,80-99,101-102
+frontend/package-lock.json
+  s_2304c3e77cac87::t_3f70a16864221d 1-1731
+.idea/.gitignore
+  s_2304c3e77cac87::t_b0df8ecf3cdef6 1-5
+.idea/inspectionProfiles/Project_Default.xml
+  s_2304c3e77cac87::t_2a232f8141b4e3 1-13
+.idea/inspectionProfiles/profiles_settings.xml
+  s_2304c3e77cac87::t_367569e1378cbe 1-6
+.idea/modules.xml
+  s_2304c3e77cac87::t_2299c54fae6a8b 1-8
+.idea/vcs.xml
+  s_2304c3e77cac87::t_ae3caa9b27ecf4 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "16d49c0f9f804c78019a1431917e6387380f93a2",
+  "prompts": {},
+  "humans": {
+    "h_c4faabe64bde4c": {
+      "author": "Aikol Koikelov <aikol.koikelov@railsware.com>"
+    }
+  },
+  "sessions": {
+    "s_2304c3e77cac87": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ab28df8d-0c0f-44a8-ad03-4924826929aa",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aikol Koikelov <aikol.koikelov@railsware.com>"
+    }
+  }
+}
