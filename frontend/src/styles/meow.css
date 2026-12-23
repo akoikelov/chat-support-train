@@ -128,7 +128,8 @@ pre.tpl { background: #fff6f8; border-color: var(--line); border-radius: 16px; }
 .quests, .todo, .skills ul { list-style: none; margin: 0; padding: 0; }
 .quests li + li, .todo li + li { border-top: 1px solid var(--line); }
 .quests a { display: flex; align-items: center; gap: 13px; padding: 12px 0; color: inherit; text-decoration: none; font-weight: 700; } .q-ico { color: var(--brand); display: grid; } .q-t { flex: 1; } .q-t small { display: block; color: var(--muted); font-weight: 600; }
-.quests i, .todo i { display: grid; place-items: center; width: 28px; height: 28px; border: 2px solid #eeb4c4; border-radius: 50%; color: #fff; flex-shrink: 0; } .quests .on i, .todo .on i { background: var(--brand); border-color: var(--brand); }
+.quests i, .todo i { display: grid; place-items: center; width: 28px; height: 28px; border: 2px solid #eeb4c4; border-radius: 50%; color: #fff; flex-shrink: 0; } .quests li { display: flex; align-items: center; } .quests li > a { flex: 1; min-width: 0; } .q-tick { background: none; border: 0; padding: 8px 0 8px 8px; cursor: pointer; } .day-set { font: inherit; font-size: 13px; font-weight: 700; color: var(--brand-dark); background: none; border: 0; padding: 6px 0; min-height: 32px; cursor: pointer; text-decoration: underline; }
+.quests .on i, .todo .on i { background: var(--brand); border-color: var(--brand); }
 .todo label { display: flex; align-items: center; gap: 12px; margin: 0; padding: 10px 0; color: var(--ink); font-size: 15.500px; cursor: pointer; position: relative; } .todo input { position: absolute; opacity: 0; width: 28px; height: 28px; margin: 0; } .todo input:focus-visible + i { outline: 3px solid #f58aa8; outline-offset: 2px; } .todo .on span { text-decoration: line-through; color: var(--muted); }
 
 .pins { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px; }

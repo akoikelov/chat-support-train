@@ -4,6 +4,7 @@
 // (Store.data.pet), so it syncs between devices like the rest of the progress.
 // Rule of the design: nothing is ever taken away for a missed day.
 import { Store } from './store'
+import { dayPlan } from './plan'
 
 export type Mood = 'happy' | 'joy' | 'wink' | 'calm' | 'sad' | 'sleepy'
 export type Slot = 'hat' | 'bow' | 'outfit' | 'extra'
@@ -44,13 +45,7 @@ export const CATALOG: Item[] = [
 ]
 const byId = (id: string) => CATALOG.find(i => i.id === id)
 
-export const QUESTS = [
-  { id: 'words', icon: 'book', name: 'Новые слова', goal: 5, href: '#/vocab' },
-  { id: 'listen', icon: 'headphones', name: 'Послушать фразы', goal: 5, href: '#/phrases' },
-  { id: 'speak', icon: 'chat', name: 'Ответить клиенту или на интервью', goal: 1, href: '#/roleplay' },
-  { id: 'grammar', icon: 'pencil', name: 'Грамматика', goal: 1, href: '#/grammar' },
-] as const
-export type QuestId = typeof QUESTS[number]['id']
+type QuestId = 'speak' | 'grammar'
 
 const pad = (n: number) => String(n).padStart(2, '0')
 /** Local calendar day, so a streak follows the learner's own midnight. */
@@ -110,10 +105,10 @@ export function mood(): Mood {
   const away = daysAway()
   if (away !== null && away >= 5) return 'sleepy'
   if (away !== null && away >= 2) return 'sad'
-  return questsDone() === QUESTS.length ? 'joy' : 'happy'
+  return planDone() ? 'joy' : 'happy'
 }
-export const questValue = (id: QuestId) => today()[id]
-export const questsDone = () => QUESTS.filter(q => questValue(q.id) >= q.goal).length
+/** Everything in Today's Plan is done. */
+export const planDone = () => { const p = dayPlan(); return p.length > 0 && p.every(x => x.done) }
 
 /** What she says on the home screen: simple English plus a Russian line. */
 export function greeting(name?: string | null): [string, string] {
@@ -121,7 +116,7 @@ export function greeting(name?: string | null): [string, string] {
   if (away === null) return [`${hi} I'm Mimi!`, 'Я Мими. Давай учить английский вместе!']
   if (away >= 5) return ['Zzz... Oh, hi!', 'Я задремала над учебником. Позанимаемся?']
   if (away >= 2) return ['I missed you!', 'Я скучала! Начнём с чего-нибудь короткого?']
-  if (questsDone() === QUESTS.length) return ["I'm so proud of you!", 'На сегодня всё готово. Можно отдыхать!']
+  if (planDone()) return ["I'm so proud of you!", 'На сегодня всё готово. Можно отдыхать!']
   if (away === 0) return ["You're doing great!", `Сегодня уже +${today().xp} XP. Продолжим?`]
   return [hi, "Ready for today's English adventure?"]
 }
@@ -205,9 +200,10 @@ export function petEvent(name: string, props: Record<string, any> = {}) {
     say(props.ok ? 'joy' : 'calm', ...pick(props.ok ? YAY : OOPS)) // an answer inside an exercise
   }
 
-  for (const q of QUESTS) if (day[q.id] >= q.goal && !day.quests[q.id]) {
+  const goals = dayPlan()
+  for (const q of goals) if (q.done && !day.quests[q.id]) {
     day.quests[q.id] = 1; gain += 10
-    if (Object.keys(day.quests).length === QUESTS.length) {
+    if (goals.every(x => day.quests![x.id])) {
       gain += 30
       reward = { title: 'Amazing!', text: 'Все задания на сегодня выполнены!', xp: (reward?.xp || 0) + 40, items: [] }
     } else if (reward) reward.xp += 10

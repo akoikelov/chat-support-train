@@ -108,6 +108,13 @@
         "g3"
        ],
        "note": "Ждать кого-то или что-то — wait for."
+      },
+      {
+       "ru": "Я сейчас помогаю другому клиенту.",
+       "en": "I am helping another customer [right] now. | I am currently helping another customer. | I am helping another customer at the moment.",
+       "g": [
+        "g3"
+       ]
       }
      ],
      "support agent": [
@@ -131,6 +138,13 @@
        "en": "Our support agents work online.",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Наш сотрудник поддержки печатает ответ.",
+       "en": "Our support agent is (typing|writing) (an answer|a reply|a response|the answer|the reply).",
+       "g": [
+        "g3"
        ]
       }
      ],
@@ -156,6 +170,13 @@
        "g": [
         "g6"
        ]
+      },
+      {
+       "ru": "Команда поддержки сейчас работает над этим.",
+       "en": "The support team is working on (it|this) [right] now. | Our support team is working on (it|this) [right] now. | The support team is currently working on (it|this).",
+       "g": [
+        "g3"
+       ]
       }
      ],
      "ticket": [
@@ -179,6 +200,13 @@
        "g": [
         "g2"
        ]
+      },
+      {
+       "ru": "Клиент закрыл тикет вчера.",
+       "en": "The customer closed the ticket yesterday. | Yesterday the customer closed the ticket.",
+       "g": [
+        "g4"
+       ]
       }
      ],
      "request": [
@@ -201,6 +229,13 @@
        "en": "I will check your request today. | Today I will check your request.",
        "g": [
         "g6"
+       ]
+      },
+      {
+       "ru": "Мы получили ваш запрос в понедельник.",
+       "en": "We (received|got) your request on Monday. | On Monday we (received|got) your request.",
+       "g": [
+        "g4"
        ]
       }
      ],
@@ -250,6 +285,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Мы нашли решение вчера.",
+       "en": "We found (a|the) solution yesterday. | Yesterday we found (a|the) solution.",
+       "g": [
+        "g4"
+       ]
       }
      ],
      "feedback": [
@@ -272,6 +314,13 @@
        "en": "I will (share|pass) your feedback (with|to) the team. | I will send your feedback to the team. | I will pass on your feedback to the team.",
        "g": [
         "g6"
+       ]
+      },
+      {
+       "ru": "Мы собираем отзывы на этой неделе.",
+       "en": "We are collecting feedback this week. | This week we are collecting feedback.",
+       "g": [
+        "g3"
        ]
       }
      ],
@@ -321,6 +370,13 @@
        "en": "The queue is long today. | Today the queue is long.",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Пять клиентов ждут в очереди.",
+       "en": "(Five|5) customers are waiting in the queue.",
+       "g": [
+        "g3"
        ]
       }
      ],
@@ -391,6 +447,13 @@
        "en": "My supervisor will contact you tomorrow.",
        "g": [
         "g6"
+       ]
+      },
+      {
+       "ru": "Я спросил(а) своего руководителя.",
+       "en": "I asked my supervisor.",
+       "g": [
+        "g4"
        ]
       }
      ],
@@ -557,6 +620,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Почему ваш аккаунт закрыт?",
+       "en": "Why is your account closed?",
+       "g": [
+        "g2"
+       ]
       }
      ],
      "username": [
@@ -587,6 +657,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Я меняю своё имя пользователя.",
+       "en": "I am changing my username.",
+       "g": [
+        "g3"
+       ]
       }
      ],
      "password": [
@@ -616,6 +693,13 @@
        "en": "My password does not work. | My password is not working.",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Вы используете старый пароль.",
+       "en": "You are using (an|the|your) old password.",
+       "g": [
+        "g3"
        ]
       }
      ],
@@ -650,6 +734,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Почему я не вхожу? Я ввожу свой пароль.",
+       "en": "Why am I not logging in? I am (entering|typing) my password.",
+       "g": [
+        "g3"
+       ]
       }
      ],
      "log out": [
@@ -680,6 +771,13 @@
        "en": "She always logs out [of her account]. | She always logs out of the account.",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Она сейчас выходит из аккаунта.",
+       "en": "She is logging out [of her account] [right] now. | She is logging out of the account [right] now.",
+       "g": [
+        "g3"
        ]
       }
      ],
@@ -742,6 +840,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Я сейчас сбрасываю ваш пароль.",
+       "en": "I am resetting your password [right] now. | I am currently resetting your password.",
+       "g": [
+        "g3"
+       ]
       }
      ],
      "verify": [
@@ -771,6 +876,13 @@
        "en": "We always verify the email address. | We always verify your email address. | We always verify email addresses.",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Мы подтверждаем ваш аккаунт.",
+       "en": "We are verifying your account.",
+       "g": [
+        "g3"
        ]
       }
      ],
@@ -802,6 +914,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Я ввожу код подтверждения.",
+       "en": "I am (entering|typing) the verification code.",
+       "g": [
+        "g3"
+       ]
       }
      ],
      "email address": [
@@ -831,6 +950,13 @@
        "en": "I have a new email address. | I have got a new email address.",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Она изменила свой адрес электронной почты вчера.",
+       "en": "She changed her email address yesterday. | Yesterday she changed her email address.",
+       "g": [
+        "g4"
        ]
       }
      ],
@@ -862,6 +988,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Где настройки?",
+       "en": "Where are the settings?",
+       "g": [
+        "g2"
+       ]
       }
      ],
      "profile": [
@@ -891,6 +1024,13 @@
        "en": "Your profile is empty.",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Почему мой профиль пустой?",
+       "en": "Why is my profile empty?",
+       "g": [
+        "g2"
        ]
       }
      ],
@@ -953,6 +1093,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Мы сейчас обновляем приложение.",
+       "en": "We are updating the app [right] now. | We are currently updating the app.",
+       "g": [
+        "g3"
+       ]
       }
      ],
      "security": [
@@ -982,6 +1129,13 @@
        "en": "The security team works every day. | Our security team works every day.",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Я ответил(а) на вопрос безопасности.",
+       "en": "I answered the security question.",
+       "g": [
+        "g4"
        ]
       }
      ]
@@ -1104,6 +1258,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Мы упаковываем ваш заказ.",
+       "en": "We are packing your order.",
+       "g": [
+        "g3"
+       ]
       }
      ],
      "order number": [
@@ -1152,6 +1313,14 @@
         "g4"
        ],
        "note": "«Не тот» — the wrong."
+      },
+      {
+       "ru": "Я ищу этот товар.",
+       "en": "I am looking for this item.",
+       "g": [
+        "g3"
+       ],
+       "note": "Искать — look for."
       }
      ],
      "shipping": [
@@ -1176,6 +1345,13 @@
         "g1"
        ],
        "note": "Shipping — это it, поэтому takes с -s."
+      },
+      {
+       "ru": "Они сейчас меняют цену доставки.",
+       "en": "They are changing the (shipping|delivery) price [right] now. | They are changing the price of (shipping|delivery) [right] now. | They are currently changing the (shipping|delivery) price.",
+       "g": [
+        "g3"
+       ]
       }
      ],
      "delivery": [
@@ -1207,6 +1383,14 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Служба доставки ищет ваш дом.",
+       "en": "The delivery (service|company) is looking for your (house|home).",
+       "g": [
+        "g3"
+       ],
+       "note": "Искать — look for."
       }
      ],
      "track": [
@@ -1269,6 +1453,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Мы отправили вам трек-номер вчера.",
+       "en": "We sent you (the|a|your) tracking number yesterday. | Yesterday we sent you (the|a|your) tracking number. | We sent (the|a|your) tracking number to you yesterday.",
+       "g": [
+        "g4"
+       ]
       }
      ],
      "package / parcel": [
@@ -1291,6 +1482,13 @@
        "en": "The (package|parcel) is damaged. | The (package|parcel) was damaged.",
        "g": [
         "g9"
+       ]
+      },
+      {
+       "ru": "Курьер везёт вашу посылку.",
+       "en": "The (courier|driver) is (delivering|bringing) your (package|parcel).",
+       "g": [
+        "g3"
        ]
       }
      ],
@@ -1368,6 +1566,13 @@
        "g": [
         "g2"
        ]
+      },
+      {
+       "ru": "Я сейчас проверяю ваш адрес.",
+       "en": "I am checking your address [right] now. | I am currently checking your address.",
+       "g": [
+        "g3"
+       ]
       }
      ],
      "cancel": [
@@ -1391,6 +1596,13 @@
        "g": [
         "g7",
         "g10"
+       ]
+      },
+      {
+       "ru": "Я отменил(а) заказ вчера.",
+       "en": "I cancelled (the|my) order yesterday. | Yesterday I cancelled (the|my) order.",
+       "g": [
+        "g4"
        ]
       }
      ],
@@ -1437,6 +1649,13 @@
        "en": "The warehouse will (send|ship) it tomorrow. | Tomorrow the warehouse will (send|ship) it.",
        "g": [
         "g6"
+       ]
+      },
+      {
+       "ru": "Склад готовит ваш заказ.",
+       "en": "The warehouse is preparing your order.",
+       "g": [
+        "g3"
        ]
       }
      ],
@@ -1581,6 +1800,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Мы уже получили вашу оплату.",
+       "en": "We (have already received|already received) your payment. | We have received your payment already.",
+       "g": [
+        "g5"
+       ]
       }
      ],
      "charge": [
@@ -1613,6 +1839,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Мы ещё не списали с вас деньги.",
+       "en": "We have not charged you yet. | We did not charge you yet.",
+       "g": [
+        "g5"
+       ]
       }
      ],
      "invoice / bill": [
@@ -1644,6 +1877,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Я только что отправил(а) счёт.",
+       "en": "I have just sent (the|an|your) (invoice|bill). | I just sent (the|an|your) (invoice|bill).",
+       "g": [
+        "g5"
+       ]
       }
      ],
      "refund": [
@@ -1668,6 +1908,13 @@
        "g": [
         "g4"
        ]
+      },
+      {
+       "ru": "Вы уже получили возврат?",
+       "en": "Have you (received|got) (the|your|a) refund yet? | Have you already (received|got) (the|your|a) refund?",
+       "g": [
+        "g5"
+       ]
       }
      ],
      "subscription": [
@@ -1691,6 +1938,13 @@
        "en": "The subscription costs (10 dollars|$10) (a|per) month. | The subscription is (10 dollars|$10) (a|per) month.",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Я отменил(а) вашу подписку.",
+       "en": "I (have cancelled|cancelled) your subscription.",
+       "g": [
+        "g5"
        ]
       }
      ],
@@ -1737,6 +1991,13 @@
        "en": "The discount did not work.",
        "g": [
         "g4"
+       ]
+      },
+      {
+       "ru": "Мы добавили скидку к вашему заказу.",
+       "en": "We (have added|added) (a|the) discount to your order.",
+       "g": [
+        "g5"
        ]
       }
      ],
@@ -1815,6 +2076,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Я уже отправил(а) чек.",
+       "en": "I (have already sent|already sent) (the|a|your) receipt. | I have sent (the|a|your) receipt already.",
+       "g": [
+        "g5"
+       ]
       }
      ],
      "transaction": [
@@ -1844,6 +2112,13 @@
        "en": "The transaction is (OK|fine|all right).",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Мы проверили эту транзакцию.",
+       "en": "We (have checked|checked) this transaction.",
+       "g": [
+        "g5"
        ]
       }
      ],
@@ -2065,6 +2340,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Мы исправим этот баг завтра.",
+       "en": "We will fix this bug tomorrow. | Tomorrow we will fix this bug.",
+       "g": [
+        "g6"
+       ]
       }
      ],
      "error message": [
@@ -2129,6 +2411,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Новое приложение будет быстрее.",
+       "en": "The new app will be faster.",
+       "g": [
+        "g6"
+       ]
       }
      ],
      "website": [
@@ -2159,6 +2448,13 @@
        "en": "Our website is new.",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Сайт скоро заработает.",
+       "en": "The website will work soon. | The website will be working soon.",
+       "g": [
+        "g6"
        ]
       }
      ],
@@ -2344,6 +2640,13 @@
        "en": "I have a screenshot. | I have got a screenshot.",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Я пришлю вам скриншот.",
+       "en": "I will send you a screenshot. | I will send a screenshot to you.",
+       "g": [
+        "g6"
        ]
       }
      ],
@@ -2612,6 +2915,14 @@
         "g4"
        ],
        "note": "Извиниться перед кем-то — apologize to."
+      },
+      {
+       "ru": "Он извинится перед клиентом.",
+       "en": "He will apologize to the customer.",
+       "g": [
+        "g6"
+       ],
+       "note": "Извиниться перед кем-то — apologize to."
       }
      ],
      "inconvenience": [
@@ -2659,6 +2970,13 @@
         "g1"
        ],
        "note": "В придаточном порядок прямой: how you feel."
+      },
+      {
+       "ru": "Вы скоро всё поймёте.",
+       "en": "You will understand everything soon. | Soon you will understand everything.",
+       "g": [
+        "g6"
+       ]
       }
      ],
      "frustrating": [
@@ -2704,6 +3022,13 @@
        "en": "We really appreciate your feedback. | We appreciate your feedback very much. | We very much appreciate your feedback. | We greatly appreciate your feedback.",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Мы будем очень признательны за ваш отзыв.",
+       "en": "We will really appreciate your feedback. | We will appreciate your feedback very much.",
+       "g": [
+        "g6"
        ]
       }
      ],
@@ -2844,6 +3169,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Она будет рада вам помочь.",
+       "en": "She will be glad to help you.",
+       "g": [
+        "g6"
+       ]
       }
      ],
      "concern": [
@@ -2918,6 +3250,13 @@
         "g1"
        ],
        "note": "После recommend глагол с -ing: recommend updating."
+      },
+      {
+       "ru": "Я порекомендую вам другой план.",
+       "en": "I will recommend (another|a different) plan [to you]. | I will recommend you (another|a different) plan.",
+       "g": [
+        "g6"
+       ]
       }
      ],
      "kindly": [
@@ -3062,6 +3401,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Не могли бы вы проверить вашу почту?",
+       "en": "(Could|Can|Would) you [please] check your email?",
+       "g": [
+        "g7"
+       ]
       }
      ],
      "confirm": [
@@ -3093,6 +3439,14 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Пожалуйста, подтвердите заказ заранее.",
+       "en": "Please confirm (the|your) order in advance.",
+       "g": [
+        "g12"
+       ],
+       "note": "Заранее — in advance."
       }
      ],
      "provide": [
@@ -3125,6 +3479,14 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Мы предоставляем поддержку бесплатно.",
+       "en": "We provide support (for free|free of charge).",
+       "g": [
+        "g12"
+       ],
+       "note": "Бесплатно — for free, free of charge."
       }
      ],
      "send": [
@@ -3156,6 +3518,14 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Вы отправили это по ошибке.",
+       "en": "You sent (it|this) by mistake.",
+       "g": [
+        "g12"
+       ],
+       "note": "По ошибке — by mistake."
       }
      ],
      "resolve": [
@@ -3186,6 +3556,15 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Я разберусь с этим и решу проблему.",
+       "en": "I will look into (it|this) and (resolve|solve|fix) the (problem|issue).",
+       "g": [
+        "g6",
+        "g11"
+       ],
+       "note": "Look into — разобраться."
       }
      ],
      "contact": [
@@ -3218,6 +3597,14 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Спасибо, что обратились! Я свяжусь с вами позже.",
+       "en": "(Thank you|Thanks) for reaching out! I will contact you later.",
+       "g": [
+        "g11"
+       ],
+       "note": "Reach out — обратиться."
       }
      ],
      "explain": [
@@ -3251,6 +3638,14 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Могу я объяснить правила?",
+       "en": "(May|Can|Could) I explain the (rules|policy|policies)?",
+       "g": [
+        "g7"
+       ],
+       "note": "В вопросе с may / can глагол без to: May I explain."
       }
      ],
      "follow": [
@@ -3343,6 +3738,15 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Я узнаю ответ и перешлю его вам.",
+       "en": "I will find out the answer and forward it to you.",
+       "g": [
+        "g6",
+        "g11"
+       ],
+       "note": "Find out — узнать."
       }
      ],
      "receive": [
@@ -3436,6 +3840,14 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Я оформлю ваш возврат сегодня.",
+       "en": "I will process your refund today. | Today I will process your refund.",
+       "g": [
+        "g12"
+       ],
+       "note": "Оформить возврат — process a refund."
       }
      ],
      "replace": [
@@ -3465,6 +3877,13 @@
        "en": "We replace broken (items|products).",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Мы можем заменить этот товар.",
+       "en": "We can replace this item.",
+       "g": [
+        "g7"
        ]
       }
      ],
@@ -3498,6 +3917,15 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Вы заметили проблему, и мы разобрались с ней.",
+       "en": "You noticed the (problem|issue), and we (sorted it out|looked into it|dealt with it).",
+       "g": [
+        "g4",
+        "g11"
+       ],
+       "note": "Sort out — уладить."
       }
      ]
     }
@@ -3617,6 +4045,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Ваш заказ будет отправлен как можно скорее.",
+       "en": "Your order will be (sent|shipped) as soon as possible.",
+       "g": [
+        "g9"
+       ]
       }
      ],
      "within 24 hours": [
@@ -3651,6 +4086,15 @@
         "g1",
         "g10"
        ]
+      },
+      {
+       "ru": "Мы сообщим новости в течение 24 часов.",
+       "en": "We will give you an update within 24 hours. | We will give an update within 24 hours.",
+       "g": [
+        "g10",
+        "g12"
+       ],
+       "note": "Сообщить новости — give an update."
       }
      ],
      "business days": [
@@ -3681,6 +4125,13 @@
        "en": "We [only] work [only] on business days. | We work on business days only.",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Возвраты обрабатываются в рабочие дни.",
+       "en": "Refunds are processed on business days.",
+       "g": [
+        "g9"
        ]
       }
      ],
@@ -3713,6 +4164,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Сейчас ваш заказ упакован.",
+       "en": "Your order is currently packed. | Currently, your order is packed.",
+       "g": [
+        "g9"
+       ]
       }
      ],
      "already": [
@@ -3743,6 +4201,13 @@
        "en": "I already know the answer.",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Проблема уже решена.",
+       "en": "The (problem|issue) (is|has|has been|was) already (resolved|solved|fixed). | The (problem|issue) has already been (resolved|solved|fixed).",
+       "g": [
+        "g9"
        ]
       }
      ],
@@ -3778,6 +4243,14 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Я ещё не разобрался(лась) в этом.",
+       "en": "I have not looked into (it|this) yet. | I have not figured (it|this) out yet. | I did not look into (it|this) yet.",
+       "g": [
+        "g11"
+       ],
+       "note": "Look into — разобраться."
       }
      ],
      "still": [
@@ -3809,6 +4282,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Ваш аккаунт всё ещё закрыт.",
+       "en": "Your account is still closed.",
+       "g": [
+        "g9"
+       ]
       }
      ],
      "meanwhile / in the meantime": [
@@ -3839,6 +4319,14 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Тем временем я посмотрю.",
+       "en": "(Meanwhile|In the meantime), I will take a look.",
+       "g": [
+        "g12"
+       ],
+       "note": "Посмотреть — take a look."
       }
      ],
      "however": [
@@ -3869,6 +4357,14 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Однако платёж не прошёл.",
+       "en": "However, the payment did not go through. | However, the payment has not gone through.",
+       "g": [
+        "g11"
+       ],
+       "note": "Go through — пройти (о платеже)."
       }
      ],
      "also": [
@@ -3900,6 +4396,13 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Ваш адрес тоже обновлён.",
+       "en": "Your address is also updated. | Your address has also been updated. | Your address was also updated.",
+       "g": [
+        "g9"
+       ]
       }
      ],
      "then": [
@@ -3930,6 +4433,14 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Тогда вы можете сделать заказ.",
+       "en": "Then you can place (an|your|the) order.",
+       "g": [
+        "g12"
+       ],
+       "note": "Сделать заказ — place an order."
       }
      ],
      "after that": [
@@ -3961,6 +4472,14 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "После этого всё готово.",
+       "en": "After that, you are all set. | After that, everything is ready.",
+       "g": [
+        "g12"
+       ],
+       "note": "Всё готово — You're all set."
       }
      ],
      "right now": [
@@ -3991,6 +4510,13 @@
        "en": "I am busy right now. | Right now I am busy.",
        "g": [
         "g1"
+       ]
+      },
+      {
+       "ru": "Я разбираюсь с этим прямо сейчас.",
+       "en": "I am looking into (it|this) right now. | I am dealing with (it|this) right now. | Right now I am looking into (it|this).",
+       "g": [
+        "g11"
        ]
       }
      ],
@@ -4023,6 +4549,14 @@
        "g": [
         "g1"
        ]
+      },
+      {
+       "ru": "Я вернусь к вам с ответом позже.",
+       "en": "I will get back to you later.",
+       "g": [
+        "g11"
+       ],
+       "note": "Get back to — вернуться с ответом."
       }
      ],
      "by the end of the day": [
@@ -4056,6 +4590,14 @@
        "en": "I need (the|a) report by the end of the day.",
        "g": [
         "g1",
+        "g10"
+       ]
+      },
+      {
+       "ru": "Ваш тикет будет закрыт к концу дня.",
+       "en": "Your ticket will be closed by the end of the day.",
+       "g": [
+        "g9",
         "g10"
        ]
       }
@@ -4486,44 +5028,48 @@
     ],
     "chunks": [
      [
-      "I'm happy to help.",
-      "Рада помочь."
+      "You're welcome.",
+      "Пожалуйста (в ответ на спасибо)."
      ],
      [
-      "I'm here to help.",
-      "Я здесь, чтобы помочь."
+      "My pleasure.",
+      "Не за что, мне приятно."
      ],
      [
-      "It's my pleasure.",
-      "Мне приятно (помочь). / Не за что."
+      "No problem.",
+      "Без проблем."
      ],
      [
-      "That's correct.",
-      "Всё верно."
-     ],
-     [
-      "That's right.",
-      "Правильно."
+      "It depends.",
+      "Зависит от ситуации."
      ],
      [
       "It doesn't matter.",
-      "Это не важно / ничего страшного."
+      "Это не важно."
      ],
      [
-      "It depends on your plan.",
-      "Это зависит от вашего тарифа."
+      "That makes sense.",
+      "Понятно, логично."
      ],
      [
-      "Shipping is free of charge.",
-      "Доставка бесплатная."
+      "That sounds good.",
+      "Звучит хорошо, подходит."
      ],
      [
-      "We're available 24/7.",
-      "Мы работаем круглосуточно."
+      "It's up to you.",
+      "Решать вам."
      ],
      [
-      "What does it say?",
-      "Что там написано?"
+      "It's no big deal.",
+      "Ничего страшного."
+     ],
+     [
+      "I'm afraid not.",
+      "Боюсь, что нет."
+     ],
+     [
+      "Here you go.",
+      "Вот, пожалуйста (когда что-то даёте)."
      ]
     ],
     "task": "to be и Present Simple"
@@ -4664,44 +5210,44 @@
     ],
     "chunks": [
      [
-      "How can I help you today?",
-      "Чем могу помочь сегодня?"
+      "How can I help you?",
+      "Чем могу помочь?"
      ],
      [
-      "What seems to be the problem?",
-      "В чём, похоже, проблема?"
+      "What's wrong?",
+      "Что не так?"
      ],
      [
-      "What happens when you click the button?",
-      "Что происходит, когда вы нажимаете кнопку?"
+      "What's the matter?",
+      "В чём дело?"
      ],
      [
-      "How long has this been happening?",
-      "Как давно это происходит?"
-     ],
-     [
-      "Which email did you use?",
-      "Какой email вы использовали?"
-     ],
-     [
-      "What do you mean by ...?",
-      "Что вы имеете в виду под ...?"
-     ],
-     [
-      "Could you tell me what the error says?",
-      "Подскажите, что написано в ошибке?"
-     ],
-     [
-      "Do you know your order number?",
-      "Вы знаете номер заказа?"
-     ],
-     [
-      "Is that right?",
-      "Верно?"
+      "What do you mean?",
+      "Что вы имеете в виду?"
      ],
      [
       "Does that make sense?",
-      "Понятно? / Это логично?"
+      "Понятно объясняю?"
+     ],
+     [
+      "How does that sound?",
+      "Как вам такой вариант?"
+     ],
+     [
+      "Is everything OK?",
+      "Всё в порядке?"
+     ],
+     [
+      "Anything else?",
+      "Что-нибудь ещё?"
+     ],
+     [
+      "How come?",
+      "Как так вышло?"
+     ],
+     [
+      "What if ...?",
+      "А что, если ...?"
      ]
     ],
     "task": "Вопросы — порядок слов"
@@ -4811,36 +5357,36 @@
     ],
     "chunks": [
      [
-      "I'm looking into it.",
-      "Я разбираюсь с этим."
+      "What's going on?",
+      "Что происходит?"
      ],
      [
-      "I'm working on it right now.",
-      "Я сейчас над этим работаю."
+      "How is it going?",
+      "Как дела?"
      ],
      [
-      "We're currently experiencing high volume.",
-      "Сейчас у нас очень много обращений."
+      "I'm working on it.",
+      "Я этим занимаюсь."
      ],
      [
-      "We're experiencing technical issues.",
-      "У нас технические неполадки."
+      "I'm looking forward to your reply.",
+      "Жду вашего ответа с нетерпением."
      ],
      [
-      "Our team is working on a fix.",
-      "Команда работает над исправлением."
+      "Are you kidding me?",
+      "Вы шутите? (так пишет злой клиент)"
      ],
      [
-      "I'm still checking.",
-      "Я ещё проверяю."
+      "It's driving me crazy.",
+      "Это сводит меня с ума."
      ],
      [
-      "Are you still having this issue?",
-      "Проблема ещё есть?"
+      "We're running late.",
+      "Мы опаздываем."
      ],
      [
-      "Thank you for contacting us. You're speaking with Aikol.",
-      "Спасибо за обращение. С вами общается Айкол."
+      "Time is running out.",
+      "Время на исходе."
      ]
     ],
     "task": "Present Continuous"
@@ -4973,32 +5519,36 @@
       "Что случилось?"
      ],
      [
-      "When did it happen?",
-      "Когда это случилось?"
+      "Something went wrong.",
+      "Что-то пошло не так."
      ],
      [
-      "Did you get my message?",
-      "Вы получили моё сообщение?"
+      "I had no idea.",
+      "Я понятия не имел(а)."
      ],
      [
-      "It was charged by mistake.",
-      "Это списали по ошибке."
+      "I didn't mean to.",
+      "Я не нарочно."
      ],
      [
-      "I didn't mean that.",
-      "Я не это имела в виду."
+      "It was my fault.",
+      "Это была моя вина."
      ],
      [
-      "Sorry, I missed your message.",
-      "Извините, я пропустила ваше сообщение."
+      "It slipped my mind.",
+      "Вылетело из головы."
      ],
      [
-      "It worked before the update.",
-      "До обновления всё работало."
+      "It turned out that ...",
+      "Оказалось, что ..."
      ],
      [
-      "You placed the order on May 5.",
-      "Вы сделали заказ 5 мая."
+      "Did I get that right?",
+      "Я правильно понял(а)?"
+     ],
+     [
+      "I was wondering if ...",
+      "Я хотел(а) узнать, ... (очень вежливо)"
      ]
     ],
     "task": "Past Simple"
@@ -5120,40 +5670,40 @@
     ],
     "chunks": [
      [
-      "I've just sent it.",
-      "Я только что отправила."
+      "I've changed my mind.",
+      "Я передумал(а)."
      ],
      [
-      "I've fixed it for you.",
-      "Я исправила это для вас."
+      "I've made up my mind.",
+      "Я принял(а) решение."
      ],
      [
-      "Have you tried restarting the app?",
-      "Вы пробовали перезапустить приложение?"
+      "I've had enough.",
+      "С меня хватит."
      ],
      [
-      "Has it arrived yet?",
-      "Уже пришло?"
+      "It's been a while.",
+      "Прошло много времени."
      ],
      [
-      "I haven't heard from you.",
-      "Вы мне не ответили. (Я от вас ничего не слышала.)"
+      "You've been very helpful.",
+      "Вы мне очень помогли."
      ],
      [
-      "I've passed it on to our team.",
-      "Я передала это команде."
+      "It's been a pleasure.",
+      "Было приятно пообщаться."
      ],
      [
-      "Your order has been shipped.",
-      "Ваш заказ отправлен."
+      "Have you ever ...?",
+      "Вы когда-нибудь ...?"
      ],
      [
-      "It has already been done.",
-      "Это уже сделано."
+      "I've lost track of time.",
+      "Я потерял(а) счёт времени."
      ],
      [
-      "Have you received the email yet?",
-      "Вы уже получили письмо?"
+      "So far, so good.",
+      "Пока всё хорошо."
      ]
     ],
     "task": "Present Perfect"
@@ -5268,40 +5818,44 @@
     ],
     "chunks": [
      [
-      "I'll look into it.",
-      "Я разберусь с этим."
+      "I'll be right back.",
+      "Я сейчас вернусь."
      ],
      [
-      "I'll get back to you shortly.",
-      "Я скоро вернусь к вам с ответом."
+      "I'll let you know.",
+      "Я дам вам знать."
      ],
      [
       "I'll keep you posted.",
-      "Я буду держать вас в курсе."
+      "Буду держать вас в курсе."
      ],
      [
-      "I'll keep you updated.",
-      "Я буду сообщать вам новости."
+      "I'll do my best.",
+      "Сделаю всё возможное."
      ],
      [
-      "I'll be right back.",
-      "Я сейчас вернусь."
+      "I'll see what I can do.",
+      "Посмотрю, что можно сделать."
+     ],
+     [
+      "I'll take care of it.",
+      "Я об этом позабочусь."
+     ],
+     [
+      "I'll keep that in mind.",
+      "Буду иметь в виду."
      ],
      [
       "It won't take long.",
       "Это не займёт много времени."
      ],
      [
-      "It will be sorted out today.",
-      "Это решится сегодня."
+      "We'll see.",
+      "Посмотрим."
      ],
      [
-      "You'll hear from us within 24 hours.",
-      "Мы свяжемся с вами в течение 24 часов."
-     ],
-     [
-      "I'll make sure it doesn't happen again.",
-      "Я позабочусь, чтобы это не повторилось."
+      "You won't regret it.",
+      "Вы не пожалеете."
      ]
     ],
     "task": "Будущее will"
@@ -5430,44 +5984,44 @@
     ],
     "chunks": [
      [
-      "Could you bear with me for a moment?",
-      "Не могли бы вы немного подождать?"
+      "Would you mind ...?",
+      "Вы не против ...? / Не могли бы вы ...?"
      ],
      [
-      "Would you mind waiting a few minutes?",
-      "Вы не против подождать несколько минут?"
+      "Could you do me a favor?",
+      "Не могли бы вы сделать мне одолжение?"
+     ],
+     [
+      "Could you bear with me?",
+      "Не могли бы вы немного подождать?"
      ],
      [
       "Would you like me to ...?",
       "Хотите, чтобы я ...?"
      ],
      [
-      "May I ask ...?",
-      "Могу я спросить ...?"
+      "I would appreciate it if ...",
+      "Буду признателен(льна), если ..."
      ],
      [
-      "Feel free to contact us.",
-      "Смело пишите нам."
+      "That would be great.",
+      "Было бы отлично."
      ],
      [
-      "You don't have to worry.",
-      "Вам не о чем беспокоиться."
+      "I'd rather ...",
+      "Я бы лучше ..."
      ],
      [
-      "You might want to clear your cache.",
-      "Возможно, стоит очистить кэш. (мягкий совет)"
-     ],
-     [
-      "I'd be happy to help.",
-      "Я буду рада помочь."
-     ],
-     [
-      "I'd recommend updating the app.",
-      "Я бы рекомендовала обновить приложение."
+      "May I ask why?",
+      "Можно узнать почему?"
      ],
      [
       "If you don't mind, ...",
       "Если вы не против, ..."
+     ],
+     [
+      "I couldn't agree more.",
+      "Полностью согласен(на)."
      ]
     ],
     "task": "Вежливость — could, would, may"
@@ -5594,44 +6148,52 @@
     ],
     "chunks": [
      [
-      "Please follow these steps:",
-      "Пожалуйста, выполните эти шаги:"
+      "Take your time.",
+      "Не торопитесь."
      ],
      [
       "Give it a try.",
       "Попробуйте."
      ],
      [
-      "Try it again, please.",
-      "Попробуйте ещё раз, пожалуйста."
+      "Go ahead.",
+      "Давайте, продолжайте."
      ],
      [
-      "Let me know if it works.",
-      "Дайте знать, сработало ли."
+      "Hold on.",
+      "Подождите."
      ],
      [
-      "Let me know if you need anything else.",
-      "Сообщите, если нужно что-то ещё."
-     ],
-     [
-      "Take your time.",
-      "Не торопитесь."
+      "Never mind.",
+      "Неважно, забудьте."
      ],
      [
       "Don't worry about it.",
       "Не беспокойтесь об этом."
      ],
      [
-      "Make sure you are logged in.",
-      "Убедитесь, что вы вошли в аккаунт."
+      "Let me know.",
+      "Дайте мне знать."
      ],
      [
-      "Click on the link below.",
-      "Нажмите на ссылку ниже."
+      "Feel free to ask.",
+      "Спрашивайте, не стесняйтесь."
      ],
      [
-      "Here is the link:",
-      "Вот ссылка:"
+      "Don't hesitate to contact us.",
+      "Обращайтесь к нам без колебаний."
+     ],
+     [
+      "Keep in mind that ...",
+      "Имейте в виду, что ..."
+     ],
+     [
+      "Make sure that ...",
+      "Убедитесь, что ..."
+     ],
+     [
+      "step by step",
+      "шаг за шагом"
      ]
     ],
     "task": "Инструкции и шаги"
@@ -5744,40 +6306,40 @@
     ],
     "chunks": [
      [
-      "Your refund has been processed.",
-      "Ваш возврат оформлен."
+      "as requested",
+      "как вы просили"
      ],
      [
-      "Your account has been verified.",
-      "Ваш аккаунт подтверждён."
+      "as promised",
+      "как и обещали"
      ],
      [
-      "The issue has been resolved.",
-      "Проблема решена."
+      "as mentioned above",
+      "как сказано выше"
      ],
      [
-      "Your payment was declined.",
-      "Ваш платёж отклонён."
+      "if needed",
+      "если нужно"
      ],
      [
-      "Shipping is included.",
-      "Доставка включена (в цену)."
+      "sold out",
+      "распродано"
      ],
      [
-      "You will be charged $10.",
-      "С вас спишут 10 долларов."
+      "Well done!",
+      "Отличная работа!"
      ],
      [
-      "You won't be charged again.",
-      "С вас больше не будут списывать деньги."
+      "I was told that ...",
+      "Мне сказали, что ..."
      ],
      [
-      "It is not supported yet.",
-      "Это пока не поддерживается."
+      "It's supposed to ...",
+      "Это должно ... (по идее)"
      ],
      [
-      "Your ticket has been escalated.",
-      "Ваша заявка передана выше."
+      "It can't be undone.",
+      "Это нельзя отменить."
      ]
     ],
     "task": "Пассив"
@@ -5903,10 +6465,6 @@
     ],
     "chunks": [
      [
-      "in a few minutes",
-      "через несколько минут"
-     ],
-     [
       "at the moment",
       "в данный момент"
      ],
@@ -5917,10 +6475,6 @@
      [
       "in the meantime",
       "тем временем"
-     ],
-     [
-      "within 3–5 business days",
-      "в течение 3–5 рабочих дней"
      ],
      [
       "by the end of the day",
@@ -5943,8 +6497,20 @@
       "пока что"
      ],
      [
-      "any time / anytime",
+      "at any time",
       "в любое время"
+     ],
+     [
+      "in no time",
+      "очень быстро, мигом"
+     ],
+     [
+      "sooner or later",
+      "рано или поздно"
+     ],
+     [
+      "around the clock",
+      "круглосуточно"
      ]
     ],
     "task": "Предлоги времени"
@@ -5979,36 +6545,48 @@
     ],
     "chunks": [
      [
-      "I'll look into it right away.",
-      "Я сразу же этим займусь."
+      "look into it",
+      "разобраться с этим"
      ],
      [
-      "I'll get back to you as soon as I can.",
-      "Я вернусь к вам, как только смогу."
+      "get back to you",
+      "вернуться к вам с ответом"
      ],
      [
-      "Just following up on my last message.",
-      "Просто напоминаю о моём прошлом сообщении."
+      "follow up on it",
+      "напомнить, уточнить повторно"
      ],
      [
-      "Thanks for reaching out!",
-      "Спасибо, что написали!"
+      "Thank you for reaching out.",
+      "Спасибо, что обратились."
      ],
      [
-      "Let's sort this out together.",
-      "Давайте решим это вместе."
+      "sort it out",
+      "уладить это"
      ],
      [
-      "Hold on a moment, please.",
-      "Минутку, пожалуйста."
+      "figure it out",
+      "понять, выяснить это"
      ],
      [
-      "I'll pass your feedback on to the team.",
-      "Я передам ваш отзыв команде."
+      "find out",
+      "узнать"
      ],
      [
-      "We've run out of this item.",
-      "Этот товар закончился."
+      "pass it on",
+      "передать это дальше"
+     ],
+     [
+      "run out of ...",
+      "закончиться (о запасах)"
+     ],
+     [
+      "go through",
+      "пройти (о платеже)"
+     ],
+     [
+      "Hold on a second.",
+      "Секундочку."
      ]
     ],
     "exercises": [
@@ -6126,52 +6704,76 @@
     ],
     "chunks": [
      [
-      "Let me take a quick look.",
-      "Давайте я быстро посмотрю."
+      "place an order",
+      "сделать заказ"
      ],
      [
-      "I've opened a ticket for you.",
-      "Я создала для вас заявку."
+      "process a refund",
+      "оформить возврат"
      ],
      [
-      "We'll replace it at no extra cost.",
-      "Мы заменим это без доплаты."
+      "make a mistake",
+      "сделать ошибку"
      ],
      [
-      "It was charged by mistake.",
-      "Это списали по ошибке."
+      "make a decision",
+      "принять решение"
      ],
      [
-      "In that case, I can offer you a refund.",
-      "В таком случае я могу предложить возврат."
+      "take a look",
+      "взглянуть, посмотреть"
      ],
      [
-      "As far as I know, it's available in the Pro plan.",
-      "Насколько я знаю, это есть в тарифе Pro."
+      "do me a favor",
+      "сделайте мне одолжение"
      ],
      [
-      "Thank you in advance!",
-      "Заранее спасибо!"
+      "file a complaint",
+      "подать жалобу"
      ],
      [
-      "I'm writing on behalf of the support team.",
-      "Пишу от имени команды поддержки."
+      "by mistake",
+      "по ошибке"
      ],
      [
-      "It's a common question.",
-      "Это частый вопрос."
+      "just in case",
+      "на всякий случай"
      ],
      [
-      "No worries at all!",
-      "Совсем не беспокойтесь! / Ничего страшного!"
+      "in that case",
+      "в таком случае"
      ],
      [
-      "Sorry for the wait.",
-      "Извините за ожидание."
+      "as far as I know",
+      "насколько я знаю"
      ],
      [
-      "You're all set!",
-      "Всё готово! (всё настроено/сделано)"
+      "to be honest",
+      "честно говоря"
+     ],
+     [
+      "in advance",
+      "заранее"
+     ],
+     [
+      "free of charge",
+      "бесплатно"
+     ],
+     [
+      "at no extra cost",
+      "без доплаты"
+     ],
+     [
+      "on behalf of",
+      "от имени"
+     ],
+     [
+      "You're all set.",
+      "У вас всё готово."
+     ],
+     [
+      "No worries.",
+      "Ничего страшного."
      ]
     ],
     "exercises": [
@@ -10020,8 +10622,7 @@
      ],
      [
       "Лексика: «Заказы и доставка»",
-      "Фразы: 3. Эмпатия и извинения",
-      "Ролевой чат: «Изменить адрес доставки»"
+      "Фразы: 3. Эмпатия и извинения"
      ],
      [
       "Грамматика: Past Simple",
@@ -10029,7 +10630,6 @@
       "Печать: 1 тест"
      ],
      [
-      "Ролевой чат: «Где мой заказ?»",
       "Фразы: 4. Попросить подождать",
       "Повторить все карточки «Повторить»"
      ],
@@ -10057,13 +10657,11 @@
      ],
      [
       "Лексика: «Технические проблемы»",
-      "Грамматика: Инструкции и шаги",
-      "Ролевой чат: «Не могу войти в аккаунт»"
+      "Грамматика: Инструкции и шаги"
      ],
      [
       "Грамматика: Будущее will",
-      "Собеседование: вопрос 5 — angry customer",
-      "Ролевой чат: «Списали деньги дважды»"
+      "Собеседование: вопрос 5 — angry customer"
      ],
      [
       "Лексика: «Эмпатия и вежливость»",
@@ -10071,12 +10669,10 @@
       "Печать: 2 теста"
      ],
      [
-      "Ролевой чат: «Приложение вылетает»",
       "Фразы: тренировка перевода RU→EN (разделы 1–5)"
      ],
      [
-      "Собеседование: вопросы 8–9 (сильные/слабые стороны)",
-      "Ролевой чат: «Пришёл не тот товар»"
+      "Собеседование: вопросы 8–9 (сильные/слабые стороны)"
      ],
      [
       "Программы поддержки: платформы и термины",
@@ -10103,27 +10699,26 @@
      ],
      [
       "Лексика: «Время и связки»",
-      "Грамматика: Пассив",
-      "Ролевой чат: «Промокод не работает»"
+      "Грамматика: Пассив"
      ],
      [
       "Грамматика: Предлоги времени",
-      "Фразы: 7. Передача специалисту",
-      "Ролевой чат: «Хочу отменить подписку»"
+      "Фразы: 7. Передача специалисту"
      ],
      [
-      "Ролевой чат: «Злой клиент требует менеджера»",
       "Собеседование: вопросы 10–13",
-      "Печать: 2 теста"
+      "Печать: 2 теста",
+      "Ролевой чат: «Изменить адрес доставки»"
      ],
      [
-      "Ролевой чат: «Вопрос, на который вы не знаете ответа»",
       "Фразы: 8. Завершение чата",
-      "Собеседование: вопросы 14–18"
+      "Собеседование: вопросы 14–18",
+      "Ролевой чат: «Не могу войти в аккаунт»"
      ],
      [
       "Пробный экзамен (цель — 60+ баллов)",
-      "Разобрать ошибки и повторить слабые темы"
+      "Разобрать ошибки и повторить слабые темы",
+      "Ролевой чат: «Где мой заказ?»"
      ],
      [
       "Программы поддержки: фразы для команды + квиз",
@@ -10146,26 +10741,32 @@
     "goal": "Скорость, уверенность, отклики на вакансии, финальный экзамен.",
     "days": [
      [
-      "Пройти все ролевые чаты ещё раз без подсказок (цель 80%+)",
-      "Печать: 2 теста"
+      "Печать: 2 теста",
+      "Ролевой чат: «Списали деньги дважды»",
+      "Ролевой чат: «Хочу отменить подписку»"
      ],
      [
       "Режим «Мок-интервью»: 5 случайных вопросов вслух",
-      "Upwork: 3–5 откликов"
+      "Upwork: 3–5 откликов",
+      "Ролевой чат: «Приложение вылетает»",
+      "Ролевой чат: «Пришёл не тот товар»"
      ],
      [
       "Повторить все карточки «Повторить»",
       "Перевод фраз RU→EN — все разделы",
-      "Грамматика: Фразовые глаголы поддержки"
+      "Грамматика: Фразовые глаголы поддержки",
+      "Ролевой чат: «Промокод не работает»"
      ],
      [
       "Мок-интервью ещё раз",
-      "Ролевые чаты уровня 3",
-      "Грамматика: Устойчивые выражения и сочетания"
+      "Грамматика: Устойчивые выражения и сочетания",
+      "Ролевой чат: «Злой клиент требует менеджера»",
+      "Ролевой чат: «Вопрос, на который вы не знаете ответа»"
      ],
      [
       "Пробный экзамен",
-      "Upwork: 3–5 откликов"
+      "Upwork: 3–5 откликов",
+      "Пройти все ролевые чаты ещё раз без подсказок (цель 80%+)"
      ],
      [
       "Слабые темы по результатам экзамена",

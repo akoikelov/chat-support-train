@@ -6,6 +6,7 @@ import { Store } from '../lib/store'
 import { track } from '../lib/track'
 import { Account } from '../lib/account'
 import { petEvent } from '../lib/pet'
+import { courseDay, courseGrammar, setCourseDay } from '../lib/plan'
 import { wordArt } from '../lib/wordArt'
 import { checkTranslation, model } from '../lib/checkTranslation'
 // @ts-expect-error plain JS module without types
@@ -29,7 +30,7 @@ function report(name: string, props: Record<string, unknown> = {}) {
 
 export function installContent(c: Content) {
   Object.assign(window as any, personalize(c))
-  trainer = createTrainer({ store: Store, track: report, wordArt, checkTranslation, model }) as Trainer
+  trainer = createTrainer({ store: Store, track: report, wordArt, checkTranslation, model, course: { day: courseDay, grammar: courseGrammar, setDay: setCourseDay } }) as Trainer
 }
 
 export function renderTrainer(el: HTMLElement) { trainer?.render(el) }

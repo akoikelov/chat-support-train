@@ -5,7 +5,7 @@
 import { createHelpdesk } from './helpdesk.js'
 import { createShift } from './shift.js'
 
-export function createTrainer({ store, track, wordArt, checkTranslation, model }) {
+export function createTrainer({ store, track, wordArt, checkTranslation, model, course }) {
 const T = (name, props) => { try { track(name, props || {}); } catch (e) { /* ignore */ } };
 
 // ---------- Хранилище ----------
@@ -138,14 +138,10 @@ function stats() {
   const bestExam = S.exams.length ? Math.max(...S.exams.map(e => e.total)) : null;
   return { W: W.length, known, gDone, rDone, iDone, pTotal, pDone, bestTyping, bestExam };
 }
-function currentDay() {
-  if (!S.startDate) return null;
-  const d = Math.floor((Date.now() - new Date(S.startDate).getTime()) / 86400000);
-  return Math.min(Math.max(d, 0), 27);
-}
+const currentDay = () => course.day();
 
 function tile(href, ico, t, m, p) { return `<a class="tile" href="${href}"><div class="ico">${ico}</div><div class="t">${t}</div><div class="m">${m}</div>${bar(p)}</a>`; }
-window.startPlan = () => { S.startDate = new Date().toISOString().slice(0, 10); save(); T("plan.start"); router(); };
+window.startPlan = () => { course.setDay(0); T("plan.start"); router(); };
 window.setRate = v => { S.rate = parseFloat(v); save(); const e = document.getElementById("rateVal"); if (e) e.textContent = v; };
 window.speak = t => speak(t);
 window.exportProgress = () => {
@@ -163,15 +159,18 @@ function planTask(w, d, i, t) {
   const k = `${w}-${d}-${i}`, done = !!S.plan[k];
   return `<label><input type="checkbox" ${done ? "checked" : ""} onchange="togglePlan('${k}', this.checked)"><span class="${done ? "done-txt" : ""}">${esc(t)}</span></label>`;
 }
+window.planHere = n => { if (confirm(`Сделать сегодня днём ${n + 1}? Слова, грамматика и перевод будут на этот день. Отметки сохранятся.`)) { course.setDay(n); router(); } };
+/** Ticks a plan task when its lesson is finished. */
+function tickTask(text) { PLAN.forEach((w, i) => w.days.forEach((d, j) => d.forEach((t, k) => { if (t === text) S.plan[`${i}-${j}-${k}`] = true; }))); }
 window.togglePlan = (k, v) => { S.plan[k] = v; save(); T("plan.task", { k, v }); router(); };
 function plan() {
   const cd = currentDay(); const st = stats();
   $app.innerHTML = `<h1>📅 План на 4 недели</h1>
-  <p class="sub">1,5–2 часа в день. Отмечайте выполненные задания. Выполнено: ${st.pDone} из ${st.pTotal}.</p>
+  <p class="sub">1,5–2 часа в день. Отмечайте выполненные задания. Если вы отстали или ушли вперёд, нажмите «Я здесь» у нужного дня. Выполнено: ${st.pDone} из ${st.pTotal}.</p>
   ${bar(pct(st.pDone, st.pTotal))}
   ${cd === null ? `<div class="info" style="margin-top:14px">План ещё не начат. <button class="btn small primary" onclick="startPlan()">Начать сегодня</button></div>` : `<div class="row" style="margin-top:10px"><span class="kbd">Старт: ${S.startDate}</span><button class="btn small" onclick="if(confirm('Начать план заново с сегодняшнего дня? Отметки сохранятся.'))startPlan()">Перезапустить с сегодня</button></div>`}
   ${PLAN.map((w, wi) => `<h2>${w.title}</h2><p class="sub" style="margin-bottom:8px">🎯 ${w.goal}</p><div class="card">
-    ${w.days.map((d, di) => `<div class="plan-day ${cd === wi * 7 + di ? "today" : ""}"><div class="d">День ${wi * 7 + di + 1}${cd === wi * 7 + di ? "<br>сегодня" : ""}</div><div>${d.map((t, ti) => planTask(wi, di, ti, t)).join("")}</div></div>`).join("")}
+    ${w.days.map((d, di) => `<div class="plan-day ${cd === wi * 7 + di ? "today" : ""}"><div class="d">День ${wi * 7 + di + 1}${cd === wi * 7 + di ? "<br>сегодня" : cd === null ? "" : `<br><button class="day-set" onclick="planHere(${wi * 7 + di})">Я здесь</button>`}</div><div>${d.map((t, ti) => planTask(wi, di, ti, t)).join("")}</div></div>`).join("")}
   </div>`).join("")}
   <div class="tip">💡 <b>Совет:</b> начинайте откликаться на вакансии уже с 3-й недели — ответа от клиента часто приходится ждать несколько дней, а к тому времени вы будете готовы к интервью.</div>`;
 }
@@ -212,46 +211,44 @@ function vocabTopic(id, mode) {
 }
 window.fcMark = known => {
   const w = fc.order[fc.i];
-  if (known) { S.known[w[0]] = true; delete S.again[w[0]]; T("pet.word", { w: w[0] }); } else { delete S.known[w[0]]; S.again[w[0]] = true; }
+  if (known) { S.known[w[0]] = true; delete S.again[w[0]]; const t = VOCAB.find(x => x.words.some(y => y[0] === w[0])); if (t && t.words.every(y => S.known[y[0]])) tickTask(`Лексика: «${t.title}»`); T("pet.word", { w: w[0] }); } else { delete S.known[w[0]]; S.again[w[0]] = true; }
   save(); fc.i = (fc.i + 1) % fc.order.length; router();
 };
 // Перевод предложений: круги по 10, пока в круге не будет 8 верных.
 const ROUND = 10, PASS = 8;
 let sFb = null; // разбор последнего ответа: { topic, text, r }
 const topicSentences = t => t.words.flatMap(w => ((t.sentences || {})[w[0]] || []).map((s, i) => ({ ...s, id: `${w[0]}#${i}`, word: w[0], tr: w[1] })));
-/** Грамматика, которую ученик уже прошёл: отмечена в плане или урок сдан на 70%. Первая тема открыта всегда. */
-function passedGrammar() {
-  const ticked = new Set();
-  PLAN.forEach((w, i) => w.days.forEach((d, j) => d.forEach((x, k) => { if (S.plan[`${i}-${j}-${k}`]) ticked.add(x); })));
-  return GRAMMAR.filter((g, i) => i === 0 || ticked.has("Грамматика: " + g.task) || (S.grammar[g.id] || 0) >= 70);
-}
 const fits = open => x => (x.g || []).every(id => open.some(g => g.id === id));
-/** Новый круг — другие предложения: сначала новые и до 3 прежних ошибок, но не из прошлого круга; его берём, только если других не хватает. */
+const FOCUS = 6; // столько предложений круга — на грамматику дня, остальные на повторение
+/** Новый круг: сначала предложения на грамматику дня, потом пройденная грамматика.
+ *  Предложения прошлого круга берём, только если других не хватает. */
 function newRound(t, n) {
-  const all = topicSentences(t).filter(fits(passedGrammar())), st = x => S.sentences[x.id];
+  const { open, focus } = course.grammar(), all = topicSentences(t).filter(fits(open)), st = x => S.sentences[x.id];
   const prev = new Set((S.sentRound[t.id] || { ids: [] }).ids), other = shuffle(all.filter(x => !prev.has(x.id)));
-  const failed = other.filter(x => st(x) === 0), fresh = other.filter(x => st(x) === undefined), known = other.filter(x => st(x) === 1);
+  const rank = l => { const f = l.filter(x => st(x) === 0); return [...f.slice(0, 2), ...l.filter(x => st(x) === undefined), ...f.slice(2), ...l.filter(x => st(x) === 1)]; };
+  const today = rank(other.filter(x => (x.g || []).includes(focus.id))), rest = rank(other.filter(x => !(x.g || []).includes(focus.id)));
   const last = shuffle(all.filter(x => prev.has(x.id))).sort((a, b) => (st(a) || 0) - (st(b) || 0));
-  const list = [...failed.slice(0, 3), ...fresh, ...failed.slice(3), ...known, ...last].slice(0, ROUND);
-  return S.sentRound[t.id] = { n, ids: shuffle(list).map(x => x.id), res: [] };
+  const list = [...today.slice(0, FOCUS), ...rest.slice(0, ROUND - Math.min(FOCUS, today.length)), ...today.slice(FOCUS), ...last].slice(0, ROUND);
+  return S.sentRound[t.id] = { n, f: focus.id, d: course.day(), ids: shuffle(list).map(x => x.id), res: [] };
 }
-function grammarNote(open, count, all) {
-  const next = GRAMMAR.find(g => !open.includes(g));
-  return `<details class="card s-gram"><summary>Пройденная грамматика: ${open.length} из ${GRAMMAR.length}</summary><p>Здесь только предложения на темы, которые вы прошли: ${open.map(g => esc(g.title)).join("; ")}.</p>
-  <p>Сейчас открыто предложений: ${count} из ${all}.${next ? ` Чтобы открыть новые, пройдите следующую тему и отметьте её в плане: <a href="#/grammar/${next.id}">${esc(next.title)}</a>.` : ""}</p><a class="btn small" href="#/plan">Открыть план</a></details>`;
+function grammarNote(open, focus, can, all) {
+  const n = can.filter(x => (x.g || []).includes(focus.id)).length;
+  return `<details class="card s-gram"><summary>Какие здесь предложения</summary><p>${n ? `Сначала идут предложения на грамматику дня: <a href="#/grammar/${focus.id}">${esc(focus.title)}</a> (${n}). Остальные — на повторение.` : `На грамматику дня (<a href="#/grammar/${focus.id}">${esc(focus.title)}</a>) в этой теме нет предложений, поэтому здесь повторение.`}</p>
+  <p>Уже пройдено: ${open.map(g => esc(g.title)).join("; ")}. Открыто предложений: ${can.length} из ${all}. Новые появятся, когда вы дойдёте до следующей грамматики в плане.</p><a class="btn small" href="#/plan">Открыть план</a></details>`;
 }
 function sentenceRound(t, head) {
   const all = topicSentences(t), byId = Object.fromEntries(all.map(x => [x.id, x]));
   if (!all.length) { $app.innerHTML = head + `<div class="info">Для этой темы пока нет предложений.</div>`; return; }
-  const open = passedGrammar(), can = all.filter(fits(open));
-  if (!can.length) { $app.innerHTML = head + grammarNote(open, 0, all.length).replace("<details", "<details open"); return; }
+  const { open, focus } = course.grammar(), can = all.filter(fits(open));
+  if (!can.length) { $app.innerHTML = head + grammarNote(open, focus, can, all.length).replace("<details", "<details open"); return; }
   let r = S.sentRound[t.id];
-  // Начатый круг со старыми предложениями на непройденную грамматику заменяем.
-  if (!r || r.ids.some(id => !byId[id]) || r.ids.slice(r.res.length).some(id => !fits(open)(byId[id]))) { delete S.sentRound[t.id]; r = newRound(t, 1); }
+  // Новый день плана или другая грамматика — новый круг; начатый в тот же день продолжаем.
+  const stale = r && !(sFb && sFb.topic === t.id) && (r.f !== focus.id || r.res.length >= r.ids.length && r.d !== course.day() || r.ids.some(id => byId[id] && !fits(open)(byId[id])));
+  if (!r || stale || r.ids.some(id => !byId[id])) { r = newRound(t, 1); save(); }
   const size = r.ids.length, need = Math.min(PASS, Math.ceil(size * PASS / ROUND)), fb = sFb && sFb.topic === t.id ? sFb : null;
   const learned = can.filter(x => S.sentences[x.id] === 1).length, ok = r.res.filter(Boolean).length;
   const dots = `<div class="sdots" aria-label="Верно ${ok} из ${size}">${r.ids.map((x, i) => `<i class="${r.res[i] === undefined ? (i === r.res.length ? "now" : "") : r.res[i] ? "y" : "n"}">${r.res[i] === undefined ? "" : r.res[i] ? "✓" : "✗"}</i>`).join("")}</div>`;
-  const total = `<p class="center ru">Верно переведено в этой теме: ${learned} из ${can.length}</p>${grammarNote(open, can.length, all.length)}`;
+  const total = `<p class="center ru">Верно переведено в этой теме: ${learned} из ${can.length}</p>${grammarNote(open, focus, can, all.length)}`;
   if (r.res.length >= size && !fb) {
     const passed = ok >= need, wrong = r.ids.filter((x, i) => !r.res[i]).map(id => byId[id]);
     $app.innerHTML = head + `<div class="wordbox">${dots}<div class="card center"><div class="score-big" style="color:var(--${passed ? "ok" : "brand"})">${ok}<span style="font-size:24px;color:var(--muted)"> из ${size}</span></div>
@@ -261,7 +258,7 @@ function sentenceRound(t, head) {
     return;
   }
   const at = fb ? r.res.length - 1 : r.res.length, x = byId[r.ids[at]];
-  $app.innerHTML = head + `<div class="wordbox"><p class="center ru" style="margin:0 0 6px">Круг ${r.n}. Нужно ${need} верных из ${size}</p>${dots}
+  $app.innerHTML = head + `<div class="wordbox"><p class="center" style="margin:0 0 4px"><b>Грамматика дня: ${esc(focus.title)}</b></p><p class="center ru" style="margin:0 0 6px">Круг ${r.n}. Нужно ${need} верных из ${size}</p>${dots}
   <div class="card"><div class="ru">Переведите на английский</div><div class="s-ru">${esc(x.ru)}</div>
     ${fb ? sentFeedback(fb) : `<label class="hidden" for="sin">Ваш перевод</label><textarea id="sin" rows="2" lang="en" autocapitalize="sentences" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Напечатайте перевод"></textarea>
     <div id="shint" class="ru hidden" style="margin-top:8px">Слово: <b>${esc(x.word)}</b> (${esc(x.tr)})</div>
@@ -363,7 +360,7 @@ function lesson(id) {
   $app.innerHTML = `<a class="back" href="#/grammar">← Все темы</a><h1>${esc(g.title)}</h1><p class="sub">🎯 ${esc(g.why)}</p>
   <div class="card">${g.theory}</div>
   <h2>Примеры</h2><div class="card">${g.examples.map(e => `<div class="list-item">${spk(e[0])}<div><div class="en">${esc(e[0])}</div><div class="ru">${esc(e[1])}</div></div></div>`).join("")}</div>
-  ${g.chunks ? `<h2>🧱 Устойчивые фразы</h2><p class="sub" style="margin-bottom:8px">Готовые «блоки» по этой теме. Учите их целиком и используйте в чате без изменений.</p><div class="card">${g.chunks.map(e => `<div class="list-item">${spk(e[0])}<div><div class="en">${esc(e[0])}</div><div class="ru">${esc(e[1])}</div></div></div>`).join("")}
+  ${g.chunks ? `<h2>🧱 Устойчивые фразы</h2><p class="sub" style="margin-bottom:8px">Выражения, которые не переводят по словам. Запоминайте их целиком.</p><div class="card">${g.chunks.map(e => `<div class="list-item">${spk(e[0])}<div><div class="en">${esc(e[0])}</div><div class="ru">${esc(e[1])}</div></div></div>`).join("")}
   <div class="row" style="margin-top:8px"><a class="btn small" href="#/grammar/${g.id}/chunks">✍️ Тренировать фразы (перевод RU→EN)</a></div></div>` : ""}
   <h2>Упражнения</h2><div class="card">${exercisesHTML(g.exercises, "gx")}
   <div class="row" style="margin-top:16px"><button class="btn primary" onclick="checkLesson('${g.id}')">Проверить</button>${next ? `<a class="btn" href="#/grammar/${next.id}">Следующая тема →</a>` : ""}</div><div id="gres"></div></div>`;
@@ -392,7 +389,7 @@ function checkExercises(ex, pfx) {
 }
 window.checkLesson = id => {
   const g = GRAMMAR.find(x => x.id === id), ok = checkExercises(g.exercises, "gx"), p = pct(ok, g.exercises.length);
-  S.grammar[id] = Math.max(S.grammar[id] || 0, p); save(); T("grammar.check", { id, score: p });
+  S.grammar[id] = Math.max(S.grammar[id] || 0, p); if (p >= 70) tickTask("Грамматика: " + g.task); save(); T("grammar.check", { id, score: p });
   document.getElementById("gres").innerHTML = `<div class="${p >= 70 ? "good" : "badbox"}">Результат: <b>${ok} из ${g.exercises.length}</b> (${p}%). ${p >= 70 ? "Тема пройдена! ✅" : "Перечитайте объяснение и попробуйте ещё раз (нужно 70%+)."}</div>`;
 };
 

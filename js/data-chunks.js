@@ -1,119 +1,126 @@
 // УСТОЙЧИВЫЕ ФРАЗЫ для каждой темы грамматики + 2 новые темы. Формат: [английский, русский]
 (function () {
+  // Только настоящие устойчивые выражения: они не меняются и не переводятся по словам.
   const CHUNKS = {
     g1: [
-      ["I'm happy to help.", "Рада помочь."],
-      ["I'm here to help.", "Я здесь, чтобы помочь."],
-      ["It's my pleasure.", "Мне приятно (помочь). / Не за что."],
-      ["That's correct.", "Всё верно."],
-      ["That's right.", "Правильно."],
-      ["It doesn't matter.", "Это не важно / ничего страшного."],
-      ["It depends on your plan.", "Это зависит от вашего тарифа."],
-      ["Shipping is free of charge.", "Доставка бесплатная."],
-      ["We're available 24/7.", "Мы работаем круглосуточно."],
-      ["What does it say?", "Что там написано?"]
+      ["You're welcome.", "Пожалуйста (в ответ на спасибо)."],
+      ["My pleasure.", "Не за что, мне приятно."],
+      ["No problem.", "Без проблем."],
+      ["It depends.", "Зависит от ситуации."],
+      ["It doesn't matter.", "Это не важно."],
+      ["That makes sense.", "Понятно, логично."],
+      ["That sounds good.", "Звучит хорошо, подходит."],
+      ["It's up to you.", "Решать вам."],
+      ["It's no big deal.", "Ничего страшного."],
+      ["I'm afraid not.", "Боюсь, что нет."],
+      ["Here you go.", "Вот, пожалуйста (когда что-то даёте)."]
     ],
     g2: [
-      ["How can I help you today?", "Чем могу помочь сегодня?"],
-      ["What seems to be the problem?", "В чём, похоже, проблема?"],
-      ["What happens when you click the button?", "Что происходит, когда вы нажимаете кнопку?"],
-      ["How long has this been happening?", "Как давно это происходит?"],
-      ["Which email did you use?", "Какой email вы использовали?"],
-      ["What do you mean by ...?", "Что вы имеете в виду под ...?"],
-      ["Could you tell me what the error says?", "Подскажите, что написано в ошибке?"],
-      ["Do you know your order number?", "Вы знаете номер заказа?"],
-      ["Is that right?", "Верно?"],
-      ["Does that make sense?", "Понятно? / Это логично?"]
+      ["How can I help you?", "Чем могу помочь?"],
+      ["What's wrong?", "Что не так?"],
+      ["What's the matter?", "В чём дело?"],
+      ["What do you mean?", "Что вы имеете в виду?"],
+      ["Does that make sense?", "Понятно объясняю?"],
+      ["How does that sound?", "Как вам такой вариант?"],
+      ["Is everything OK?", "Всё в порядке?"],
+      ["Anything else?", "Что-нибудь ещё?"],
+      ["How come?", "Как так вышло?"],
+      ["What if ...?", "А что, если ...?"]
     ],
     g3: [
-      ["I'm looking into it.", "Я разбираюсь с этим."],
-      ["I'm working on it right now.", "Я сейчас над этим работаю."],
-      ["We're currently experiencing high volume.", "Сейчас у нас очень много обращений."],
-      ["We're experiencing technical issues.", "У нас технические неполадки."],
-      ["Our team is working on a fix.", "Команда работает над исправлением."],
-      ["I'm still checking.", "Я ещё проверяю."],
-      ["Are you still having this issue?", "Проблема ещё есть?"],
-      ["Thank you for contacting us. You're speaking with Aikol.", "Спасибо за обращение. С вами общается Айкол."]
+      ["What's going on?", "Что происходит?"],
+      ["How is it going?", "Как дела?"],
+      ["I'm working on it.", "Я этим занимаюсь."],
+      ["I'm looking forward to your reply.", "Жду вашего ответа с нетерпением."],
+      ["Are you kidding me?", "Вы шутите? (так пишет злой клиент)"],
+      ["It's driving me crazy.", "Это сводит меня с ума."],
+      ["We're running late.", "Мы опаздываем."],
+      ["Time is running out.", "Время на исходе."]
     ],
     g4: [
       ["What happened?", "Что случилось?"],
-      ["When did it happen?", "Когда это случилось?"],
-      ["Did you get my message?", "Вы получили моё сообщение?"],
-      ["It was charged by mistake.", "Это списали по ошибке."],
-      ["I didn't mean that.", "Я не это имела в виду."],
-      ["Sorry, I missed your message.", "Извините, я пропустила ваше сообщение."],
-      ["It worked before the update.", "До обновления всё работало."],
-      ["You placed the order on May 5.", "Вы сделали заказ 5 мая."]
+      ["Something went wrong.", "Что-то пошло не так."],
+      ["I had no idea.", "Я понятия не имел(а)."],
+      ["I didn't mean to.", "Я не нарочно."],
+      ["It was my fault.", "Это была моя вина."],
+      ["It slipped my mind.", "Вылетело из головы."],
+      ["It turned out that ...", "Оказалось, что ..."],
+      ["Did I get that right?", "Я правильно понял(а)?"],
+      ["I was wondering if ...", "Я хотел(а) узнать, ... (очень вежливо)"]
     ],
     g5: [
-      ["I've just sent it.", "Я только что отправила."],
-      ["I've fixed it for you.", "Я исправила это для вас."],
-      ["Have you tried restarting the app?", "Вы пробовали перезапустить приложение?"],
-      ["Has it arrived yet?", "Уже пришло?"],
-      ["I haven't heard from you.", "Вы мне не ответили. (Я от вас ничего не слышала.)"],
-      ["I've passed it on to our team.", "Я передала это команде."],
-      ["Your order has been shipped.", "Ваш заказ отправлен."],
-      ["It has already been done.", "Это уже сделано."],
-      ["Have you received the email yet?", "Вы уже получили письмо?"]
+      ["I've changed my mind.", "Я передумал(а)."],
+      ["I've made up my mind.", "Я принял(а) решение."],
+      ["I've had enough.", "С меня хватит."],
+      ["It's been a while.", "Прошло много времени."],
+      ["You've been very helpful.", "Вы мне очень помогли."],
+      ["It's been a pleasure.", "Было приятно пообщаться."],
+      ["Have you ever ...?", "Вы когда-нибудь ...?"],
+      ["I've lost track of time.", "Я потерял(а) счёт времени."],
+      ["So far, so good.", "Пока всё хорошо."]
     ],
     g6: [
-      ["I'll look into it.", "Я разберусь с этим."],
-      ["I'll get back to you shortly.", "Я скоро вернусь к вам с ответом."],
-      ["I'll keep you posted.", "Я буду держать вас в курсе."],
-      ["I'll keep you updated.", "Я буду сообщать вам новости."],
       ["I'll be right back.", "Я сейчас вернусь."],
+      ["I'll let you know.", "Я дам вам знать."],
+      ["I'll keep you posted.", "Буду держать вас в курсе."],
+      ["I'll do my best.", "Сделаю всё возможное."],
+      ["I'll see what I can do.", "Посмотрю, что можно сделать."],
+      ["I'll take care of it.", "Я об этом позабочусь."],
+      ["I'll keep that in mind.", "Буду иметь в виду."],
       ["It won't take long.", "Это не займёт много времени."],
-      ["It will be sorted out today.", "Это решится сегодня."],
-      ["You'll hear from us within 24 hours.", "Мы свяжемся с вами в течение 24 часов."],
-      ["I'll make sure it doesn't happen again.", "Я позабочусь, чтобы это не повторилось."]
+      ["We'll see.", "Посмотрим."],
+      ["You won't regret it.", "Вы не пожалеете."]
     ],
     g7: [
-      ["Could you bear with me for a moment?", "Не могли бы вы немного подождать?"],
-      ["Would you mind waiting a few minutes?", "Вы не против подождать несколько минут?"],
+      ["Would you mind ...?", "Вы не против ...? / Не могли бы вы ...?"],
+      ["Could you do me a favor?", "Не могли бы вы сделать мне одолжение?"],
+      ["Could you bear with me?", "Не могли бы вы немного подождать?"],
       ["Would you like me to ...?", "Хотите, чтобы я ...?"],
-      ["May I ask ...?", "Могу я спросить ...?"],
-      ["Feel free to contact us.", "Смело пишите нам."],
-      ["You don't have to worry.", "Вам не о чем беспокоиться."],
-      ["You might want to clear your cache.", "Возможно, стоит очистить кэш. (мягкий совет)"],
-      ["I'd be happy to help.", "Я буду рада помочь."],
-      ["I'd recommend updating the app.", "Я бы рекомендовала обновить приложение."],
-      ["If you don't mind, ...", "Если вы не против, ..."]
+      ["I would appreciate it if ...", "Буду признателен(льна), если ..."],
+      ["That would be great.", "Было бы отлично."],
+      ["I'd rather ...", "Я бы лучше ..."],
+      ["May I ask why?", "Можно узнать почему?"],
+      ["If you don't mind, ...", "Если вы не против, ..."],
+      ["I couldn't agree more.", "Полностью согласен(на)."]
     ],
     g8: [
-      ["Please follow these steps:", "Пожалуйста, выполните эти шаги:"],
-      ["Give it a try.", "Попробуйте."],
-      ["Try it again, please.", "Попробуйте ещё раз, пожалуйста."],
-      ["Let me know if it works.", "Дайте знать, сработало ли."],
-      ["Let me know if you need anything else.", "Сообщите, если нужно что-то ещё."],
       ["Take your time.", "Не торопитесь."],
+      ["Give it a try.", "Попробуйте."],
+      ["Go ahead.", "Давайте, продолжайте."],
+      ["Hold on.", "Подождите."],
+      ["Never mind.", "Неважно, забудьте."],
       ["Don't worry about it.", "Не беспокойтесь об этом."],
-      ["Make sure you are logged in.", "Убедитесь, что вы вошли в аккаунт."],
-      ["Click on the link below.", "Нажмите на ссылку ниже."],
-      ["Here is the link:", "Вот ссылка:"]
+      ["Let me know.", "Дайте мне знать."],
+      ["Feel free to ask.", "Спрашивайте, не стесняйтесь."],
+      ["Don't hesitate to contact us.", "Обращайтесь к нам без колебаний."],
+      ["Keep in mind that ...", "Имейте в виду, что ..."],
+      ["Make sure that ...", "Убедитесь, что ..."],
+      ["step by step", "шаг за шагом"]
     ],
     g9: [
-      ["Your refund has been processed.", "Ваш возврат оформлен."],
-      ["Your account has been verified.", "Ваш аккаунт подтверждён."],
-      ["The issue has been resolved.", "Проблема решена."],
-      ["Your payment was declined.", "Ваш платёж отклонён."],
-      ["Shipping is included.", "Доставка включена (в цену)."],
-      ["You will be charged $10.", "С вас спишут 10 долларов."],
-      ["You won't be charged again.", "С вас больше не будут списывать деньги."],
-      ["It is not supported yet.", "Это пока не поддерживается."],
-      ["Your ticket has been escalated.", "Ваша заявка передана выше."]
+      ["as requested", "как вы просили"],
+      ["as promised", "как и обещали"],
+      ["as mentioned above", "как сказано выше"],
+      ["if needed", "если нужно"],
+      ["sold out", "распродано"],
+      ["Well done!", "Отличная работа!"],
+      ["I was told that ...", "Мне сказали, что ..."],
+      ["It's supposed to ...", "Это должно ... (по идее)"],
+      ["It can't be undone.", "Это нельзя отменить."]
     ],
     g10: [
-      ["in a few minutes", "через несколько минут"],
       ["at the moment", "в данный момент"],
       ["as soon as possible", "как можно скорее"],
       ["in the meantime", "тем временем"],
-      ["within 3–5 business days", "в течение 3–5 рабочих дней"],
       ["by the end of the day", "до конца дня"],
       ["on time", "вовремя (точно по графику)"],
       ["in time", "вовремя (успеть, не опоздать)"],
       ["from time to time", "время от времени"],
       ["for now", "пока что"],
-      ["any time / anytime", "в любое время"]
+      ["at any time", "в любое время"],
+      ["in no time", "очень быстро, мигом"],
+      ["sooner or later", "рано или поздно"],
+      ["around the clock", "круглосуточно"]
     ]
   };
   GRAMMAR.forEach(g => { if (CHUNKS[g.id]) g.chunks = CHUNKS[g.id]; });
@@ -162,14 +169,17 @@
 <p>💡 Если клиент пишет <i>«The payment didn't go through»</i> — это значит «платёж не прошёл», а не «не прошёл через».</p>`,
     examples: [["Thank you for reaching out! I'll look into it.", "Спасибо, что обратились! Я разберусь."], ["I'll get back to you within an hour.", "Я вернусь к вам с ответом в течение часа."], ["I'm following up on your ticket.", "Пишу повторно по вашей заявке."], ["Your payment didn't go through.", "Ваш платёж не прошёл."]],
     chunks: [
-      ["I'll look into it right away.", "Я сразу же этим займусь."],
-      ["I'll get back to you as soon as I can.", "Я вернусь к вам, как только смогу."],
-      ["Just following up on my last message.", "Просто напоминаю о моём прошлом сообщении."],
-      ["Thanks for reaching out!", "Спасибо, что написали!"],
-      ["Let's sort this out together.", "Давайте решим это вместе."],
-      ["Hold on a moment, please.", "Минутку, пожалуйста."],
-      ["I'll pass your feedback on to the team.", "Я передам ваш отзыв команде."],
-      ["We've run out of this item.", "Этот товар закончился."]
+      ["look into it", "разобраться с этим"],
+      ["get back to you", "вернуться к вам с ответом"],
+      ["follow up on it", "напомнить, уточнить повторно"],
+      ["Thank you for reaching out.", "Спасибо, что обратились."],
+      ["sort it out", "уладить это"],
+      ["figure it out", "понять, выяснить это"],
+      ["find out", "узнать"],
+      ["pass it on", "передать это дальше"],
+      ["run out of ...", "закончиться (о запасах)"],
+      ["go through", "пройти (о платеже)"],
+      ["Hold on a second.", "Секундочку."]
     ],
     exercises: [
       { q: "I'll ___ it and get back to you. (разберусь)", options: ["look into", "look for", "look at"], a: 0 },
@@ -218,18 +228,24 @@
 <p>⚠️ <b>make</b> vs <b>do</b>: make — создаём результат (a mistake, a payment, a decision); do — выполняем действие (do your best, do me a favor, do a test).</p>`,
     examples: [["You placed the order on Monday.", "Вы сделали заказ в понедельник."], ["I've processed your refund.", "Я оформила ваш возврат."], ["Let me take a look.", "Давайте я посмотрю."], ["The item is on the way.", "Товар в пути."], ["Just in case, here is the link again.", "На всякий случай, вот ссылка ещё раз."]],
     chunks: [
-      ["Let me take a quick look.", "Давайте я быстро посмотрю."],
-      ["I've opened a ticket for you.", "Я создала для вас заявку."],
-      ["We'll replace it at no extra cost.", "Мы заменим это без доплаты."],
-      ["It was charged by mistake.", "Это списали по ошибке."],
-      ["In that case, I can offer you a refund.", "В таком случае я могу предложить возврат."],
-      ["As far as I know, it's available in the Pro plan.", "Насколько я знаю, это есть в тарифе Pro."],
-      ["Thank you in advance!", "Заранее спасибо!"],
-      ["I'm writing on behalf of the support team.", "Пишу от имени команды поддержки."],
-      ["It's a common question.", "Это частый вопрос."],
-      ["No worries at all!", "Совсем не беспокойтесь! / Ничего страшного!"],
-      ["Sorry for the wait.", "Извините за ожидание."],
-      ["You're all set!", "Всё готово! (всё настроено/сделано)"]
+      ["place an order", "сделать заказ"],
+      ["process a refund", "оформить возврат"],
+      ["make a mistake", "сделать ошибку"],
+      ["make a decision", "принять решение"],
+      ["take a look", "взглянуть, посмотреть"],
+      ["do me a favor", "сделайте мне одолжение"],
+      ["file a complaint", "подать жалобу"],
+      ["by mistake", "по ошибке"],
+      ["just in case", "на всякий случай"],
+      ["in that case", "в таком случае"],
+      ["as far as I know", "насколько я знаю"],
+      ["to be honest", "честно говоря"],
+      ["in advance", "заранее"],
+      ["free of charge", "бесплатно"],
+      ["at no extra cost", "без доплаты"],
+      ["on behalf of", "от имени"],
+      ["You're all set.", "У вас всё готово."],
+      ["No worries.", "Ничего страшного."]
     ],
     exercises: [
       { q: "When did you ___ the order?", options: ["make", "place", "do"], a: 1 },
@@ -246,7 +262,7 @@
   });
 })();
 
-// Как тема называется в плане: «Грамматика: ...». По отметке в плане открываются предложения для перевода.
+// Как тема называется в плане: «Грамматика: ...». По дню плана открываются предложения для перевода.
 {
   const TASK = { g1: "to be и Present Simple", g2: "Вопросы — порядок слов", g3: "Present Continuous", g4: "Past Simple", g5: "Present Perfect", g6: "Будущее will", g7: "Вежливость — could, would, may", g8: "Инструкции и шаги", g9: "Пассив", g10: "Предлоги времени", g11: "Фразовые глаголы поддержки", g12: "Устойчивые выражения и сочетания" };
   window.GRAMMAR.forEach(g => { g.task = TASK[g.id]; });
