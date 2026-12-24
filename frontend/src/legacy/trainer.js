@@ -434,20 +434,42 @@ window.ppCheck = () => {
 function grammar(p) {
   if (p[0] && p[1] === "chunks") return phrasePractice("g:" + p[0]);
   if (p[0]) return lesson(p[0]);
-  $app.innerHTML = `<h1>🧩 Грамматика для поддержки</h1><p class="sub">Только то, что нужно в чате с клиентом. Каждая тема: объяснение по-русски, примеры и упражнения.</p>
+  $app.innerHTML = `<h1>🧩 Грамматика для поддержки</h1><p class="sub">Только то, что нужно в чате с клиентом. Каждая тема объясняется маленькими шагами и простыми словами, а в конце — упражнения.</p>
   <div class="grid">${GRAMMAR.map((g, i) => { const s = S.grammar[g.id]; return tile(`#/grammar/${g.id}`, (["1️⃣","2️⃣","3️⃣","4️⃣","5️⃣","6️⃣","7️⃣","8️⃣","9️⃣","🔟","🔗","🧱"][i] || "📘"), g.title, s !== undefined ? `Лучший результат: ${s}%` : esc(g.why), s || 0); }).join("")}</div>`;
 }
 function lesson(id) {
   const g = GRAMMAR.find(x => x.id === id); if (!g) return grammar([]);
   const idx = GRAMMAR.indexOf(g), next = GRAMMAR[idx + 1];
   $app.innerHTML = `<a class="back" href="#/grammar">← Все темы</a><h1>${esc(g.title)}</h1><p class="sub">🎯 ${esc(g.why)}</p>
-  <div class="card">${g.theory}</div>
+  ${g.steps ? stepsHTML(g.steps) : `<div class="card">${g.theory}</div>`}
   <h2>Примеры</h2><div class="card">${g.examples.map(e => `<div class="list-item">${spk(e[0])}<div><div class="en">${esc(e[0])}</div><div class="ru">${esc(e[1])}</div></div></div>`).join("")}</div>
   ${g.chunks ? `<h2>🧱 Устойчивые фразы</h2><p class="sub" style="margin-bottom:8px">Выражения, которые не переводят по словам. Запоминайте их целиком.</p><div class="card">${g.chunks.map(e => `<div class="list-item">${spk(e[0])}<div><div class="en">${esc(e[0])}</div><div class="ru">${esc(e[1])}</div></div></div>`).join("")}
   <div class="row" style="margin-top:8px"><a class="btn small" href="#/grammar/${g.id}/chunks">✍️ Тренировать фразы (перевод RU→EN)</a></div></div>` : ""}
+  ${g.steps ? `<details class="card gl-sheet"><summary>📋 Шпаргалка: вся тема коротко</summary>${g.theory}</details>` : ""}
   <h2>Упражнения</h2><div class="card">${exercisesHTML(g.exercises, "gx")}
   <div class="row" style="margin-top:16px"><button class="btn primary" onclick="checkLesson('${g.id}')">Проверить</button>${next ? `<a class="btn" href="#/grammar/${next.id}">Следующая тема →</a>` : ""}</div><div id="gres"></div></div>`;
 }
+// Подробное объяснение: шаги с вопросом на понимание (js/data-lessons.js). Ответы на эти вопросы в результат темы не идут.
+const rich = t => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*(.+?)\*/g, "<i>$1</i>");
+const brickKind = l => /ing$|^Действие|^Глагол|^Третья/.test(l) ? "act" : /^(Мостик|Помощник|Будущее|Уже|В процессе|Совет|Не будет|Не$)/.test(l) ? "help" : /^(Вопрос|Предлагаем|Вежливо|Если)/.test(l) ? "ask" : /^(Кто|Что$)/.test(l) ? "who" : "";
+const BLOCK = {
+  p: b => `<p>${rich(b.text)}</p>`,
+  list: b => `<ul>${b.items.map(i => `<li>${rich(i)}</li>`).join("")}</ul>`,
+  tip: b => `<div class="tip gl-tip"><span>🐱</span><div>${rich(b.text)}</div></div>`,
+  table: b => `<div class="gl-table"><table>${b.rows.map((r, i) => `<tr>${r.map(c => i ? `<td>${rich(c)}</td>` : `<th>${rich(c)}</th>`).join("")}</tr>`).join("")}</table></div>`,
+  ex: b => b.items.map(e => `<div class="list-item">${spk(e[0])}<div><div class="en">${esc(e[0])}</div><div class="ru">${esc(e[1])}</div></div></div>`).join(""),
+  fix: b => `<div class="gl-fix"><div class="chk-no">✗ <s>${esc(b.bad)}</s></div><div class="chk-ok">✓ ${esc(b.good)}</div>${b.why ? `<small>${rich(b.why)}</small>` : ""}</div>`,
+  bricks: b => `<div class="gl-bricks">${spk(b.bricks.map(x => x[1]).join(" "))}<div><div class="gl-row">${b.bricks.map(([l, w]) => `<span class="gl-brick ${brickKind(l)}"><b>${esc(w)}</b><small>${esc(l)}</small></span>`).join("")}</div><div class="ru">${esc(b.ru)}</div></div></div>`,
+  ask: b => `<div class="gl-ask"><div class="ex-q">🤔 ${rich(b.q)}</div><div class="opts ${b.options.some(o => o.length > 22) ? "col" : ""}" data-a="${b.a}">${b.options.map((o, j) => `<button class="opt" onclick="stepAsk(this,${j})">${esc(o)}</button>`).join("")}</div><div class="gl-why" hidden data-why="${esc(rich(b.why))}"></div></div>`
+};
+const stepsHTML = steps => steps.map((s, i) => `<section class="card gl-step"><h2><span>${i + 1}</span>${esc(s.title)}</h2>${s.blocks.map(b => (BLOCK[b.t] || (() => ""))(b)).join("")}</section>`).join("");
+window.stepAsk = (el, j) => {
+  const box = el.parentNode, ok = j === +box.dataset.a, why = box.nextElementSibling;
+  box.querySelectorAll(".opt").forEach(o => o.classList.remove("right", "wrong"));
+  el.classList.add(ok ? "right" : "wrong");
+  why.hidden = false; why.className = "gl-why " + (ok ? "good" : "badbox");
+  why.innerHTML = (ok ? "<b>Верно!</b> " : "<b>Пока нет.</b> Попробуйте ещё раз. Подсказка: ") + why.dataset.why;
+};
 function exercisesHTML(ex, pfx) {
   return ex.map((e, i) => `<div class="ex-q">${i + 1}. ${esc(e.q)}</div>` + (e.input
     ? `<input type="text" class="ex-in" id="${pfx}${i}" autocomplete="off"><div class="res" id="${pfx}r${i}"></div>`

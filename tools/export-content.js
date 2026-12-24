@@ -5,10 +5,10 @@ const dir = process.argv[2] || "js";
 const out = process.argv[3] || "backend/db/content/content.json";
 const ctx = { window: {} }; ctx.window.window = ctx.window; vm.createContext(ctx);
 const run = f => vm.runInContext(fs.readFileSync(path.join(dir, f), "utf8"), ctx, { filename: f });
-// GRAMMAR is used as a global by data-chunks.js
+// GRAMMAR is used as a global by data-chunks.js (which adds two more topics; data-lessons.js then explains them all)
 ["data-vocab.js", "data-minichats.js", "data-sentences.js", "data-grammar.js"].forEach(run);
 ctx.GRAMMAR = ctx.window.GRAMMAR;
-["data-chunks.js", "data-interview.js", "data-roleplay.js", "data-helpdesk.js", "data-shift.js", "data-exam.js", "data-tools.js", "data-feed.js"].forEach(run);
+["data-chunks.js", "data-lessons.js", "data-interview.js", "data-roleplay.js", "data-helpdesk.js", "data-shift.js", "data-exam.js", "data-tools.js", "data-feed.js"].forEach(run);
 const W = ctx.window, items = [];
 const add = (kind, key, data, position) => items.push({ kind, key: String(key).toLowerCase(), position, data: JSON.parse(JSON.stringify(data)) });
 const pad = i => String(i + 1).padStart(2, "0");

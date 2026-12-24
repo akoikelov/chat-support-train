@@ -153,6 +153,16 @@ pre.tpl { background: #fff6f8; border-color: var(--line); border-radius: 16px; }
 .good-item { font: inherit; color: inherit; background: var(--card); border: 2px solid #fff; border-radius: 22px; padding: 14px 8px; cursor: pointer; box-shadow: var(--shadow); text-align: center; } .good-item span { display: block; font-size: 38px; line-height: 1.3; } .good-item b { display: block; font-size: 14.500px; line-height: 1.2; } .good-item small { display: inline-block; margin-top: 8px; font-weight: 800; font-size: 13px; color: #fff; background: var(--brand); border-radius: 99px; padding: 3px 11px; }
 .good-item.mine small { background: #ffe1ea; color: #8f2549; } .good-item.on { border-color: var(--pink); } .good-item:disabled { cursor: default; box-shadow: none; background: #fff6f8; } .good-item:disabled span { opacity: .5; } .good-item:disabled small { background: #f3dfe5; color: #7a5161; }
 
+/* grammar lesson steps */
+.gl-step h2 { display: flex; align-items: center; gap: 12px; margin: 0 0 14px; font-size: 21px; line-height: 1.25; } .gl-step h2 span { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--brand); color: #fff; font-size: 17px; }
+.gl-step { line-height: 1.6; } .gl-step ul { margin: 0 0 12px; padding-left: 22px; } .gl-step li { margin: 5px 0; } .gl-step i { color: var(--brand-dark); font-weight: 600; } .gl-table { overflow-x: auto; margin-bottom: 12px; }
+.gl-bricks { display: flex; gap: 10px; align-items: flex-start; margin: 14px 0; } .gl-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 5px; }
+.gl-brick { display: grid; justify-items: center; align-content: center; background: #f6eef1; border-radius: 14px; padding: 7px 13px; text-align: center; line-height: 1.3; } .gl-brick small { font-size: 12px; color: var(--ink); opacity: .8; }
+.gl-brick.who { background: #ffdbe6; } .gl-brick.help { background: #ffe9b8; } .gl-brick.act { background: #cdeedd; } .gl-brick.ask { background: #e4dcfb; }
+.gl-fix { background: #fff6f8; border-radius: 16px; padding: 11px 15px; margin: 12px 0; } .gl-fix small { display: block; margin-top: 4px; color: var(--muted); font-size: 14px; }
+.gl-tip { display: flex; gap: 10px; margin: 14px 0; } .gl-tip > span { font-size: 22px; line-height: 1.2; } .gl-ask { border-top: 2px dashed var(--line); margin-top: 18px; padding-top: 4px; } .gl-ask .ex-q { font-weight: 700; } .gl-why { margin-top: 12px; }
+.gl-sheet summary { cursor: pointer; font-weight: 700; color: var(--brand-dark); } .gl-sheet[open] summary { margin-bottom: 14px; }
+
 /* overlays */
 .bubble { position: fixed; z-index: 60; right: 24px; bottom: 24px; display: flex; align-items: center; gap: 10px; max-width: min(400px, calc(100vw - 24px)); font: inherit; text-align: left; color: inherit; background: #fffbfc; border: 2px solid #ffd3df; border-radius: 28px; padding: 8px 18px 8px 8px; cursor: pointer; box-shadow: 0 12px 34px rgba(143, 37, 73, .22); animation: rise .35s cubic-bezier(.2, 1.3, .5, 1); }
 .bubble .catgirl { width: 76px; flex-shrink: 0; } .bubble b { display: block; font-size: 24px; line-height: 1; } .bubble small { display: block; color: var(--muted); font-size: 14px; font-weight: 600; margin-top: 3px; } .bubble em { font-style: normal; font-weight: 800; color: var(--brand-dark); white-space: nowrap; }
