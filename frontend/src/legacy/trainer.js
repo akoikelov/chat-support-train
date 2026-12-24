@@ -9,7 +9,7 @@ export function createTrainer({ store, track, wordArt, checkTranslation, model, 
 const T = (name, props) => { try { track(name, props || {}); } catch (e) { /* ignore */ } };
 
 // ---------- Хранилище ----------
-const DEF = { known: {}, again: {}, vocabQuiz: {}, sentences: {}, sentRound: {}, grammar: {}, phrasePractice: {}, interview: {}, roleplay: {}, helpdesk: {}, desk: {}, shift: {}, shiftLog: [], typing: [], exams: [], plan: {}, startDate: null, rate: 0.85 };
+const DEF = { known: {}, again: {}, vocabQuiz: {}, sentences: {}, sentRound: {}, grammar: {}, phrasePractice: {}, phraseChats: {}, interview: {}, roleplay: {}, helpdesk: {}, desk: {}, shift: {}, shiftLog: [], typing: [], exams: [], plan: {}, startDate: null, rate: 0.85 };
 let S = store.data;
 function ensure() { S = store.data; for (const k in DEF) if (S[k] === undefined) S[k] = JSON.parse(JSON.stringify(DEF[k])); }
 function save() { store.save(); }
@@ -313,12 +313,95 @@ window.pick = (el, i, j) => { el.parentNode.querySelectorAll(".opt").forEach(o =
 // ================= ФРАЗЫ =================
 function phrases(p) {
   if (p[0] === "practice") return phrasePractice(p[1]);
+  if (p[0] === "chat") return miniChat(p[1]);
   $app.innerHTML = `<h1>💬 Фразы для чата</h1><p class="sub">Готовые фразы для каждого этапа разговора с клиентом. Учите их наизусть — это 80% вашей работы.</p>
   <div class="info">Порядок хорошего чата: <b>Приветствие → Уточнение → Эмпатия → (Ожидание) → Решение → Завершение</b>.</div>
   <div class="row" style="margin:12px 0"><a class="btn primary" href="#/phrases/practice/all">✍️ Тренировка: перевести с русского</a></div>
   ${PHRASES.map(s => `<h2>${s.title}</h2><div class="tip">💡 ${esc(s.tip)}</div><div class="card">${s.items.map(it => `<div class="list-item">${spk(it[0])}<div><div class="en">${esc(it[0])}</div><div class="ru">${esc(it[1])}</div></div></div>`).join("")}
-  <div class="row" style="margin-top:8px"><a class="btn small" href="#/phrases/practice/${s.id}">✍️ Тренировать этот раздел</a></div></div>`).join("")}`;
+  <div class="row" style="margin-top:8px"><a class="btn small" href="#/phrases/practice/${s.id}">✍️ Тренировать этот раздел</a></div></div>${chatLinks(s)}`).join("")}`;
 }
+// ---------- Мини-чаты к главам: ответить клиенту фразой из этой или прошлых глав ----------
+const CHAT_PASS = 70;
+function chatLinks(s) {
+  if (!s.chats || !s.chats.length) return "";
+  return `<div class="card mini"><h3>Мини-чаты</h3><p class="ru">Ответьте клиенту фразами из ${PHRASES[0] === s ? "этой главы" : "этой и прошлых глав"}.</p>${s.chats.map(c => { const v = S.phraseChats[c.id];
+    return `<a href="#/phrases/chat/${c.id}"><span class="mini-a">${c.avatar}</span><span class="mini-t"><b>${esc(c.title)}</b><small>${esc(c.customer)} · ${v === undefined ? "не пройден" : `лучший результат ${v}%`}</small></span><span class="mini-s">${v >= CHAT_PASS ? "✓" : "→"}</span></a>`; }).join("")}</div>`;
+}
+let mc = null;
+const findChat = id => { for (const s of PHRASES) { const c = (s.chats || []).find(x => x.id === id); if (c) return { s, c }; } return null; };
+const phraseOf = a => model(a.en);
+/** Засчитываем, если фраза есть в ответе целиком: можно добавить имя клиента или ещё предложение. */
+function checkPhrase(text, answers, customer) {
+  const t = text.replace(new RegExp(`[, ]*\\b${customer}\\b`, "gi"), "").replace(/\bmy name(?: is|['’]s) \p{L}+/giu, "My name is Aikol");
+  const bits = t.match(/[^.!?,;:\n]+[.!?,;:\n]*/g) || [t], runs = [t];
+  for (let i = 0; i < bits.length; i++) for (let j = bits.length; j > i; j--) runs.push(bits.slice(i, j).join("").trim());
+  const wrong = c => c.parts.filter(x => x.t !== "ok").length / Math.max(1, c.parts.length);
+  let best = null;
+  for (const a of answers) for (const r of new Set(runs)) {
+    const c = checkTranslation(r, a.en);
+    if (!best || c.ok && !best.ok || c.ok === best.ok && wrong(c) < wrong(best)) best = c;
+  }
+  return best;
+}
+function miniChat(id) {
+  const f = findChat(id); if (!f) return phrases([]);
+  const { s, c } = f, L = c.lines, total = L.filter(x => x.goal).length;
+  if (!mc || mc.id !== id) mc = { id, i: 0, res: [], fb: null };
+  while (mc.i < L.length && !L[mc.i].goal) mc.i++;
+  const done = mc.i >= L.length, now = L[mc.i];
+  const said = (who, name, text, ru) => `<div class="msg ${who}"><div class="who">${esc(name)}</div>${esc(text)}${ru ? `<details><summary>Перевод</summary>${esc(ru)}</details>` : ""}</div>`;
+  let n = 0;
+  const log = L.slice(0, mc.i).map(x => { if (x.customer) return said("cust", `${c.avatar} ${c.customer}`, x.customer, x.ru);
+    if (x.agent) return said("agent", "Вы", x.agent, x.ru);
+    const r = mc.res[n++]; return said("agent", r.ok ? "Вы ✓" : "Вы · исправлено", r.ok ? r.text : r.right); }).join("");
+  let bottom;
+  if (done) {
+    const ok = mc.res.filter(r => r.ok).length, score = pct(ok, total), all = PHRASES.flatMap(x => x.chats || []), next = all[all.findIndex(x => x.id === id) + 1], wrong = mc.res.filter(r => !r.ok);
+    if (!mc.saved) {
+      mc.saved = true; S.phraseChats[id] = Math.max(S.phraseChats[id] || 0, score);
+      if (s.chats.every(x => S.phraseChats[x.id] >= CHAT_PASS)) tickTask("Фразы: " + s.title);
+      save(); T("phrases.chat", { id, score });
+    }
+    bottom = `<div class="card center"><div class="score-big" style="color:var(--${score >= CHAT_PASS ? "ok" : "brand"})">${ok}<span style="font-size:24px;color:var(--muted)"> из ${total}</span></div><p>${ok === total ? "Все фразы на месте!" : score >= CHAT_PASS ? "Чат пройден. Повторите фразы ниже." : "Повторите фразы ниже и пройдите чат ещё раз."}</p>
+      <div class="row" style="justify-content:center"><button class="btn ${score >= CHAT_PASS ? "" : "primary"}" onclick="mcRestart()">Пройти ещё раз</button>${next ? `<a class="btn ${score >= CHAT_PASS ? "primary" : ""}" href="#/phrases/chat/${next.id}">Следующий чат</a>` : ""}</div></div>
+      ${wrong.length ? `<h2>Повторите</h2><div class="card">${wrong.map(r => `<div class="list-item">${spk(r.right)}<div><div class="en">${esc(r.right)}</div><div class="ru">${esc(r.goal)}</div></div></div>`).join("")}</div>` : ""}`;
+  } else if (mc.fb) {
+    const { r, text, other } = mc.fb, ok = mc.res[mc.res.length - 1].ok;
+    bottom = `<div class="msg agent"><div class="who">Вы</div>${esc(text)}</div></div><div class="card mini-fb">${other ? `<div class="badbox"><b>Фраза верная, но сюда не подходит</b><div class="ru">Задача: ${esc(now.goal)}</div></div>
+      <div class="row s-best">${spk(phraseOf(now.answers[0]))}<div><div class="ru">Подходящая фраза</div><b>${esc(phraseOf(now.answers[0]))}</b></div></div><div class="row"><button class="btn primary" style="flex:1" id="snext" onclick="mcNext()">Дальше</button></div>`
+      : sentFeedback({ r, text, forced: ok && !r.ok }).replace("sentNext()", "mcNext()").replace("sentForce()", "mcForce()")}</div>`;
+  } else {
+    bottom = `<div class="composer"><div class="tip"><b>Задача:</b> ${esc(now.goal)}</div><label class="hidden" for="mca">Ваш ответ клиенту</label>
+      <textarea id="mca" rows="2" lang="en" autocapitalize="sentences" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Ответьте клиенту по-английски"></textarea>
+      <div class="row" style="margin-top:8px"><button class="btn primary" style="flex:1" onclick="mcSend()">Отправить</button><button class="btn" onclick="mcHint()">Подсказка</button></div><div id="mchint"></div></div>`;
+  }
+  $app.innerHTML = `<a class="back" href="#/phrases">← Фразы</a><h1>${esc(c.title)}</h1><p class="sub">${esc(s.title)} · ${done ? "готово" : `ответ ${mc.fb ? mc.res.length : mc.res.length + 1} из ${total}`}</p><div class="info">${esc(c.situation)}</div>
+  <div class="chat mini-chat" id="chat">${log}${mc.fb ? "" : "</div>"}${bottom}`;
+  const ta = document.getElementById("mca");
+  if (ta) { ta.focus({ preventScroll: true }); ta.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); mcSend(); } }); }
+  const nb = document.getElementById("snext"); if (nb) nb.focus({ preventScroll: true });
+  // Роутер возвращает страницу наверх, поэтому к ответу прокручиваем после него.
+  if (mc.res.length) setTimeout(() => { const el = $app.querySelector(".mini-fb") || document.getElementById("mca") || $app.querySelector(".score-big"); if (el) el.scrollIntoView({ block: "center" }); }, 50);
+}
+window.mcSend = () => {
+  const { c } = findChat(mc.id), now = c.lines[mc.i], text = document.getElementById("mca").value.trim();
+  if (!text) return mcHint();
+  const r = checkPhrase(text, now.answers, c.customer);
+  const other = !r.ok && PHRASES.some(s => s.items.some(it => checkTranslation(text, it[0].replace(/[()[\]|]/g, "")).ok));
+  mc.res.push({ ok: r.ok, text, right: other ? phraseOf(now.answers[0]) : r.best, goal: now.goal }); mc.fb = { r, text, other };
+  T("pet.answer", { ok: r.ok }); router();
+};
+/** Три фразы на выбор: подходящая и две лишние. */
+window.mcHint = () => {
+  const box = document.getElementById("mchint"); if (box.innerHTML) return;
+  const { s, c } = findChat(mc.id), now = c.lines[mc.i], fit = now.answers.map(a => a.phrase);
+  const more = shuffle(PHRASES.slice(0, PHRASES.indexOf(s) + 1).flatMap(x => x.items).map(i => i[0]).filter(x => !fit.includes(x))).slice(0, 2);
+  box.innerHTML = `<div class="card" style="margin-top:8px"><b>Подходит одна из этих фраз:</b><ul>${shuffle([phraseOf(now.answers[0]), ...more]).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+  document.getElementById("mca").focus({ preventScroll: true }); box.scrollIntoView({ block: "center" });
+};
+window.mcForce = () => { const r = mc.res[mc.res.length - 1]; r.ok = true; T("phrases.forced", { id: mc.id, text: r.text }); router(); };
+window.mcNext = () => { mc.fb = null; mc.i++; router(); };
+window.mcRestart = () => { mc = null; router(); window.scrollTo(0, 0); };
 let pp = null;
 function phrasePractice(sec) {
   const gch = sec && sec.startsWith("g:") ? (GRAMMAR.find(g => g.id === sec.slice(2)) || {}).chunks : null;

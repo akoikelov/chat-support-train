@@ -4634,6 +4634,133 @@
       "How are you today?",
       "Как у вас дела?"
      ]
+    ],
+    "chats": [
+     {
+      "id": "greet-1",
+      "title": "Первое сообщение",
+      "customer": "Emma",
+      "avatar": "👩",
+      "situation": "Клиентка только что открыла чат. Начните разговор.",
+      "lines": [
+       {
+        "customer": "Hello! Is this customer support?",
+        "ru": "Здравствуйте! Это поддержка?"
+       },
+       {
+        "goal": "Полное приветствие: поздоровайтесь, поблагодарите за обращение, назовите своё имя, спросите, чем помочь.",
+        "answers": [
+         {
+          "phrase": "Hi! Thank you for contacting us. My name is Aikol. How can I help you today?",
+          "ru": "Здравствуйте! Спасибо, что обратились к нам. Меня зовут Анна. Чем могу помочь?",
+          "en": "(Hi|Hello)! (Thank you|Thanks) for (contacting us|reaching out). My name is Aikol. How (can|may) I help you [today]?"
+         }
+        ]
+       },
+       {
+        "customer": "Hi! I have a question about my order.",
+        "ru": "Здравствуйте! У меня вопрос о заказе."
+       },
+       {
+        "goal": "Скажите, что рады помочь.",
+        "answers": [
+         {
+          "phrase": "Hello, John! I'm happy to help you.",
+          "ru": "Здравствуйте, Джон! Я рада вам помочь.",
+          "en": "(Hello|Hi)! I'm (happy|glad) to help [you]. | I'm (happy|glad) to help [you]. | I (would|will) be (happy|glad) to help [you]."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "greet-2",
+      "title": "Утро в чате",
+      "customer": "Tom",
+      "avatar": "👨",
+      "situation": "9 утра, ваша смена началась. Клиент пишет первым.",
+      "lines": [
+       {
+        "customer": "Good morning!",
+        "ru": "Доброе утро!"
+       },
+       {
+        "goal": "Пожелайте доброго утра и пригласите в чат поддержки: «добро пожаловать».",
+        "answers": [
+         {
+          "phrase": "Good morning! Welcome to our support chat.",
+          "ru": "Доброе утро! Добро пожаловать в чат поддержки.",
+          "en": "(Good morning|Hello|Hi)! Welcome to our [support] chat. | Good morning! Welcome to [the] support chat."
+         }
+        ]
+       },
+       {
+        "customer": "Thank you!",
+        "ru": "Спасибо!"
+       },
+       {
+        "goal": "Вежливо спросите, как у клиента дела.",
+        "answers": [
+         {
+          "phrase": "How are you today?",
+          "ru": "Как у вас дела?",
+          "en": "How are you [today]? | How are you doing [today]?"
+         }
+        ]
+       },
+       {
+        "customer": "I'm fine, thanks. I need some help with my account.",
+        "ru": "Хорошо, спасибо. Мне нужна помощь с аккаунтом."
+       },
+       {
+        "goal": "Скажите, что рады помочь.",
+        "answers": [
+         {
+          "phrase": "Hello, John! I'm happy to help you.",
+          "ru": "Здравствуйте, Джон! Я рада вам помочь.",
+          "en": "(Hello|Hi)! I'm (happy|glad) to help [you]. | I'm (happy|glad) to help [you]. | I (would|will) be (happy|glad) to help [you]."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "greet-3",
+      "title": "Письмо с сайта",
+      "customer": "Olivia",
+      "avatar": "👱‍♀️",
+      "situation": "Клиентка нашла вас через форму на сайте.",
+      "lines": [
+       {
+        "customer": "Hi, I found this chat on your website.",
+        "ru": "Здравствуйте, я нашла этот чат на вашем сайте."
+       },
+       {
+        "goal": "Поблагодарите за то, что она написала.",
+        "answers": [
+         {
+          "phrase": "Thank you for reaching out!",
+          "ru": "Спасибо, что написали нам!",
+          "en": "(Thank you|Thanks) for (reaching out|contacting us|writing to us|contacting support)!"
+         }
+        ]
+       },
+       {
+        "customer": "No problem! Can you help me with a refund?",
+        "ru": "Не за что! Можете помочь с возвратом?"
+       },
+       {
+        "goal": "Скажите, что рады помочь.",
+        "answers": [
+         {
+          "phrase": "Hello, John! I'm happy to help you.",
+          "ru": "Здравствуйте, Джон! Я рада вам помочь.",
+          "en": "(Hello|Hi)! I'm (happy|glad) to help [you]. | I'm (happy|glad) to help [you]. | I (would|will) be (happy|glad) to help [you]."
+         }
+        ]
+       }
+      ]
+     }
     ]
    }
   },
@@ -4678,6 +4805,175 @@
       "Sorry, I didn't understand. Could you explain it again, please?",
       "Извините, я не поняла. Не могли бы вы объяснить ещё раз?"
      ]
+    ],
+    "chats": [
+     {
+      "id": "ask-1",
+      "title": "Где заказ?",
+      "customer": "Jack",
+      "avatar": "🧔",
+      "situation": "Клиент спрашивает про заказ, но не пишет никаких данных.",
+      "lines": [
+       {
+        "customer": "Hello, I have a problem with my order.",
+        "ru": "Здравствуйте, у меня проблема с заказом."
+       },
+       {
+        "goal": "Поздоровайтесь и скажите, что рады помочь.",
+        "answers": [
+         {
+          "phrase": "Hello, John! I'm happy to help you.",
+          "ru": "Здравствуйте, Джон! Я рада вам помочь.",
+          "en": "(Hello|Hi)! I'm (happy|glad) to help [you]. | I'm (happy|glad) to help [you]. | I (would|will) be (happy|glad) to help [you]."
+         }
+        ]
+       },
+       {
+        "customer": "Great. So, where is it?",
+        "ru": "Отлично. Так где он?"
+       },
+       {
+        "goal": "Чтобы найти заказ, попросите его номер.",
+        "answers": [
+         {
+          "phrase": "Could you please send me your order number?",
+          "ru": "Не могли бы вы прислать номер заказа?",
+          "en": "(Could|Can|Would) you please (send|give|tell) me your order number? | (May|Can|Could) I have your order number? | What is your order number?"
+         }
+        ]
+       },
+       {
+        "customer": "It's 7310.",
+        "ru": "7310."
+       },
+       {
+        "goal": "Для проверки попросите ещё и адрес электронной почты.",
+        "answers": [
+         {
+          "phrase": "May I have your email address, please?",
+          "ru": "Можно ваш адрес электронной почты?",
+          "en": "(May|Can|Could) I have your email [address], please? | (Could|Can) you (send|give|tell) me your email [address]? | What is your email [address]?"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "ask-2",
+      "title": "Сайт не работает",
+      "customer": "Mia",
+      "avatar": "👩‍🦰",
+      "situation": "Клиентка пишет очень коротко. Соберите информацию о проблеме.",
+      "lines": [
+       {
+        "customer": "Your website is broken!",
+        "ru": "Ваш сайт сломан!"
+       },
+       {
+        "goal": "Попросите рассказать о проблеме подробнее.",
+        "answers": [
+         {
+          "phrase": "Could you tell me more about the problem?",
+          "ru": "Не могли бы вы рассказать о проблеме подробнее?",
+          "en": "(Could|Can) you tell me more about (the|this|your) (problem|issue)? | (Could|Can) you tell me more?"
+         }
+        ]
+       },
+       {
+        "customer": "I can't open the payment page.",
+        "ru": "Я не могу открыть страницу оплаты."
+       },
+       {
+        "goal": "Узнайте, когда это началось.",
+        "answers": [
+         {
+          "phrase": "When did this problem start?",
+          "ru": "Когда началась эта проблема?",
+          "en": "When did (this|the|your) (problem|issue) (start|begin)? | When did (it|this) (start|begin)?"
+         }
+        ]
+       },
+       {
+        "customer": "Yesterday evening.",
+        "ru": "Вчера вечером."
+       },
+       {
+        "goal": "Спросите, с какого устройства и в каком браузере она работает.",
+        "answers": [
+         {
+          "phrase": "What device and browser are you using?",
+          "ru": "Каким устройством и браузером вы пользуетесь?",
+          "en": "(What|Which) device and browser (are you using|do you use)?"
+         }
+        ]
+       },
+       {
+        "customer": "iPhone and Safari. I see a strange error.",
+        "ru": "iPhone и Safari. Я вижу странную ошибку."
+       },
+       {
+        "goal": "Попросите прислать снимок экрана.",
+        "answers": [
+         {
+          "phrase": "Could you send me a screenshot, please?",
+          "ru": "Не могли бы вы прислать скриншот?",
+          "en": "(Could|Can) you send (me|us) a screenshot, please? | (Could|Can) you send a screenshot?"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "ask-3",
+      "title": "Непонятное сообщение",
+      "customer": "Leo",
+      "avatar": "👦",
+      "situation": "Клиент торопится и пишет с ошибками.",
+      "lines": [
+       {
+        "customer": "Hi! order stop no want",
+        "ru": "Привет! заказ стоп не хочу"
+       },
+       {
+        "goal": "Извинитесь, скажите, что не поняли, и попросите объяснить ещё раз.",
+        "answers": [
+         {
+          "phrase": "Sorry, I didn't understand. Could you explain it again, please?",
+          "ru": "Извините, я не поняла. Не могли бы вы объяснить ещё раз?",
+          "en": "(Sorry|I'm sorry), I (didn't|don't) understand. (Could|Can) you explain (it|that|this) again, please? | (Sorry|I'm sorry), I (didn't|don't) understand. (Could|Can) you explain [it|that|this]?"
+         }
+        ]
+       },
+       {
+        "customer": "Sorry! I don't want my order. Please stop it.",
+        "ru": "Извините! Мне не нужен мой заказ. Остановите его."
+       },
+       {
+        "goal": "Уточните, правильно ли вы поняли: он хочет отменить заказ.",
+        "answers": [
+         {
+          "phrase": "Just to confirm, you want to cancel your order, right?",
+          "ru": "Просто уточню: вы хотите отменить заказ, верно?",
+          "en": "Just to confirm, you want to cancel your order, (right|correct)?"
+         }
+        ]
+       },
+       {
+        "customer": "Yes, that's right.",
+        "ru": "Да, верно."
+       },
+       {
+        "goal": "Попросите номер заказа.",
+        "answers": [
+         {
+          "phrase": "Could you please send me your order number?",
+          "ru": "Не могли бы вы прислать номер заказа?",
+          "en": "(Could|Can|Would) you please (send|give|tell) me your order number? | (May|Can|Could) I have your order number? | What is your order number?"
+         }
+        ]
+       }
+      ]
+     }
     ]
    }
   },
@@ -4718,6 +5014,201 @@
       "Thank you for letting us know.",
       "Спасибо, что сообщили нам."
      ]
+    ],
+    "chats": [
+     {
+      "id": "empathy-1",
+      "title": "Разбитая чашка",
+      "customer": "Grace",
+      "avatar": "👵",
+      "situation": "Клиентка получила сломанный товар. Она расстроена.",
+      "lines": [
+       {
+        "customer": "Hi. I got my cup today and it's broken.",
+        "ru": "Здравствуйте. Сегодня мне пришла чашка, и она разбита."
+       },
+       {
+        "goal": "Посочувствуйте: вам жаль это слышать.",
+        "answers": [
+         {
+          "phrase": "I'm sorry to hear that.",
+          "ru": "Мне жаль это слышать.",
+          "en": "I'm sorry to hear (that|this|about that|about this). | I'm (so|very|really) sorry to hear (that|this|about that)."
+         },
+         {
+          "phrase": "I understand how frustrating this is.",
+          "ru": "Я понимаю, как это неприятно.",
+          "en": "I understand how frustrating (this|it|that) is. | I [completely|really] understand how (frustrating|upsetting|annoying) (this|it|that) is."
+         }
+        ]
+       },
+       {
+        "customer": "It was a gift for my sister. The party is tomorrow!",
+        "ru": "Это был подарок для сестры. Праздник завтра!"
+       },
+       {
+        "goal": "Успокойте её: не нужно волноваться, вы поможете.",
+        "answers": [
+         {
+          "phrase": "Don't worry, I will help you with this.",
+          "ru": "Не волнуйтесь, я помогу вам с этим.",
+          "en": "Don't worry, I (will|can) help you with (this|that|it). | Don't worry, I (will|can) help [you]."
+         }
+        ]
+       },
+       {
+        "customer": "Thank you. What do you need from me?",
+        "ru": "Спасибо. Что вам нужно от меня?"
+       },
+       {
+        "goal": "Попросите номер заказа.",
+        "answers": [
+         {
+          "phrase": "Could you please send me your order number?",
+          "ru": "Не могли бы вы прислать номер заказа?",
+          "en": "(Could|Can|Would) you please (send|give|tell) me your order number? | (May|Can|Could) I have your order number? | What is your order number?"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "empathy-2",
+      "title": "Приложение вылетает",
+      "customer": "Ryan",
+      "avatar": "👨‍🦱",
+      "situation": "Приложение закрывается у клиента уже третий раз.",
+      "lines": [
+       {
+        "customer": "Your app closes again and again! It's the third time today!",
+        "ru": "Ваше приложение снова и снова закрывается! Сегодня уже третий раз!"
+       },
+       {
+        "goal": "Покажите, что понимаете, как это неприятно.",
+        "answers": [
+         {
+          "phrase": "I understand how frustrating this is.",
+          "ru": "Я понимаю, как это неприятно.",
+          "en": "I understand how frustrating (this|it|that) is. | I [completely|really] understand how (frustrating|upsetting|annoying) (this|it|that) is."
+         },
+         {
+          "phrase": "I'm sorry to hear that.",
+          "ru": "Мне жаль это слышать.",
+          "en": "I'm sorry to hear (that|this|about that|about this). | I'm (so|very|really) sorry to hear (that|this|about that)."
+         }
+        ]
+       },
+       {
+        "customer": "So fix it, please.",
+        "ru": "Так почините, пожалуйста."
+       },
+       {
+        "goal": "Извинитесь за неудобства.",
+        "answers": [
+         {
+          "phrase": "I apologize for the inconvenience.",
+          "ru": "Приношу извинения за неудобства.",
+          "en": "(I|We) apologize for the inconvenience. | (I|We) apologize for (this|any) inconvenience. | (Sorry|I'm sorry|We are sorry) for the inconvenience."
+         }
+        ]
+       },
+       {
+        "customer": "OK. I just want to work.",
+        "ru": "Ладно. Я просто хочу работать."
+       },
+       {
+        "goal": "Спросите, каким устройством и браузером он пользуется.",
+        "answers": [
+         {
+          "phrase": "What device and browser are you using?",
+          "ru": "Каким устройством и браузером вы пользуетесь?",
+          "en": "(What|Which) device and browser (are you using|do you use)?"
+         }
+        ]
+       },
+       {
+        "customer": "A Windows laptop and Chrome. I also found a mistake on your home page.",
+        "ru": "Ноутбук на Windows и Chrome. Ещё я нашёл ошибку на вашей главной странице."
+       },
+       {
+        "goal": "Поблагодарите за то, что он сообщил.",
+        "answers": [
+         {
+          "phrase": "Thank you for letting us know.",
+          "ru": "Спасибо, что сообщили нам.",
+          "en": "(Thank you|Thanks) for (letting us know|letting me know|telling us|telling me|reporting this)."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "empathy-3",
+      "title": "Мои данные в безопасности?",
+      "customer": "Sofia",
+      "avatar": "👩‍💼",
+      "situation": "Клиентка беспокоится о своей карте.",
+      "lines": [
+       {
+        "customer": "I got a strange email from your company. Is my card safe?",
+        "ru": "Я получила странное письмо от вашей компании. Моя карта в безопасности?"
+       },
+       {
+        "goal": "Скажите, что полностью понимаете её беспокойство.",
+        "answers": [
+         {
+          "phrase": "I completely understand your concern.",
+          "ru": "Я полностью понимаю ваше беспокойство.",
+          "en": "I completely understand your (concern|concerns). | I [fully|totally] understand your (concern|concerns)."
+         }
+        ]
+       },
+       {
+        "customer": "So what should I do?",
+        "ru": "Так что мне делать?"
+       },
+       {
+        "goal": "Попросите прислать скриншот письма.",
+        "answers": [
+         {
+          "phrase": "Could you send me a screenshot, please?",
+          "ru": "",
+          "en": "Could you send me a screenshot, please? | (Could|Can) you send (me|us) a screenshot [of (the|this|that) email]?"
+         }
+        ]
+       },
+       {
+        "customer": "OK, I need a few minutes to make it. Sorry!",
+        "ru": "Хорошо, мне нужно несколько минут, чтобы его сделать. Извините!"
+       },
+       {
+        "agent": "No problem, take your time.",
+        "ru": "Ничего страшного, не торопитесь."
+       },
+       {
+        "customer": "Here it is. Sorry again, I was very slow. And you waited so long!",
+        "ru": "Вот он. Ещё раз извините, я очень медленно. А вы так долго ждали!"
+       },
+       {
+        "agent": "It's really no problem. I need five more minutes to read it.",
+        "ru": "Правда ничего страшного. Мне нужно ещё пять минут, чтобы его прочитать."
+       },
+       {
+        "customer": "Of course, I can wait.",
+        "ru": "Конечно, я могу подождать."
+       },
+       {
+        "goal": "Поблагодарите её за терпение.",
+        "answers": [
+         {
+          "phrase": "Thank you for your patience.",
+          "ru": "Спасибо за ваше терпение.",
+          "en": "(Thank you|Thanks) for (your patience|being patient)."
+         }
+        ]
+       }
+      ]
+     }
     ]
    }
   },
@@ -4750,6 +5241,194 @@
       "I'm still checking. Thank you for your patience.",
       "Я ещё проверяю. Спасибо за терпение."
      ]
+    ],
+    "chats": [
+     {
+      "id": "hold-1",
+      "title": "Проверяю заказ",
+      "customer": "Noah",
+      "avatar": "👨",
+      "situation": "Чтобы ответить, вам нужно открыть систему.",
+      "lines": [
+       {
+        "customer": "Hi, is my order ready? The number is 2048.",
+        "ru": "Здравствуйте, мой заказ готов? Номер 2048."
+       },
+       {
+        "goal": "Скажите, что сейчас это проверите.",
+        "answers": [
+         {
+          "phrase": "Let me check that for you.",
+          "ru": "Давайте я это проверю.",
+          "en": "Let me check (that|this|it) for you. | (Let me|I will) check [that|this|it]. | I will check (that|this|it) for you."
+         }
+        ]
+       },
+       {
+        "customer": "OK. How long will it take?",
+        "ru": "Хорошо. Сколько это займёт?"
+       },
+       {
+        "goal": "Попросите подождать 2–3 минуты, пока вы проверяете.",
+        "answers": [
+         {
+          "phrase": "Could you please wait 2–3 minutes while I check?",
+          "ru": "Не могли бы вы подождать 2–3 минуты, пока я проверяю?",
+          "en": "(Could|Can) you please wait (2–3 minutes|a few minutes|a couple of minutes|a moment|a minute) while I check? | (Could|Can) you wait (2–3 minutes|a few minutes|a moment|a minute) while I check (it|this|that)? | (Could|Can) you wait (2–3 minutes|a few minutes|a moment|a minute)?"
+         }
+        ]
+       },
+       {
+        "customer": "Sure, I'm here.",
+        "ru": "Конечно, я здесь."
+       },
+       {
+        "agent": "Your order is ready. You can pick it up today.",
+        "ru": "Ваш заказ готов. Его можно забрать сегодня."
+       },
+       {
+        "customer": "Finally!",
+        "ru": "Наконец-то!"
+       },
+       {
+        "goal": "Поблагодарите за ожидание.",
+        "answers": [
+         {
+          "phrase": "Thank you for waiting.",
+          "ru": "Спасибо за ожидание.",
+          "en": "(Thank you|Thanks) for waiting."
+         },
+         {
+          "phrase": "Thank you for your patience.",
+          "ru": "Спасибо за ваше терпение.",
+          "en": "(Thank you|Thanks) for (your patience|being patient)."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "hold-2",
+      "title": "Долгая проверка",
+      "customer": "Chloe",
+      "avatar": "👩‍🦱",
+      "situation": "Проверка занимает больше времени, чем вы обещали.",
+      "lines": [
+       {
+        "customer": "I paid twice for one bag!",
+        "ru": "Я заплатила дважды за одну сумку!"
+       },
+       {
+        "goal": "Посочувствуйте клиентке.",
+        "answers": [
+         {
+          "phrase": "I'm sorry to hear that.",
+          "ru": "Мне жаль это слышать.",
+          "en": "I'm sorry to hear (that|this|about that|about this). | I'm (so|very|really) sorry to hear (that|this|about that)."
+         },
+         {
+          "phrase": "I understand how frustrating this is.",
+          "ru": "Я понимаю, как это неприятно.",
+          "en": "I understand how frustrating (this|it|that) is. | I [completely|really] understand how (frustrating|upsetting|annoying) (this|it|that) is."
+         }
+        ]
+       },
+       {
+        "customer": "Can you see my payments?",
+        "ru": "Вы видите мои платежи?"
+       },
+       {
+        "goal": "Коротко попросите подождать одну минуту.",
+        "answers": [
+         {
+          "phrase": "One moment, please.",
+          "ru": "Одну минуту, пожалуйста.",
+          "en": "One moment, please. | (One|Just a|Just one) (moment|minute|second)."
+         },
+         {
+          "phrase": "Could you please wait 2–3 minutes while I check?",
+          "ru": "Не могли бы вы подождать 2–3 минуты, пока я проверяю?",
+          "en": "(Could|Can) you please wait (2–3 minutes|a few minutes|a couple of minutes|a moment|a minute) while I check? | (Could|Can) you wait (2–3 minutes|a few minutes|a moment|a minute) while I check (it|this|that)? | (Could|Can) you wait (2–3 minutes|a few minutes|a moment|a minute)?"
+         }
+        ]
+       },
+       {
+        "customer": "Hello? Are you still there?",
+        "ru": "Алло? Вы ещё здесь?"
+       },
+       {
+        "goal": "Скажите, что ещё проверяете, и поблагодарите за терпение.",
+        "answers": [
+         {
+          "phrase": "I'm still checking. Thank you for your patience.",
+          "ru": "Я ещё проверяю. Спасибо за терпение.",
+          "en": "I'm still checking. (Thank you|Thanks) for (your patience|waiting). | I'm still checking (it|this|that). (Thank you|Thanks) for (your patience|waiting)."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "hold-3",
+      "title": "Вопрос по аккаунту",
+      "customer": "Lucas",
+      "avatar": "🧑",
+      "situation": "Клиент не может войти. Сначала нужно найти его аккаунт.",
+      "lines": [
+       {
+        "customer": "I can't log in to my account.",
+        "ru": "Я не могу войти в аккаунт."
+       },
+       {
+        "goal": "Успокойте клиента: вы поможете ему с этим.",
+        "answers": [
+         {
+          "phrase": "Don't worry, I will help you with this.",
+          "ru": "Не волнуйтесь, я помогу вам с этим.",
+          "en": "Don't worry, I (will|can) help you with (this|that|it). | Don't worry, I (will|can) help [you]."
+         }
+        ]
+       },
+       {
+        "customer": "Thank you! What do you need?",
+        "ru": "Спасибо! Что вам нужно?"
+       },
+       {
+        "goal": "Попросите адрес электронной почты.",
+        "answers": [
+         {
+          "phrase": "May I have your email address, please?",
+          "ru": "Можно ваш адрес электронной почты?",
+          "en": "(May|Can|Could) I have your email [address], please? | (Could|Can) you (send|give|tell) me your email [address]? | What is your email [address]?"
+         }
+        ]
+       },
+       {
+        "customer": "lucas@mail.com",
+        "ru": "lucas@mail.com"
+       },
+       {
+        "goal": "Скажите, что сейчас проверите.",
+        "answers": [
+         {
+          "phrase": "Let me check that for you.",
+          "ru": "Давайте я это проверю.",
+          "en": "Let me check (that|this|it) for you. | (Let me|I will) check [that|this|it]. | I will check (that|this|it) for you."
+         },
+         {
+          "phrase": "One moment, please.",
+          "ru": "Одну минуту, пожалуйста.",
+          "en": "One moment, please. | (One|Just a|Just one) (moment|minute|second)."
+         },
+         {
+          "phrase": "Could you please wait 2–3 minutes while I check?",
+          "ru": "Не могли бы вы подождать 2–3 минуты, пока я проверяю?",
+          "en": "(Could|Can) you please wait (2–3 minutes|a few minutes|a couple of minutes|a moment|a minute) while I check? | (Could|Can) you wait (2–3 minutes|a few minutes|a moment|a minute) while I check (it|this|that)? | (Could|Can) you wait (2–3 minutes|a few minutes|a moment|a minute)?"
+         }
+        ]
+       }
+      ]
+     }
     ]
    }
   },
@@ -4794,6 +5473,231 @@
       "Does that answer your question?",
       "Это отвечает на ваш вопрос?"
      ]
+    ],
+    "chats": [
+     {
+      "id": "solve-1",
+      "title": "Новый пароль",
+      "customer": "Ella",
+      "avatar": "👩",
+      "situation": "Вы видите аккаунт клиентки. Ей нужно сменить пароль в настройках.",
+      "lines": [
+       {
+        "customer": "I want to change my password, but I don't know how.",
+        "ru": "Я хочу сменить пароль, но не знаю как."
+       },
+       {
+        "goal": "Начните инструкцию: попросите выполнить эти шаги.",
+        "answers": [
+         {
+          "phrase": "Please follow these steps:",
+          "ru": "Пожалуйста, выполните следующие шаги:",
+          "en": "Please follow these steps: | Follow (the|these) (steps|instructions)."
+         }
+        ]
+       },
+       {
+        "customer": "OK, I'm ready.",
+        "ru": "Хорошо, я готова."
+       },
+       {
+        "goal": "Два шага: сначала зайти в Settings, потом нажать Password.",
+        "answers": [
+         {
+          "phrase": "First, go to Settings. Then, click Password.",
+          "ru": "Сначала зайдите в Настройки. Затем нажмите «Пароль».",
+          "en": "First, go to Settings. (Then|After that), click Password. | First, go to [the] settings. (Then|After that), click on Password."
+         }
+        ]
+       },
+       {
+        "customer": "I see it, but the page asks for a link from an email.",
+        "ru": "Вижу, но страница просит ссылку из письма."
+       },
+       {
+        "goal": "Скажите, что отправили ей письмо со ссылкой.",
+        "answers": [
+         {
+          "phrase": "I have sent you an email with a link.",
+          "ru": "Я отправила вам письмо со ссылкой.",
+          "en": "I (have sent|sent|have just sent|just sent) you an email with (a|the) link."
+         }
+        ]
+       },
+       {
+        "customer": "Got it! My new password is ready.",
+        "ru": "Получила! Новый пароль готов."
+       },
+       {
+        "goal": "Проверьте, что это ответ на её вопрос.",
+        "answers": [
+         {
+          "phrase": "Does that answer your question?",
+          "ru": "Это отвечает на ваш вопрос?",
+          "en": "Does (that|this|it) answer your question?"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "solve-2",
+      "title": "Страница не грузится",
+      "customer": "Ben",
+      "avatar": "👨‍🦰",
+      "situation": "Ошибка в старых данных браузера. Помогает очистка кэша.",
+      "lines": [
+       {
+        "customer": "The page doesn't load. It's so annoying!",
+        "ru": "Страница не загружается. Это так раздражает!"
+       },
+       {
+        "goal": "Извинитесь за неудобства.",
+        "answers": [
+         {
+          "phrase": "I apologize for the inconvenience.",
+          "ru": "Приношу извинения за неудобства.",
+          "en": "(I|We) apologize for the inconvenience. | (I|We) apologize for (this|any) inconvenience. | (Sorry|I'm sorry|We are sorry) for the inconvenience."
+         },
+         {
+          "phrase": "I understand how frustrating this is.",
+          "ru": "Я понимаю, как это неприятно.",
+          "en": "I understand how frustrating (this|it|that) is. | I [completely|really] understand how (frustrating|upsetting|annoying) (this|it|that) is."
+         },
+         {
+          "phrase": "I'm sorry to hear that.",
+          "ru": "Мне жаль это слышать.",
+          "en": "I'm sorry to hear (that|this|about that|about this). | I'm (so|very|really) sorry to hear (that|this|about that)."
+         }
+        ]
+       },
+       {
+        "customer": "How can I fix it?",
+        "ru": "Как это исправить?"
+       },
+       {
+        "goal": "Попросите очистить кэш и попробовать ещё раз.",
+        "answers": [
+         {
+          "phrase": "Please clear your cache and try again.",
+          "ru": "Пожалуйста, очистите кэш и попробуйте снова.",
+          "en": "Please clear your cache and try again. | Clear (your|the) [browser] cache and try [it] again."
+         }
+        ]
+       },
+       {
+        "customer": "Done.",
+        "ru": "Готово."
+       },
+       {
+        "goal": "Спросите, работает ли теперь.",
+        "answers": [
+         {
+          "phrase": "Is it working now?",
+          "ru": "Теперь работает?",
+          "en": "Is it working now? | Does it work now?"
+         }
+        ]
+       },
+       {
+        "customer": "Not yet... I still see an error.",
+        "ru": "Ещё нет... Я всё ещё вижу ошибку."
+       },
+       {
+        "agent": "I found the problem on our side. One moment, please.",
+        "ru": "Я нашла проблему на нашей стороне. Одну минуту, пожалуйста."
+       },
+       {
+        "customer": "OK, I'm waiting.",
+        "ru": "Хорошо, жду."
+       },
+       {
+        "goal": "Сообщите хорошие новости: вы исправили проблему.",
+        "answers": [
+         {
+          "phrase": "Good news! I have fixed the problem.",
+          "ru": "Хорошие новости! Я исправила проблему.",
+          "en": "Good news! I (have fixed|fixed|have solved|solved|have resolved) the (problem|issue). | Good news! The (problem|issue) (is|has been) (fixed|solved|resolved)."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "solve-3",
+      "title": "Когда придут деньги?",
+      "customer": "Zoe",
+      "avatar": "👱‍♀️",
+      "situation": "Возврат уже оформлен. Деньги идут 3–5 рабочих дней.",
+      "lines": [
+       {
+        "customer": "Hi! I returned my shoes last week. Where is my money?",
+        "ru": "Здравствуйте! Я вернула обувь на прошлой неделе. Где мои деньги?"
+       },
+       {
+        "goal": "Попросите номер заказа.",
+        "answers": [
+         {
+          "phrase": "Could you please send me your order number?",
+          "ru": "Не могли бы вы прислать номер заказа?",
+          "en": "(Could|Can|Would) you please (send|give|tell) me your order number? | (May|Can|Could) I have your order number? | What is your order number?"
+         }
+        ]
+       },
+       {
+        "customer": "9054.",
+        "ru": "9054."
+       },
+       {
+        "goal": "Скажите, что сейчас проверите.",
+        "answers": [
+         {
+          "phrase": "Let me check that for you.",
+          "ru": "Давайте я это проверю.",
+          "en": "Let me check (that|this|it) for you. | (Let me|I will) check [that|this|it]. | I will check (that|this|it) for you."
+         },
+         {
+          "phrase": "One moment, please.",
+          "ru": "Одну минуту, пожалуйста.",
+          "en": "One moment, please. | (One|Just a|Just one) (moment|minute|second)."
+         },
+         {
+          "phrase": "Could you please wait 2–3 minutes while I check?",
+          "ru": "Не могли бы вы подождать 2–3 минуты, пока я проверяю?",
+          "en": "(Could|Can) you please wait (2–3 minutes|a few minutes|a couple of minutes|a moment|a minute) while I check? | (Could|Can) you wait (2–3 minutes|a few minutes|a moment|a minute) while I check (it|this|that)? | (Could|Can) you wait (2–3 minutes|a few minutes|a moment|a minute)?"
+         }
+        ]
+       },
+       {
+        "customer": "Sure.",
+        "ru": "Конечно."
+       },
+       {
+        "goal": "Назовите срок: возврат придёт через 3–5 рабочих дней.",
+        "answers": [
+         {
+          "phrase": "Your refund will arrive in 3–5 business days.",
+          "ru": "Возврат придёт в течение 3–5 рабочих дней.",
+          "en": "(Your|The) (refund|money) will (arrive|come) (in|within) 3–5 (business|working) days. | You will (get|receive) (your|the) (refund|money) (in|within) 3–5 (business|working) days."
+         }
+        ]
+       },
+       {
+        "customer": "Oh, great.",
+        "ru": "О, отлично."
+       },
+       {
+        "goal": "Спросите, ответили ли вы на её вопрос.",
+        "answers": [
+         {
+          "phrase": "Does that answer your question?",
+          "ru": "Это отвечает на ваш вопрос?",
+          "en": "Does (that|this|it) answer your question?"
+         }
+        ]
+       }
+      ]
+     }
     ]
    }
   },
@@ -4826,6 +5730,184 @@
       "I understand this is not the answer you wanted.",
       "Я понимаю, что это не тот ответ, которого вы ждали."
      ]
+    ],
+    "chats": [
+     {
+      "id": "bad-1",
+      "title": "Нет в наличии",
+      "customer": "Ivy",
+      "avatar": "👩‍🦰",
+      "situation": "Синей куртки нет на складе. Вы можете дать скидку 10% на другую.",
+      "lines": [
+       {
+        "customer": "Hi! Do you have the blue jacket in size M?",
+        "ru": "Здравствуйте! У вас есть синяя куртка размера M?"
+       },
+       {
+        "goal": "Скажите, что сейчас проверите.",
+        "answers": [
+         {
+          "phrase": "Let me check that for you.",
+          "ru": "Давайте я это проверю.",
+          "en": "Let me check (that|this|it) for you. | (Let me|I will) check [that|this|it]. | I will check (that|this|it) for you."
+         },
+         {
+          "phrase": "One moment, please.",
+          "ru": "Одну минуту, пожалуйста.",
+          "en": "One moment, please. | (One|Just a|Just one) (moment|minute|second)."
+         },
+         {
+          "phrase": "Could you please wait 2–3 minutes while I check?",
+          "ru": "Не могли бы вы подождать 2–3 минуты, пока я проверяю?",
+          "en": "(Could|Can) you please wait (2–3 minutes|a few minutes|a couple of minutes|a moment|a minute) while I check? | (Could|Can) you wait (2–3 minutes|a few minutes|a moment|a minute) while I check (it|this|that)? | (Could|Can) you wait (2–3 minutes|a few minutes|a moment|a minute)?"
+         }
+        ]
+       },
+       {
+        "customer": "Thanks, I really want this one.",
+        "ru": "Спасибо, я очень хочу именно её."
+       },
+       {
+        "goal": "Сообщите плохую новость: к сожалению, этого товара нет в наличии.",
+        "answers": [
+         {
+          "phrase": "Unfortunately, this item is out of stock.",
+          "ru": "",
+          "en": "Unfortunately, this item is out of stock. | (Unfortunately|I'm sorry, but|I'm afraid) (this|the|that) [blue] (item|jacket) is (out of stock|not in stock|not available)."
+         }
+        ]
+       },
+       {
+        "customer": "Oh no... The red one is nice too, but it's expensive.",
+        "ru": "О нет... Красная тоже красивая, но дорогая."
+       },
+       {
+        "goal": "Предложите скидку 10%.",
+        "answers": [
+         {
+          "phrase": "However, I can offer you a 10% discount.",
+          "ru": "Однако я могу предложить вам скидку 10%.",
+          "en": "(However|But), (I|we) can (offer|give) you (a 10% discount|10% off). | (I|We) can (offer|give) you (a 10% discount|10% off)."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "bad-2",
+      "title": "Возврат через полгода",
+      "customer": "Max",
+      "avatar": "🧔",
+      "situation": "По правилам вернуть товар можно только 30 дней. Можно предложить ремонт.",
+      "lines": [
+       {
+        "customer": "I bought this phone 6 months ago. I want my money back.",
+        "ru": "Я купил этот телефон 6 месяцев назад. Я хочу вернуть деньги."
+       },
+       {
+        "goal": "Вежливо откажите: боитесь, что не можете этого сделать из-за правил.",
+        "answers": [
+         {
+          "phrase": "I'm afraid we can't do that because of our policy.",
+          "ru": "Боюсь, мы не можем этого сделать из-за наших правил.",
+          "en": "I'm afraid we can't do (that|this|it) because of our (policy|rules). | (Unfortunately|I'm sorry, but) we can't do (that|this|it) because of our (policy|rules)."
+         }
+        ]
+       },
+       {
+        "customer": "That's not fair!",
+        "ru": "Это нечестно!"
+       },
+       {
+        "goal": "Скажите: понимаете, что он хотел услышать другой ответ.",
+        "answers": [
+         {
+          "phrase": "I understand this is not the answer you wanted.",
+          "ru": "Я понимаю, что это не тот ответ, которого вы ждали.",
+          "en": "I (understand|know) this is not the answer you (wanted|want|expected|were hoping for)."
+         },
+         {
+          "phrase": "I understand how frustrating this is.",
+          "ru": "Я понимаю, как это неприятно.",
+          "en": "I understand how frustrating (this|it|that) is. | I [completely|really] understand how (frustrating|upsetting|annoying) (this|it|that) is."
+         }
+        ]
+       },
+       {
+        "customer": "So you can't help me at all?",
+        "ru": "То есть вы совсем не можете мне помочь?"
+       },
+       {
+        "goal": "Скажите, что вы можете сделать: починить телефон бесплатно (repair your phone for free).",
+        "answers": [
+         {
+          "phrase": "What I can do is...",
+          "ru": "",
+          "en": "What I can do is repair your phone for free. | What (I|we) can do is [to] (repair|fix) (your|the) phone (for free|free of charge). | [However,|But] (I|we) can (repair|fix) (your|the) phone (for free|free of charge)."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "bad-3",
+      "title": "Поздно отменять",
+      "customer": "Lily",
+      "avatar": "👧",
+      "situation": "Заказ уже отправлен, отменить его нельзя. Можно вернуть деньги, когда посылка придёт назад.",
+      "lines": [
+       {
+        "customer": "Please stop my order 3377.",
+        "ru": "Остановите, пожалуйста, мой заказ 3377."
+       },
+       {
+        "goal": "Уточните, что она хочет отменить заказ.",
+        "answers": [
+         {
+          "phrase": "Just to confirm, you want to cancel your order, right?",
+          "ru": "Просто уточню: вы хотите отменить заказ, верно?",
+          "en": "Just to confirm, you want to cancel your order, (right|correct)?"
+         }
+        ]
+       },
+       {
+        "customer": "Yes.",
+        "ru": "Да."
+       },
+       {
+        "agent": "Your order is already on its way.",
+        "ru": "Ваш заказ уже в пути."
+       },
+       {
+        "customer": "Can you still cancel it?",
+        "ru": "Вы всё ещё можете его отменить?"
+       },
+       {
+        "goal": "Откажите из-за правил компании.",
+        "answers": [
+         {
+          "phrase": "I'm afraid we can't do that because of our policy.",
+          "ru": "Боюсь, мы не можем этого сделать из-за наших правил.",
+          "en": "I'm afraid we can't do (that|this|it) because of our (policy|rules). | (Unfortunately|I'm sorry, but) we can't do (that|this|it) because of our (policy|rules)."
+         }
+        ]
+       },
+       {
+        "customer": "Hmm. What about my money?",
+        "ru": "Хм. А мои деньги?"
+       },
+       {
+        "goal": "Скажите, что вы можете сделать: дать ей возврат (give you a refund).",
+        "answers": [
+         {
+          "phrase": "What I can do is...",
+          "ru": "",
+          "en": "What I can do is give you a refund. | What (I|we) can do is [to] (give|offer|send) you a refund. | [However,|But] (I|we) can (give|offer) you a refund."
+         }
+        ]
+       }
+      ]
+     }
     ]
    }
   },
@@ -4858,6 +5940,190 @@
       "You will receive an email update.",
       "Вы получите письмо с новостями."
      ]
+    ],
+    "chats": [
+     {
+      "id": "escalate-1",
+      "title": "Сложная ошибка",
+      "customer": "Adam",
+      "avatar": "👨‍💻",
+      "situation": "Вы не можете исправить ошибку сами. Нужна техническая команда. Номер заявки 4521.",
+      "lines": [
+       {
+        "customer": "I cleared the cache, but the app still doesn't work.",
+        "ru": "Я очистил кэш, но приложение всё равно не работает."
+       },
+       {
+        "goal": "Скажите, что передадите запрос технической команде.",
+        "answers": [
+         {
+          "phrase": "I will forward your request to our technical team.",
+          "ru": "Я передам ваш запрос нашей технической команде.",
+          "en": "I will (forward|send|pass) your (request|question|problem|issue) to (our|the) (technical|tech) team. | I will (forward|send|pass) (it|this) to (our|the) (technical|tech) team. | I will pass (it|this|your request) on to (our|the) technical team."
+         }
+        ]
+       },
+       {
+        "customer": "OK. How can I check the status?",
+        "ru": "Хорошо. Как я могу проверить статус?"
+       },
+       {
+        "goal": "Скажите, что создали заявку, и назовите её номер: 4521.",
+        "answers": [
+         {
+          "phrase": "I have created a ticket for you. The ticket number is 4521.",
+          "ru": "Я создала для вас заявку. Номер заявки 4521.",
+          "en": "I (have created|created|have opened|opened) a ticket for you. (The ticket|Your ticket|The|Your) number is 4521."
+         }
+        ]
+       },
+       {
+        "customer": "And when will they answer?",
+        "ru": "А когда они ответят?"
+       },
+       {
+        "goal": "Команда свяжется с ним в течение 24 часов.",
+        "answers": [
+         {
+          "phrase": "Our team will contact you within 24 hours.",
+          "ru": "Наша команда свяжется с вами в течение 24 часов.",
+          "en": "(Our|The) team will (contact|email|write to|get back to) you (within|in) 24 hours. | (Our|The) technical team will (contact|email|write to|get back to) you (within|in) 24 hours."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "escalate-2",
+      "title": "Позовите начальника!",
+      "customer": "Victoria",
+      "avatar": "👩‍💼",
+      "situation": "Клиентка злится и хочет говорить с руководителем.",
+      "lines": [
+       {
+        "customer": "I wrote to you three times! Nobody helps me!",
+        "ru": "Я писала вам три раза! Никто мне не помогает!"
+       },
+       {
+        "goal": "Покажите, что понимаете, как это неприятно.",
+        "answers": [
+         {
+          "phrase": "I understand how frustrating this is.",
+          "ru": "Я понимаю, как это неприятно.",
+          "en": "I understand how frustrating (this|it|that) is. | I [completely|really] understand how (frustrating|upsetting|annoying) (this|it|that) is."
+         },
+         {
+          "phrase": "I'm sorry to hear that.",
+          "ru": "Мне жаль это слышать.",
+          "en": "I'm sorry to hear (that|this|about that|about this). | I'm (so|very|really) sorry to hear (that|this|about that)."
+         },
+         {
+          "phrase": "I apologize for the inconvenience.",
+          "ru": "Приношу извинения за неудобства.",
+          "en": "(I|We) apologize for the inconvenience. | (I|We) apologize for (this|any) inconvenience. | (Sorry|I'm sorry|We are sorry) for the inconvenience."
+         }
+        ]
+       },
+       {
+        "customer": "I want to talk to your manager. Now!",
+        "ru": "Я хочу поговорить с вашим менеджером. Сейчас же!"
+       },
+       {
+        "goal": "Предложите соединить её с вашим руководителем.",
+        "answers": [
+         {
+          "phrase": "Let me connect you with my supervisor.",
+          "ru": "Давайте я соединю вас с моим руководителем.",
+          "en": "(Let me|I will) (connect|transfer) you (with|to) my (supervisor|manager)."
+         }
+        ]
+       },
+       {
+        "customer": "Good. I'm waiting.",
+        "ru": "Хорошо. Я жду."
+       },
+       {
+        "goal": "Поблагодарите за терпение.",
+        "answers": [
+         {
+          "phrase": "Thank you for your patience.",
+          "ru": "Спасибо за ваше терпение.",
+          "en": "(Thank you|Thanks) for (your patience|being patient)."
+         },
+         {
+          "phrase": "Thank you for waiting.",
+          "ru": "Спасибо за ожидание.",
+          "en": "(Thank you|Thanks) for waiting."
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "escalate-3",
+      "title": "Новости по почте",
+      "customer": "Daniel",
+      "avatar": "👨‍🦱",
+      "situation": "Возврат проверяет другая команда. Клиент хочет знать, что будет дальше.",
+      "lines": [
+       {
+        "customer": "My refund didn't come. It's been two weeks!",
+        "ru": "Мой возврат не пришёл. Прошло две недели!"
+       },
+       {
+        "goal": "Извинитесь за неудобства.",
+        "answers": [
+         {
+          "phrase": "I apologize for the inconvenience.",
+          "ru": "Приношу извинения за неудобства.",
+          "en": "(I|We) apologize for the inconvenience. | (I|We) apologize for (this|any) inconvenience. | (Sorry|I'm sorry|We are sorry) for the inconvenience."
+         },
+         {
+          "phrase": "I'm sorry to hear that.",
+          "ru": "Мне жаль это слышать.",
+          "en": "I'm sorry to hear (that|this|about that|about this). | I'm (so|very|really) sorry to hear (that|this|about that)."
+         },
+         {
+          "phrase": "I understand how frustrating this is.",
+          "ru": "Я понимаю, как это неприятно.",
+          "en": "I understand how frustrating (this|it|that) is. | I [completely|really] understand how (frustrating|upsetting|annoying) (this|it|that) is."
+         }
+        ]
+       },
+       {
+        "customer": "Can you fix it today?",
+        "ru": "Вы можете решить это сегодня?"
+       },
+       {
+        "goal": "Скажите, что (к сожалению) не можете этого сделать из-за правил.",
+        "answers": [
+         {
+          "phrase": "I'm afraid we can't do that because of our policy.",
+          "ru": "Боюсь, мы не можем этого сделать из-за наших правил.",
+          "en": "I'm afraid we can't do (that|this|it) because of our (policy|rules). | (Unfortunately|I'm sorry, but) we can't do (that|this|it) because of our (policy|rules)."
+         }
+        ]
+       },
+       {
+        "agent": "Another team checks refunds. They need one day.",
+        "ru": "Возвраты проверяет другая команда. Им нужен один день."
+       },
+       {
+        "customer": "And how will I know the result?",
+        "ru": "А как я узнаю результат?"
+       },
+       {
+        "goal": "Он получит письмо с новостями.",
+        "answers": [
+         {
+          "phrase": "You will receive an email update.",
+          "ru": "Вы получите письмо с новостями.",
+          "en": "You will (receive|get) an email update. | You will (receive|get) an update (by|via) email. | You will (receive|get) an email [with an update]."
+         }
+        ]
+       }
+      ]
+     }
     ]
    }
   },
@@ -4894,6 +6160,175 @@
       "Since I haven't heard from you, I will close this chat now. Have a nice day!",
       "Поскольку вы не отвечаете, я сейчас закрою чат. Хорошего дня!"
      ]
+    ],
+    "chats": [
+     {
+      "id": "close-1",
+      "title": "Всё решено",
+      "customer": "Hannah",
+      "avatar": "👩‍🦱",
+      "situation": "Проблема решена. Красиво завершите чат.",
+      "lines": [
+       {
+        "customer": "It works now! Thank you so much!",
+        "ru": "Теперь работает! Большое спасибо!"
+       },
+       {
+        "goal": "Узнайте, нужна ли помощь с чем-то ещё.",
+        "answers": [
+         {
+          "phrase": "Is there anything else I can help you with?",
+          "ru": "Могу ли я помочь вам чем-то ещё?",
+          "en": "Is there anything else I can (help you with|help with|do for you)? | Is there anything else? | (Can|May) I help you with anything else?"
+         }
+        ]
+       },
+       {
+        "customer": "No, that's all. You were very helpful.",
+        "ru": "Нет, это всё. Вы очень помогли."
+       },
+       {
+        "goal": "Скажите, что было приятно ей помочь.",
+        "answers": [
+         {
+          "phrase": "It was a pleasure helping you.",
+          "ru": "Было приятно вам помочь.",
+          "en": "It was a pleasure (helping|to help) you. | It was my pleasure [to help you]."
+         }
+        ]
+       },
+       {
+        "customer": "Bye!",
+        "ru": "Пока!"
+       },
+       {
+        "goal": "Пожелайте хорошего дня.",
+        "answers": [
+         {
+          "phrase": "Have a great day!",
+          "ru": "Хорошего дня!",
+          "en": "Have a (great|good|nice|wonderful|lovely) day!"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "close-2",
+      "title": "От вопроса до прощания",
+      "customer": "Oscar",
+      "avatar": "🧑",
+      "situation": "Полный маленький чат. Возврат займёт 3–5 рабочих дней.",
+      "lines": [
+       {
+        "customer": "Hi! When will I get my refund?",
+        "ru": "Здравствуйте! Когда я получу возврат?"
+       },
+       {
+        "goal": "Попросите номер заказа.",
+        "answers": [
+         {
+          "phrase": "Could you please send me your order number?",
+          "ru": "Не могли бы вы прислать номер заказа?",
+          "en": "(Could|Can|Would) you please (send|give|tell) me your order number? | (May|Can|Could) I have your order number? | What is your order number?"
+         }
+        ]
+       },
+       {
+        "customer": "It's 6120.",
+        "ru": "6120."
+       },
+       {
+        "goal": "Возврат придёт через 3–5 рабочих дней.",
+        "answers": [
+         {
+          "phrase": "Your refund will arrive in 3–5 business days.",
+          "ru": "Возврат придёт в течение 3–5 рабочих дней.",
+          "en": "(Your|The) (refund|money) will (arrive|come) (in|within) 3–5 (business|working) days. | You will (get|receive) (your|the) (refund|money) (in|within) 3–5 (business|working) days."
+         }
+        ]
+       },
+       {
+        "customer": "Perfect. That's all I need.",
+        "ru": "Отлично. Это всё, что мне нужно."
+       },
+       {
+        "goal": "Пригласите писать вам, если будут другие вопросы.",
+        "answers": [
+         {
+          "phrase": "If you have any other questions, feel free to contact us.",
+          "ru": "Если будут ещё вопросы, смело пишите нам.",
+          "en": "If you have (any other|any more|any|other|more) questions, feel free to (contact|write to|message) us. | If you have (any other|any more|any|other|more) questions, (please|you can [always]) (contact|write to|message) us."
+         }
+        ]
+       },
+       {
+        "customer": "OK, I will.",
+        "ru": "Хорошо, напишу."
+       },
+       {
+        "goal": "Поблагодарите за обращение.",
+        "answers": [
+         {
+          "phrase": "Thank you for contacting us!",
+          "ru": "Спасибо, что обратились к нам!",
+          "en": "(Thank you|Thanks) for (contacting us|reaching out|contacting support)!"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "close-3",
+      "title": "Клиент молчит",
+      "customer": "Kevin",
+      "avatar": "👤",
+      "situation": "Вы помогли клиенту, но он перестал отвечать.",
+      "lines": [
+       {
+        "customer": "The page is white. I can't see anything.",
+        "ru": "Страница белая. Я ничего не вижу."
+       },
+       {
+        "goal": "Попросите очистить кэш и попробовать снова.",
+        "answers": [
+         {
+          "phrase": "Please clear your cache and try again.",
+          "ru": "Пожалуйста, очистите кэш и попробуйте снова.",
+          "en": "Please clear your cache and try again. | Clear (your|the) [browser] cache and try [it] again."
+         }
+        ]
+       },
+       {
+        "customer": "ok, wait",
+        "ru": "ок, подождите"
+       },
+       {
+        "goal": "Прошло несколько минут. Спросите, работает ли теперь.",
+        "answers": [
+         {
+          "phrase": "Is it working now?",
+          "ru": "Теперь работает?",
+          "en": "Is it working now? | Does it work now?"
+         }
+        ]
+       },
+       {
+        "customer": "(No answer for 10 minutes.)",
+        "ru": "(Клиент молчит 10 минут.)"
+       },
+       {
+        "goal": "Объясните, что закрываете чат, потому что он не отвечает, и пожелайте хорошего дня.",
+        "answers": [
+         {
+          "phrase": "Since I haven't heard from you, I will close this chat now. Have a nice day!",
+          "ru": "Поскольку вы не отвечаете, я сейчас закрою чат. Хорошего дня!",
+          "en": "Since I haven't heard from you, I will close (this|the) chat now. Have a (nice|great|good) day! | Since I haven't heard from you, I will close (this|the) chat [now]."
+         }
+        ]
+       }
+      ]
+     }
     ]
    }
   },

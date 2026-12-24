@@ -89,6 +89,7 @@ fly deploy
 - `bin/rails db:seed` можно запускать повторно: он обновит исходный контент, но не тронет то, что изменено в админке.
 - Тренажёр хелпдеска: `js/data-helpdesk.js` (тикеты, шаблоны, база знаний), экран в `frontend/src/legacy/helpdesk.js`.
 - Смена под давлением: `js/data-shift.js` (уровни, фразы клиентов, чаты), экран в `frontend/src/legacy/shift.js`.
+- Мини-чаты к главам фраз: `js/data-minichats.js` (формат описан в начале файла). Попадают в главу (`phrases`, поле `chats`); экран — `miniChat` в `frontend/src/legacy/trainer.js`, ответы проверяет тот же `checkTranslation.ts`.
 - Предложения для перевода: `js/data-sentences.js`, 3–5 на каждое слово, с темами грамматики в `{}` (предложение открывается, когда план дошёл до этих тем; день и грамматику дня считает `frontend/src/lib/plan.ts`) и допустимыми вариантами ответа. Проверяет их `frontend/src/lib/checkTranslation.ts` без внешних сервисов: сравнивает ответ с ближайшим вариантом и объясняет разницу. Ответы, которые ученик засчитал сам, приходят в аналитику событием `vocab.sentence_accept`: по ним можно дополнять варианты.
 - Если вы поменяли `js/data-*.js`: `node tools/export-content.js && cp backend/db/content/content.json frontend/public/content-fallback.json && cd backend && bin/rails db:seed`.
 
