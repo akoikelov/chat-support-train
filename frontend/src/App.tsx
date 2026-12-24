@@ -9,6 +9,7 @@ import Profile from './screens/Profile'
 import Admin from './screens/Admin'
 import Home from './screens/Home'
 import Lessons from './screens/Lessons'
+import Comics from './screens/Comics'
 import Progress from './screens/Progress'
 import Rewards from './screens/Rewards'
 import Overlays from './components/Overlays'
@@ -66,7 +67,7 @@ export default function App() {
   const screen = view === 'profile' ? <Profile />
     : view === 'admin' && user.role === 'admin' ? <Admin />
     : !contentOk ? <p className="sub">Загружаю материалы…</p>
-    : view === 'lessons' ? <Lessons /> : view === 'progress' ? <Progress /> : view === 'rewards' ? <Rewards /> : <Home />
+    : view === 'lessons' ? <Lessons /> : view === 'comics' ? <Comics id={route[1]} /> : view === 'progress' ? <Progress /> : view === 'rewards' ? <Rewards /> : <Home />
   return (
     <div className="layout">
       <nav className="sidebar" aria-label="Разделы">
@@ -77,7 +78,7 @@ export default function App() {
         {SECTIONS.map(([id, label]) => <a key={id} href={'#/' + id} className={'sec' + (view === id ? ' active' : '')}>{label}</a>)}
         <div className="sync">{status}</div>
       </nav>
-      {isSection(view) && contentOk ? <TrainerView hash={hash} /> : <main className={view === 'admin' ? 'wide' : ''}>{screen}</main>}
+      {isSection(view) && view !== 'comics' && contentOk ? <TrainerView hash={hash} /> : <main className={view === 'admin' ? 'wide' : ''}>{screen}</main>}
       <nav className="tabbar" aria-label="Главное меню">{MAIN.map(([id, icon, label]) => <a key={id} href={'#/' + id} className={active === id ? 'active' : ''} aria-current={active === id ? 'page' : undefined}><Icon name={icon} />{label}</a>)}</nav>
       <Overlays home={active === 'home' && contentOk} />
     </div>

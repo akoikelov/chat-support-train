@@ -19307,6 +19307,2956 @@
      }
     ]
    }
+  },
+  {
+   "kind": "comic",
+   "key": "day-1",
+   "position": 0,
+   "data": {
+    "id": "day-1",
+    "day": 1,
+    "title": "My First Day",
+    "ru": "Мой первый день",
+    "grammar": [
+     "g1"
+    ],
+    "panels": [
+     {
+      "cap": {
+       "en": "9:00 AM. My first shift!",
+       "ru": "9 утра. Моя первая смена!"
+      },
+      "art": "phones",
+      "bg": "day",
+      "add": [
+       "spark"
+      ],
+      "chat": [],
+      "says": [
+       {
+        "how": "say",
+        "en": "Hi! I{'m} Aikol. I{'m} a [support agent]!",
+        "ru": "Привет! Я Айкол. Я сотрудник поддержки!"
+       },
+       {
+        "how": "say",
+        "en": "This {is} my first [shift]!",
+        "ru": "Это моя первая смена!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Meet the team",
+       "ru": "Знакомство с командой"
+      },
+      "art": "agree",
+      "bg": "day",
+      "add": [
+       "love"
+      ],
+      "chat": [],
+      "says": [
+       {
+        "how": "say",
+        "en": "My [support team] {is} great. We {help} [customers:customer] every day!",
+        "ru": "Моя команда поддержки отличная. Мы помогаем клиентам каждый день!"
+       },
+       {
+        "how": "say",
+        "en": "Emma {is} my [supervisor]. She {works} here too.",
+        "ru": "Эмма — моя старшая. Она тоже здесь работает."
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "The first chat",
+       "ru": "Первый чат"
+      },
+      "art": "look",
+      "bg": "day",
+      "add": [
+       "bang"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "Hello! {Are} you a robot?",
+        "ru": "Здравствуйте! Вы робот?"
+       },
+       {
+        "who": "me",
+        "en": "No, I{'m} a real person! How can I help you?",
+        "ru": "Нет, я настоящий человек! Чем могу помочь?"
+       }
+      ],
+      "says": [
+       {
+        "how": "think",
+        "en": "This [customer] {is} funny!",
+        "ru": "Этот клиент забавный!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Oh no, a problem!",
+       "ru": "Ой, проблема!"
+      },
+      "art": "shock",
+      "bg": "day",
+      "add": [
+       "sweat"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "I {have} an [issue]. My app {doesn't} open.",
+        "ru": "У меня проблема. Моё приложение не открывается."
+       }
+      ],
+      "says": [
+       {
+        "how": "think",
+        "en": "Hmm... I {don't} know the [solution].",
+        "ru": "Хм... Я не знаю решения."
+       },
+       {
+        "how": "think",
+        "en": "But I {have} a [knowledge base]!",
+        "ru": "Но у меня есть база знаний!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "End of the shift",
+       "ru": "Конец смены"
+      },
+      "art": "cheer",
+      "bg": "evening",
+      "add": [
+       "cat",
+       "love"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "It {works} now! You{'re} great!",
+        "ru": "Теперь работает! Вы молодец!"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "My first good [feedback]! I {love} this job!",
+        "ru": "Мой первый хороший отзыв! Я обожаю эту работу!"
+       }
+      ]
+     }
+    ],
+    "phrases": [
+     {
+      "en": "I'm a support agent.",
+      "ru": "Я сотрудник поддержки."
+     },
+     {
+      "en": "We help customers every day.",
+      "ru": "Мы помогаем клиентам каждый день."
+     },
+     {
+      "en": "How can I help you?",
+      "ru": "Чем могу помочь?"
+     },
+     {
+      "en": "I don't know the solution.",
+      "ru": "Я не знаю решения."
+     },
+     {
+      "en": "It works now!",
+      "ru": "Теперь работает!"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Кто такая Emma?",
+      "options": [
+       "клиентка",
+       "старшая смены",
+       "робот"
+      ],
+      "a": 1,
+      "why": "Emma is my **supervisor**: старшая, руководитель смены."
+     },
+     {
+      "q": "Какая проблема у клиента?",
+      "options": [
+       "приложение не открывается",
+       "нет денег",
+       "он не знает пароль"
+      ],
+      "a": 0,
+      "why": "My app **doesn't open**."
+     },
+     {
+      "q": "Where is the solution?",
+      "options": [
+       "in the app",
+       "in the queue",
+       "in the knowledge base"
+      ],
+      "a": 2,
+      "why": "Ответ нашёлся в базе знаний: **knowledge base**."
+     }
+    ],
+    "words": [
+     "support agent",
+     "shift",
+     "support team",
+     "customer",
+     "supervisor",
+     "issue",
+     "solution",
+     "knowledge base",
+     "feedback"
+    ]
+   }
+  },
+  {
+   "kind": "comic",
+   "key": "day-2",
+   "position": 1,
+   "data": {
+    "id": "day-2",
+    "day": 2,
+    "title": "The Lost Password",
+    "ru": "Потерянный пароль",
+    "grammar": [
+     "g2"
+    ],
+    "panels": [
+     {
+      "cap": {
+       "en": "A new chat",
+       "ru": "Новый чат"
+      },
+      "art": "work",
+      "bg": "day",
+      "add": [],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "Help! I can't [log in]!",
+        "ru": "Помогите! Я не могу войти!"
+       },
+       {
+        "who": "me",
+        "en": "Hi! {What is} your [username]?",
+        "ru": "Здравствуйте! Какое у вас имя пользователя?"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "Okay. An easy [request]!",
+        "ru": "Так. Лёгкий запрос!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "A strange question",
+       "ru": "Странный вопрос"
+      },
+      "art": "shock",
+      "bg": "day",
+      "add": [
+       "bang"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "It's sunny_cat. {What is} my [password]?",
+        "ru": "Это sunny_cat. А какой у меня пароль?"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "Oh! I don't know it! It's a [security] rule.",
+        "ru": "Ой! Я его не знаю! Это правило безопасности."
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Step by step",
+       "ru": "Шаг за шагом"
+      },
+      "art": "look",
+      "bg": "day",
+      "add": [
+       "spark"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "{Do you see} the “[Reset] password” button?",
+        "ru": "Вы видите кнопку «Сбросить пароль»?"
+       },
+       {
+        "who": "customer",
+        "en": "Yes, I do. {Where is} the [verification code]?",
+        "ru": "Да. А где код подтверждения?"
+       },
+       {
+        "who": "me",
+        "en": "It's in your email!",
+        "ru": "Он в вашей почте!"
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "One minute later",
+       "ru": "Через минуту"
+      },
+      "art": "smile",
+      "bg": "day",
+      "add": [
+       "love"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "{Does it work} now?",
+        "ru": "Теперь работает?"
+       },
+       {
+        "who": "customer",
+        "en": "Yes! My [account] is open! {Why are you} so nice?",
+        "ru": "Да! Мой аккаунт открыт! Почему вы такая милая?"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "Because I love my job!",
+        "ru": "Потому что я люблю свою работу!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Break time",
+       "ru": "Перерыв"
+      },
+      "art": "mug",
+      "bg": "home",
+      "add": [
+       "cat"
+      ],
+      "chat": [],
+      "says": [
+       {
+        "how": "say",
+        "en": "{Who is} next? I'm ready!",
+        "ru": "Кто следующий? Я готова!"
+       }
+      ],
+      "note": {
+       "en": "My question words",
+       "ru": "Мои вопросительные слова",
+       "items": [
+        {
+         "en": "What?",
+         "ru": "Что? Какой?"
+        },
+        {
+         "en": "Where?",
+         "ru": "Где?"
+        },
+        {
+         "en": "When?",
+         "ru": "Когда?"
+        },
+        {
+         "en": "Why?",
+         "ru": "Почему?"
+        },
+        {
+         "en": "Who?",
+         "ru": "Кто?"
+        }
+       ]
+      }
+     }
+    ],
+    "phrases": [
+     {
+      "en": "What is your username?",
+      "ru": "Какое у вас имя пользователя?"
+     },
+     {
+      "en": "Do you see the button?",
+      "ru": "Вы видите кнопку?"
+     },
+     {
+      "en": "Where is the verification code?",
+      "ru": "Где код подтверждения?"
+     },
+     {
+      "en": "Does it work now?",
+      "ru": "Теперь работает?"
+     },
+     {
+      "en": "I can't log in.",
+      "ru": "Я не могу войти."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What is the problem?",
+      "options": [
+       "The customer can't log in.",
+       "The customer has no email.",
+       "The website is closed."
+      ],
+      "a": 0,
+      "why": "Клиент пишет: I **can't log in**."
+     },
+     {
+      "q": "Почему Me не говорит пароль?",
+      "options": [
+       "она занята",
+       "она его не знает",
+       "она забыла"
+      ],
+      "a": 1,
+      "why": "I **don't know** it: сотрудник не видит паролей клиентов."
+     },
+     {
+      "q": "Where is the verification code?",
+      "options": [
+       "on the button",
+       "in the username",
+       "in the email"
+      ],
+      "a": 2,
+      "why": "It's **in your email**."
+     }
+    ],
+    "words": [
+     "log in",
+     "username",
+     "request",
+     "password",
+     "security",
+     "reset",
+     "verification code",
+     "account"
+    ]
+   }
+  },
+  {
+   "kind": "comic",
+   "key": "day-3",
+   "position": 2,
+   "data": {
+    "id": "day-3",
+    "day": 3,
+    "title": "My Cat Is Helping",
+    "ru": "Моя кошка помогает",
+    "grammar": [
+     "g3"
+    ],
+    "panels": [
+     {
+      "cap": {
+       "en": "A busy morning",
+       "ru": "Напряжённое утро"
+      },
+      "art": "tired",
+      "bg": "day",
+      "add": [
+       "sweat",
+       "cat"
+      ],
+      "chat": [],
+      "says": [
+       {
+        "how": "say",
+        "en": "I{'m answering} three chats right now!",
+        "ru": "Я сейчас отвечаю в трёх чатах!"
+       },
+       {
+        "how": "say",
+        "en": "And my cat {is sleeping}. Lucky cat!",
+        "ru": "А моя кошка спит. Везёт ей!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "A new message",
+       "ru": "Новое сообщение"
+      },
+      "art": "work",
+      "bg": "day",
+      "add": [],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "Hello? {Are} you {checking} my [account]?",
+        "ru": "Алло? Вы проверяете мой аккаунт?"
+       },
+       {
+        "who": "me",
+        "en": "Yes! I{'m checking} it right now.",
+        "ru": "Да! Я проверяю его прямо сейчас."
+       }
+      ],
+      "says": [
+       {
+        "how": "think",
+        "en": "The [customer] {is waiting}...",
+        "ru": "Клиент ждёт..."
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Suddenly!",
+       "ru": "Вдруг!"
+      },
+      "art": "plead",
+      "bg": "day",
+      "add": [
+       "cat",
+       "bang"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "asdfghjkl;;;;;;",
+        "ru": "(это печатает кошка)"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "No, kitty! You{'re walking} on my laptop!",
+        "ru": "Нет, киса! Ты ходишь по моему ноутбуку!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Oops...",
+       "ru": "Ой..."
+      },
+      "art": "oops",
+      "bg": "day",
+      "add": [
+       "cat",
+       "sweat"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "What {are} you {writing}? I don't understand.",
+        "ru": "Что вы пишете? Я не понимаю."
+       },
+       {
+        "who": "me",
+        "en": "Sorry! My cat {is helping} me today.",
+        "ru": "Извините! Моя кошка сегодня мне помогает."
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "A happy ending",
+       "ru": "Счастливый конец"
+      },
+      "art": "laugh",
+      "bg": "home",
+      "add": [
+       "cat",
+       "love"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "Ha-ha! I{'m laughing}! I love your [support team]!",
+        "ru": "Ха-ха! Я смеюсь! Обожаю вашу команду поддержки!"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "My cat is a good [support agent]!",
+        "ru": "Моя кошка — хороший сотрудник поддержки!"
+       }
+      ]
+     }
+    ],
+    "phrases": [
+     {
+      "en": "I'm checking it right now.",
+      "ru": "Я проверяю это прямо сейчас."
+     },
+     {
+      "en": "I'm answering another chat.",
+      "ru": "Я отвечаю в другом чате."
+     },
+     {
+      "en": "What are you writing?",
+      "ru": "Что вы пишете?"
+     },
+     {
+      "en": "I don't understand.",
+      "ru": "Я не понимаю."
+     },
+     {
+      "en": "The customer is waiting.",
+      "ru": "Клиент ждёт."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What is the cat doing in the first picture?",
+      "options": [
+       "It is walking.",
+       "It is sleeping.",
+       "It is eating."
+      ],
+      "a": 1,
+      "why": "My cat **is sleeping**."
+     },
+     {
+      "q": "Кто написал asdfghjkl?",
+      "options": [
+       "клиент",
+       "Me",
+       "кошка"
+      ],
+      "a": 2,
+      "why": "Кошка ходит по ноутбуку: You**'re walking** on my laptop!"
+     },
+     {
+      "q": "Клиент сердится?",
+      "options": [
+       "да, очень",
+       "нет, он смеётся",
+       "он ушёл"
+      ],
+      "a": 1,
+      "why": "I**'m laughing**! Он смеётся."
+     }
+    ],
+    "words": [
+     "account",
+     "customer",
+     "support team",
+     "support agent"
+    ]
+   }
+  },
+  {
+   "kind": "comic",
+   "key": "day-4",
+   "position": 3,
+   "data": {
+    "id": "day-4",
+    "day": 4,
+    "title": "Where Is My Package?",
+    "ru": "Где моя посылка?",
+    "grammar": [
+     "g1",
+     "g2",
+     "g3"
+    ],
+    "panels": [
+     {
+      "cap": {
+       "en": "An angry message",
+       "ru": "Сердитое сообщение"
+      },
+      "art": "shock",
+      "bg": "day",
+      "add": [
+       "bang"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "Where {is} my [order]? My [package:package / parcel] {is} late!",
+        "ru": "Где мой заказ? Моя посылка опаздывает!"
+       }
+      ],
+      "says": [
+       {
+        "how": "think",
+        "en": "Oh... An angry [customer].",
+        "ru": "Ой... Сердитый клиент."
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Stay calm",
+       "ru": "Спокойствие"
+      },
+      "art": "heart",
+      "bg": "day",
+      "add": [
+       "spark"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "I{'m} sorry about that! What {is} your [order number]?",
+        "ru": "Мне очень жаль! Какой у вас номер заказа?"
+       }
+      ],
+      "says": [
+       {
+        "how": "think",
+        "en": "Breathe... Be polite... I can do this!",
+        "ru": "Дышу... Вежливо... Я справлюсь!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Looking for the box",
+       "ru": "Ищем коробку"
+      },
+      "art": "work",
+      "bg": "day",
+      "add": [],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "It's 5512.",
+        "ru": "5512."
+       },
+       {
+        "who": "me",
+        "en": "Thank you! I{'m checking} the [tracking number] now.",
+        "ru": "Спасибо! Я сейчас проверяю трек-номер."
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "Where {are} you, little box?",
+        "ru": "Где же ты, коробочка?"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Found!",
+       "ru": "Нашлась!"
+      },
+      "art": "agree",
+      "bg": "day",
+      "add": [
+       "bang"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "Your [package:package / parcel] {is} in our [warehouse]. The new [delivery] day is Friday.",
+        "ru": "Ваша посылка на нашем складе. Новый день доставки — пятница."
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "The [address] {is} wrong! That's why!",
+        "ru": "Адрес неправильный! Вот почему!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "A special day",
+       "ru": "Особенный день"
+      },
+      "art": "cheer",
+      "bg": "day",
+      "add": [
+       "love"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "Friday? Great! It's a present for my son. His birthday is on Saturday!",
+        "ru": "Пятница? Отлично! Это подарок сыну. У него день рождения в субботу!"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "Phew! No more [delay]!",
+        "ru": "Фух! Больше никаких задержек!"
+       }
+      ]
+     }
+    ],
+    "phrases": [
+     {
+      "en": "What is your order number?",
+      "ru": "Какой у вас номер заказа?"
+     },
+     {
+      "en": "I'm checking the tracking number.",
+      "ru": "Я проверяю трек-номер."
+     },
+     {
+      "en": "Your package is in our warehouse.",
+      "ru": "Ваша посылка на нашем складе."
+     },
+     {
+      "en": "I'm sorry about that!",
+      "ru": "Мне очень жаль!"
+     },
+     {
+      "en": "The address is wrong.",
+      "ru": "Адрес неправильный."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Where is the package?",
+      "options": [
+       "in the shop",
+       "in the warehouse",
+       "at home"
+      ],
+      "a": 1,
+      "why": "Your package is in our **warehouse**: на складе."
+     },
+     {
+      "q": "Почему посылка опаздывает?",
+      "options": [
+       "неправильный адрес",
+       "плохая погода",
+       "клиент не заплатил"
+      ],
+      "a": 0,
+      "why": "The **address** is wrong."
+     },
+     {
+      "q": "Для кого подарок?",
+      "options": [
+       "для жены",
+       "для кошки",
+       "для сына"
+      ],
+      "a": 2,
+      "why": "It's a present for my **son**."
+     }
+    ],
+    "words": [
+     "order",
+     "package / parcel",
+     "customer",
+     "order number",
+     "tracking number",
+     "warehouse",
+     "delivery",
+     "address",
+     "delay"
+    ]
+   }
+  },
+  {
+   "kind": "comic",
+   "key": "day-5",
+   "position": 4,
+   "data": {
+    "id": "day-5",
+    "day": 5,
+    "title": "The Green Dress",
+    "ru": "Зелёное платье",
+    "grammar": [
+     "g4"
+    ],
+    "panels": [
+     {
+      "cap": {
+       "en": "Monday morning",
+       "ru": "Утро понедельника"
+      },
+      "art": "shock",
+      "bg": "day",
+      "add": [
+       "bang"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "I {ordered} a blue dress, but I {got} a green one!",
+        "ru": "Я заказала синее платье, а получила зелёное!"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "Oh no! What {happened}?",
+        "ru": "О нет! Что случилось?"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Questions",
+       "ru": "Вопросы"
+      },
+      "art": "work",
+      "bg": "day",
+      "add": [],
+      "chat": [
+       {
+        "who": "me",
+        "en": "I'm sorry! When {did} you {order} it?",
+        "ru": "Мне жаль! Когда вы его заказали?"
+       },
+       {
+        "who": "customer",
+        "en": "Last week. It {arrived} yesterday.",
+        "ru": "На прошлой неделе. Оно пришло вчера."
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "A little detective",
+       "ru": "Маленький детектив"
+      },
+      "art": "tired",
+      "bg": "day",
+      "add": [
+       "spark"
+      ],
+      "chat": [],
+      "says": [
+       {
+        "how": "think",
+        "en": "I {found} the [order]... The [customer] {clicked} “green”!",
+        "ru": "Я нашла заказ... Клиентка нажала «зелёный»!"
+       },
+       {
+        "how": "think",
+        "en": "It was not our mistake!",
+        "ru": "Это была не наша ошибка!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "The truth",
+       "ru": "Правда"
+      },
+      "art": "look",
+      "bg": "day",
+      "add": [
+       "love"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "I {checked} your [order]. The color was green.",
+        "ru": "Я проверила ваш заказ. Цвет был зелёный."
+       },
+       {
+        "who": "customer",
+        "en": "Oh... I {didn't see} that! I {forgot} my glasses!",
+        "ru": "Ой... Я этого не увидела! Я забыла очки!"
+       },
+       {
+        "who": "me",
+        "en": "No problem! We can change the [item].",
+        "ru": "Не страшно! Мы можем поменять товар."
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "In the evening",
+       "ru": "Вечером"
+      },
+      "art": "hug",
+      "bg": "home",
+      "add": [
+       "love"
+      ],
+      "chat": [],
+      "says": [
+       {
+        "how": "kid",
+        "en": "Mom, {did} you {have} a good day?",
+        "ru": "Мама, у тебя был хороший день?"
+       },
+       {
+        "how": "say",
+        "en": "Yes! I {helped} ten people and {found} one dress!",
+        "ru": "Да! Я помогла десяти людям и нашла одно платье!"
+       }
+      ]
+     }
+    ],
+    "phrases": [
+     {
+      "en": "What happened?",
+      "ru": "Что случилось?"
+     },
+     {
+      "en": "When did you order it?",
+      "ru": "Когда вы это заказали?"
+     },
+     {
+      "en": "I checked your order.",
+      "ru": "Я проверила ваш заказ."
+     },
+     {
+      "en": "It arrived yesterday.",
+      "ru": "Оно пришло вчера."
+     },
+     {
+      "en": "I didn't see that.",
+      "ru": "Я этого не увидела."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What did the customer get?",
+      "options": [
+       "a blue dress",
+       "a green dress",
+       "glasses"
+      ],
+      "a": 1,
+      "why": "I **got** a green one."
+     },
+     {
+      "q": "Почему пришло зелёное платье?",
+      "options": [
+       "клиентка сама нажала «зелёный»",
+       "склад ошибся",
+       "синих не было"
+      ],
+      "a": 0,
+      "why": "The customer **clicked** “green”."
+     },
+     {
+      "q": "When did the dress arrive?",
+      "options": [
+       "last week",
+       "today",
+       "yesterday"
+      ],
+      "a": 2,
+      "why": "It **arrived yesterday**. А заказали его last week."
+     }
+    ],
+    "words": [
+     "order",
+     "customer",
+     "item"
+    ]
+   }
+  },
+  {
+   "kind": "comic",
+   "key": "day-8",
+   "position": 5,
+   "data": {
+    "id": "day-8",
+    "day": 8,
+    "title": "Two Payments",
+    "ru": "Два платежа",
+    "grammar": [
+     "g5"
+    ],
+    "panels": [
+     {
+      "cap": {
+       "en": "A money problem",
+       "ru": "Проблема с деньгами"
+      },
+      "art": "shock",
+      "bg": "day",
+      "add": [
+       "bang"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "You{'ve} [charged:charge] me two times! I'm so angry!",
+        "ru": "Вы списали с меня деньги два раза! Я так злюсь!"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "Oh... Two [payments:payment]!",
+        "ru": "Ох... Два платежа!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "First, I listen",
+       "ru": "Сначала слушаю"
+      },
+      "art": "heart",
+      "bg": "day",
+      "add": [
+       "sweat"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "I'm very sorry! {Have} you {received} a [receipt]?",
+        "ru": "Мне очень жаль! Вы получили чек?"
+       },
+       {
+        "who": "customer",
+        "en": "Yes. I{'ve received} two!",
+        "ru": "Да. Я получила два!"
+       }
+      ],
+      "says": [
+       {
+        "how": "think",
+        "en": "Stay calm. Find the problem.",
+        "ru": "Спокойно. Найди проблему."
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "The search",
+       "ru": "Поиск"
+      },
+      "art": "work",
+      "bg": "day",
+      "add": [
+       "spark"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "I{'ve checked} your [balance]. One [transaction] is extra.",
+        "ru": "Я проверила ваш баланс. Одна операция лишняя."
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "I{'ve found} it!",
+        "ru": "Нашла!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "The solution",
+       "ru": "Решение"
+      },
+      "art": "smile",
+      "bg": "day",
+      "add": [
+       "spark"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "I{'ve} just {sent} your [refund].",
+        "ru": "Я только что отправила ваш возврат."
+       },
+       {
+        "who": "customer",
+        "en": "Already? {Have} you really {done} it?",
+        "ru": "Уже? Вы правда это сделали?"
+       },
+       {
+        "who": "me",
+        "en": "Yes, I have!",
+        "ru": "Да!"
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "Good news",
+       "ru": "Хорошие новости"
+      },
+      "art": "mug",
+      "bg": "evening",
+      "add": [
+       "cat",
+       "love"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "The money {has arrived}! Thank you!",
+        "ru": "Деньги пришли! Спасибо!"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "I{'ve solved} it! Tea time!",
+        "ru": "Я всё решила! Пора пить чай!"
+       }
+      ]
+     }
+    ],
+    "phrases": [
+     {
+      "en": "Have you received a receipt?",
+      "ru": "Вы получили чек?"
+     },
+     {
+      "en": "I've checked your balance.",
+      "ru": "Я проверила ваш баланс."
+     },
+     {
+      "en": "I've found the problem.",
+      "ru": "Я нашла проблему."
+     },
+     {
+      "en": "I've just sent your refund.",
+      "ru": "Я только что отправила ваш возврат."
+     },
+     {
+      "en": "The money has arrived.",
+      "ru": "Деньги пришли."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What is the problem?",
+      "options": [
+       "There are two payments.",
+       "There is no receipt.",
+       "The card is lost."
+      ],
+      "a": 0,
+      "why": "You've **charged** me **two times**."
+     },
+     {
+      "q": "Что сделала Me?",
+      "options": [
+       "дала скидку",
+       "вернула деньги",
+       "закрыла аккаунт"
+      ],
+      "a": 1,
+      "why": "I've just sent your **refund**: возврат денег."
+     },
+     {
+      "q": "Деньги уже у клиентки?",
+      "options": [
+       "нет, ещё в пути",
+       "неизвестно",
+       "да, пришли"
+      ],
+      "a": 2,
+      "why": "The money **has arrived**: результат уже есть."
+     }
+    ],
+    "words": [
+     "charge",
+     "payment",
+     "receipt",
+     "balance",
+     "transaction",
+     "refund"
+    ]
+   }
+  },
+  {
+   "kind": "comic",
+   "key": "day-9",
+   "position": 6,
+   "data": {
+    "id": "day-9",
+    "day": 9,
+    "title": "Off and On Again",
+    "ru": "Выключить и включить",
+    "grammar": [
+     "g8"
+    ],
+    "panels": [
+     {
+      "cap": {
+       "en": "A slow app",
+       "ru": "Медленное приложение"
+      },
+      "art": "tired",
+      "bg": "day",
+      "add": [],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "Your [app] is so [slow]! And now I see an [error message]!",
+        "ru": "Ваше приложение такое медленное! А теперь я вижу сообщение об ошибке!"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "A new [bug]? Let's look!",
+        "ru": "Новый баг? Давай посмотрим!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Step one",
+       "ru": "Шаг первый"
+      },
+      "art": "look",
+      "bg": "day",
+      "add": [
+       "spark"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "{First}, {close} the [app]. {Then}, [restart] your phone.",
+        "ru": "Сначала закройте приложение. Потом перезапустите телефон."
+       },
+       {
+        "who": "customer",
+        "en": "Okay. One minute...",
+        "ru": "Хорошо. Минутку..."
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "Five minutes later",
+       "ru": "Через пять минут"
+      },
+      "art": "oops",
+      "bg": "day",
+      "add": [
+       "bang"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "Hi! It's me again. I'm on my wife's [device] now. What's next?",
+        "ru": "Привет! Это снова я. Я теперь с устройства жены. Что дальше?"
+       },
+       {
+        "who": "me",
+        "en": "{After that}, [clear] the [cache]. {Don't delete} your photos!",
+        "ru": "После этого очистите кэш. Не удаляйте фотографии!"
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "Where is it?",
+       "ru": "Где это?"
+      },
+      "art": "work",
+      "bg": "day",
+      "add": [
+       "sweat"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "Where is the button?",
+        "ru": "Где кнопка?"
+       },
+       {
+        "who": "me",
+        "en": "It's {at the bottom} of the page. {Please send} me a [screenshot].",
+        "ru": "Она внизу страницы. Пришлите мне, пожалуйста, скриншот."
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "The screenshot",
+       "ru": "Скриншот"
+      },
+      "art": "laugh",
+      "bg": "day",
+      "add": [
+       "cat",
+       "love"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "Here it is! 🐈",
+        "ru": "Вот он! 🐈"
+       },
+       {
+        "who": "me",
+        "en": "That's your cat! {Try} again, please!",
+        "ru": "Это ваша кошка! Попробуйте ещё раз, пожалуйста!"
+       },
+       {
+        "who": "customer",
+        "en": "Oops! But the [app] works now!",
+        "ru": "Ой! Но приложение теперь работает!"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "What a cute [screenshot]!",
+        "ru": "Какой милый скриншот!"
+       }
+      ]
+     }
+    ],
+    "phrases": [
+     {
+      "en": "First, close the app.",
+      "ru": "Сначала закройте приложение."
+     },
+     {
+      "en": "Then, restart your phone.",
+      "ru": "Потом перезапустите телефон."
+     },
+     {
+      "en": "Don't delete your photos.",
+      "ru": "Не удаляйте фотографии."
+     },
+     {
+      "en": "It's at the bottom of the page.",
+      "ru": "Это внизу страницы."
+     },
+     {
+      "en": "Please send me a screenshot.",
+      "ru": "Пришлите мне, пожалуйста, скриншот."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What is the first step?",
+      "options": [
+       "Close the app.",
+       "Clear the cache.",
+       "Delete the photos."
+      ],
+      "a": 0,
+      "why": "**First**, close the app."
+     },
+     {
+      "q": "Где кнопка?",
+      "options": [
+       "вверху страницы",
+       "внизу страницы",
+       "в телефоне жены"
+      ],
+      "a": 1,
+      "why": "It's **at the bottom** of the page."
+     },
+     {
+      "q": "Что было на скриншоте?",
+      "options": [
+       "ошибка",
+       "жена клиента",
+       "кошка"
+      ],
+      "a": 2,
+      "why": "That's your **cat**!"
+     }
+    ],
+    "words": [
+     "app",
+     "slow",
+     "error message",
+     "bug",
+     "restart",
+     "device",
+     "clear",
+     "cache",
+     "screenshot"
+    ]
+   }
+  },
+  {
+   "kind": "comic",
+   "key": "day-10",
+   "position": 7,
+   "data": {
+    "id": "day-10",
+    "day": 10,
+    "title": "The Wedding Dress",
+    "ru": "Свадебное платье",
+    "grammar": [
+     "g6"
+    ],
+    "panels": [
+     {
+      "cap": {
+       "en": "A worried bride",
+       "ru": "Взволнованная невеста"
+      },
+      "art": "agree",
+      "bg": "day",
+      "add": [
+       "bang"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "{Will} my [order] {arrive} tomorrow? It's my wedding dress!",
+        "ru": "Мой заказ придёт завтра? Это моё свадебное платье!"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "A wedding! I{'ll help} her!",
+        "ru": "Свадьба! Я ей помогу!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "A promise",
+       "ru": "Обещание"
+      },
+      "art": "heart",
+      "bg": "day",
+      "add": [
+       "love"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "Don't worry! I{'ll check} the [delivery] right now.",
+        "ru": "Не волнуйтесь! Я сейчас же проверю доставку."
+       },
+       {
+        "who": "customer",
+        "en": "Thank you! I {won't sleep} tonight...",
+        "ru": "Спасибо! Я сегодня не усну..."
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "The clock is ticking",
+       "ru": "Время идёт"
+      },
+      "art": "shock",
+      "bg": "evening",
+      "add": [
+       "sweat"
+      ],
+      "chat": [],
+      "says": [
+       {
+        "how": "think",
+        "en": "The [warehouse] is closing soon...",
+        "ru": "Склад скоро закрывается..."
+       },
+       {
+        "how": "say",
+        "en": "I{'ll write} to them now!",
+        "ru": "Я сейчас им напишу!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Good news",
+       "ru": "Хорошие новости"
+      },
+      "art": "phones",
+      "bg": "evening",
+      "add": [
+       "spark"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "Your dress {will arrive} tomorrow morning!",
+        "ru": "Ваше платье придёт завтра утром!"
+       },
+       {
+        "who": "customer",
+        "en": "I'm so happy! I{'ll send} you a photo!",
+        "ru": "Я так счастлива! Я пришлю вам фото!"
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "The next day",
+       "ru": "На следующий день"
+      },
+      "art": "cosy",
+      "bg": "home",
+      "add": [
+       "cat",
+       "love"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "Look! We did it! 👰",
+        "ru": "Смотрите! У нас получилось! 👰"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "She's so beautiful! I{'m going to cry}!",
+        "ru": "Она такая красивая! Я сейчас заплачу!"
+       }
+      ]
+     }
+    ],
+    "phrases": [
+     {
+      "en": "I'll check it right now.",
+      "ru": "Я сейчас же проверю."
+     },
+     {
+      "en": "Will it arrive tomorrow?",
+      "ru": "Это придёт завтра?"
+     },
+     {
+      "en": "It will arrive tomorrow morning.",
+      "ru": "Это придёт завтра утром."
+     },
+     {
+      "en": "Don't worry!",
+      "ru": "Не волнуйтесь!"
+     },
+     {
+      "en": "I'll send you a photo.",
+      "ru": "Я пришлю вам фото."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What is in the package?",
+      "options": [
+       "a wedding dress",
+       "a phone",
+       "a photo"
+      ],
+      "a": 0,
+      "why": "It's my **wedding dress**."
+     },
+     {
+      "q": "Когда придёт заказ?",
+      "options": [
+       "сегодня вечером",
+       "завтра утром",
+       "через неделю"
+      ],
+      "a": 1,
+      "why": "It will arrive **tomorrow morning**."
+     },
+     {
+      "q": "«I won't sleep tonight» значит...",
+      "options": [
+       "я хорошо посплю",
+       "я уже спала",
+       "я не буду спать"
+      ],
+      "a": 2,
+      "why": "**won't** = will not: не буду."
+     }
+    ],
+    "words": [
+     "order",
+     "delivery",
+     "warehouse"
+    ]
+   }
+  },
+  {
+   "kind": "comic",
+   "key": "day-11",
+   "position": 8,
+   "data": {
+    "id": "day-11",
+    "day": 11,
+    "title": "An Angry Customer",
+    "ru": "Сердитый клиент",
+    "grammar": [
+     "g5",
+     "g6"
+    ],
+    "panels": [
+     {
+      "cap": {
+       "en": "Oh no...",
+       "ru": "О нет..."
+      },
+      "art": "shock",
+      "bg": "day",
+      "add": [
+       "bang"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "This is terrible! The [app] {has} [crashed:crash] again! 😡",
+        "ru": "Это ужасно! Приложение опять вылетело! 😡"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "Oh... He's very angry.",
+        "ru": "Ох... Он очень сердится."
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Breathe",
+       "ru": "Дыши"
+      },
+      "art": "heart",
+      "bg": "day",
+      "add": [
+       "spark"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "I [understand]. This is really [frustrating].",
+        "ru": "Я понимаю. Это действительно неприятно."
+       }
+      ],
+      "says": [
+       {
+        "how": "think",
+        "en": "Breathe... Be kind... I can do this!",
+        "ru": "Дышу... По-доброму... Я справлюсь!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Kind words",
+       "ru": "Добрые слова"
+      },
+      "art": "work",
+      "bg": "day",
+      "add": [],
+      "chat": [
+       {
+        "who": "me",
+        "en": "I [apologize] for the [inconvenience]. I{'ll check} it right now.",
+        "ru": "Прошу прощения за неудобство. Я сейчас же проверю."
+       },
+       {
+        "who": "customer",
+        "en": "Hmm. Okay. I'm waiting.",
+        "ru": "Хм. Ладно. Жду."
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "A surprise",
+       "ru": "Сюрприз"
+      },
+      "art": "smile",
+      "bg": "day",
+      "add": [
+       "spark"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "Thank you for your [patience]! We{'ve fixed} it.",
+        "ru": "Спасибо за терпение! Мы всё исправили."
+       },
+       {
+        "who": "customer",
+        "en": "So fast? I'm sorry. I had a bad day.",
+        "ru": "Так быстро? Извините. У меня был плохой день."
+       },
+       {
+        "who": "me",
+        "en": "[Of course], I [understand]!",
+        "ru": "Конечно, я понимаю!"
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "Lesson of the day",
+       "ru": "Урок дня"
+      },
+      "art": "mug",
+      "bg": "evening",
+      "add": [
+       "cat",
+       "love"
+      ],
+      "chat": [],
+      "says": [
+       {
+        "how": "say",
+        "en": "Kind words work!",
+        "ru": "Добрые слова работают!"
+       }
+      ],
+      "note": {
+       "en": "Lesson of the day",
+       "ru": "Урок дня",
+       "items": [
+        {
+         "en": "Be calm",
+         "ru": "Будь спокойной"
+        },
+        {
+         "en": "Be polite",
+         "ru": "Будь вежливой"
+        },
+        {
+         "en": "Listen",
+         "ru": "Слушай"
+        },
+        {
+         "en": "Find a [solution]",
+         "ru": "Найди решение"
+        }
+       ]
+      }
+     }
+    ],
+    "phrases": [
+     {
+      "en": "I understand.",
+      "ru": "Я понимаю."
+     },
+     {
+      "en": "This is really frustrating.",
+      "ru": "Это действительно неприятно."
+     },
+     {
+      "en": "I apologize for the inconvenience.",
+      "ru": "Прошу прощения за неудобство."
+     },
+     {
+      "en": "Thank you for your patience!",
+      "ru": "Спасибо за терпение!"
+     },
+     {
+      "en": "We've fixed it.",
+      "ru": "Мы всё исправили."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why is the customer angry?",
+      "options": [
+       "The refund is late.",
+       "The app has crashed.",
+       "The price is high."
+      ],
+      "a": 1,
+      "why": "The app has **crashed**: вылетело."
+     },
+     {
+      "q": "Что Me сделала сначала?",
+      "options": [
+       "сказала, что понимает его",
+       "попросила подождать до завтра",
+       "закрыла чат"
+      ],
+      "a": 0,
+      "why": "I **understand**. Сначала — понимание, потом решение."
+     },
+     {
+      "q": "Почему клиент извинился?",
+      "options": [
+       "он ошибся чатом",
+       "он забыл пароль",
+       "у него был плохой день"
+      ],
+      "a": 2,
+      "why": "I had a **bad day**."
+     }
+    ],
+    "words": [
+     "app",
+     "crash",
+     "understand",
+     "frustrating",
+     "apologize",
+     "inconvenience",
+     "patience",
+     "of course",
+     "solution"
+    ]
+   }
+  },
+  {
+   "kind": "comic",
+   "key": "day-15",
+   "position": 9,
+   "data": {
+    "id": "day-15",
+    "day": 15,
+    "title": "The Magic Words",
+    "ru": "Волшебные слова",
+    "grammar": [
+     "g7"
+    ],
+    "panels": [
+     {
+      "cap": {
+       "en": "Not like this!",
+       "ru": "Не так!"
+      },
+      "art": "tired",
+      "bg": "day",
+      "add": [
+       "sweat"
+      ],
+      "chat": [],
+      "says": [
+       {
+        "how": "think",
+        "en": "“Give me your [order number]!”",
+        "ru": "«Дайте мне номер заказа!»"
+       },
+       {
+        "how": "say",
+        "en": "No, no, no! That's not polite!",
+        "ru": "Нет-нет-нет! Это невежливо!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Much better",
+       "ru": "Гораздо лучше"
+      },
+      "art": "look",
+      "bg": "day",
+      "add": [
+       "spark"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "{Could you} [confirm] your [order number], please?",
+        "ru": "Подтвердите, пожалуйста, ваш номер заказа."
+       },
+       {
+        "who": "customer",
+        "en": "[Of course]! It's 7780. I [received:receive] a broken cup.",
+        "ru": "Конечно! 7780. Я получил разбитую чашку."
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "Another question",
+       "ru": "Ещё вопрос"
+      },
+      "art": "shock",
+      "bg": "day",
+      "add": [
+       "bang"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "Oh no! {Could you} [attach] a photo, please?",
+        "ru": "О нет! Не могли бы вы прикрепить фото?"
+       },
+       {
+        "who": "customer",
+        "en": "Here it is.",
+        "ru": "Вот оно."
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "Poor little cup!",
+        "ru": "Бедная чашечка!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "A good offer",
+       "ru": "Хорошее предложение"
+      },
+      "art": "smile",
+      "bg": "day",
+      "add": [
+       "love"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "{Would you like} a [refund], or {should we} [replace] it?",
+        "ru": "Хотите возврат или нам её заменить?"
+       },
+       {
+        "who": "customer",
+        "en": "{Could you} [replace] it, please?",
+        "ru": "Замените её, пожалуйста."
+       },
+       {
+        "who": "me",
+        "en": "[Certainly]!",
+        "ru": "Конечно!"
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "At home",
+       "ru": "Дома"
+      },
+      "art": "hug",
+      "bg": "home",
+      "add": [
+       "love"
+      ],
+      "chat": [],
+      "says": [
+       {
+        "how": "kid",
+        "en": "Give me a cookie!",
+        "ru": "Дай мне печенье!"
+       },
+       {
+        "how": "say",
+        "en": "“{Could I have} a cookie, please?”",
+        "ru": "«Можно мне печенье, пожалуйста?»"
+       },
+       {
+        "how": "kid",
+        "en": "{May I have} two cookies, please?",
+        "ru": "Можно мне два печенья, пожалуйста?"
+       }
+      ]
+     }
+    ],
+    "phrases": [
+     {
+      "en": "Could you confirm your order number, please?",
+      "ru": "Подтвердите, пожалуйста, ваш номер заказа."
+     },
+     {
+      "en": "Could you attach a photo, please?",
+      "ru": "Прикрепите, пожалуйста, фото."
+     },
+     {
+      "en": "Would you like a refund?",
+      "ru": "Хотите возврат?"
+     },
+     {
+      "en": "Should we replace it?",
+      "ru": "Нам её заменить?"
+     },
+     {
+      "en": "May I have two cookies?",
+      "ru": "Можно мне два печенья?"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What is broken?",
+      "options": [
+       "a phone",
+       "a cup",
+       "a laptop"
+      ],
+      "a": 1,
+      "why": "I received a broken **cup**."
+     },
+     {
+      "q": "Что выбрал клиент?",
+      "options": [
+       "возврат денег",
+       "скидку",
+       "замену"
+      ],
+      "a": 2,
+      "why": "Could you **replace** it, please?"
+     },
+     {
+      "q": "Как вежливо попросить печенье?",
+      "options": [
+       "Give me a cookie!",
+       "Could I have a cookie, please?",
+       "I must have a cookie."
+      ],
+      "a": 1,
+      "why": "Волшебные слова: **Could I... please?**"
+     }
+    ],
+    "words": [
+     "order number",
+     "confirm",
+     "of course",
+     "receive",
+     "attach",
+     "refund",
+     "replace",
+     "certainly"
+    ]
+   }
+  },
+  {
+   "kind": "comic",
+   "key": "day-16",
+   "position": 10,
+   "data": {
+    "id": "day-16",
+    "day": 16,
+    "title": "The Travelling Box",
+    "ru": "Коробка-путешественница",
+    "grammar": [
+     "g9"
+    ],
+    "panels": [
+     {
+      "cap": {
+       "en": "Where is it?",
+       "ru": "Где она?"
+      },
+      "art": "tired",
+      "bg": "day",
+      "add": [],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "My order {was shipped} last week, but it's [still] not here!",
+        "ru": "Мой заказ отправили на прошлой неделе, а его всё ещё нет!"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "Hmm... Where is that box?",
+        "ru": "Хм... Где же эта коробка?"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "In Paris!",
+       "ru": "В Париже!"
+      },
+      "art": "oops",
+      "bg": "day",
+      "add": [
+       "bang"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "I'm checking it [right now]. Oh! Your box {was sent} to Paris!",
+        "ru": "Я проверяю прямо сейчас. Ой! Вашу коробку отправили в Париж!"
+       },
+       {
+        "who": "customer",
+        "en": "Paris?! I live in London!",
+        "ru": "Париж?! Я живу в Лондоне!"
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "A long trip",
+       "ru": "Долгое путешествие"
+      },
+      "art": "agree",
+      "bg": "day",
+      "add": [
+       "spark"
+      ],
+      "chat": [],
+      "says": [
+       {
+        "how": "say",
+        "en": "This box travels a lot!",
+        "ru": "Эта коробка много путешествует!"
+       }
+      ],
+      "note": {
+       "en": "The box trip",
+       "ru": "Путешествие коробки",
+       "items": [
+        {
+         "en": "First, it {was sent} to Paris.",
+         "ru": "Сначала её отправили в Париж."
+        },
+        {
+         "en": "[Then] it {was sent} to Rome.",
+         "ru": "Потом её отправили в Рим."
+        },
+        {
+         "en": "[After that], it {was found} in Madrid!",
+         "ru": "После этого её нашли в Мадриде!"
+        }
+       ]
+      }
+     },
+     {
+      "cap": {
+       "en": "The way home",
+       "ru": "Дорога домой"
+      },
+      "art": "work",
+      "bg": "day",
+      "add": [],
+      "chat": [
+       {
+        "who": "me",
+        "en": "Your box {will be delivered} [within 24 hours].",
+        "ru": "Вашу коробку доставят в течение 24 часов."
+       },
+       {
+        "who": "customer",
+        "en": "Lucky box! I [also] want to see Rome!",
+        "ru": "Везёт коробке! Я тоже хочу увидеть Рим!"
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "The end of the trip",
+       "ru": "Конец путешествия"
+      },
+      "art": "mug",
+      "bg": "evening",
+      "add": [
+       "cat",
+       "love"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "The box {has been delivered}! There's a postcard on it!",
+        "ru": "Коробку доставили! На ней открытка!"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "The problem {is solved}! [However], now I want a holiday!",
+        "ru": "Проблема решена! Однако теперь я хочу в отпуск!"
+       }
+      ]
+     }
+    ],
+    "phrases": [
+     {
+      "en": "Your order was shipped last week.",
+      "ru": "Ваш заказ отправили на прошлой неделе."
+     },
+     {
+      "en": "It was sent to Paris.",
+      "ru": "Его отправили в Париж."
+     },
+     {
+      "en": "It will be delivered within 24 hours.",
+      "ru": "Его доставят в течение 24 часов."
+     },
+     {
+      "en": "Your order has been delivered.",
+      "ru": "Ваш заказ доставлен."
+     },
+     {
+      "en": "The problem is solved.",
+      "ru": "Проблема решена."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Where does the customer live?",
+      "options": [
+       "in Paris",
+       "in London",
+       "in Madrid"
+      ],
+      "a": 1,
+      "why": "I live in **London**!"
+     },
+     {
+      "q": "Где нашли коробку?",
+      "options": [
+       "в Париже",
+       "в Риме",
+       "в Мадриде"
+      ],
+      "a": 2,
+      "why": "It **was found** in Madrid."
+     },
+     {
+      "q": "«It will be delivered» значит...",
+      "options": [
+       "её доставят",
+       "её доставили",
+       "её отправили"
+      ],
+      "a": 0,
+      "why": "**will be** + третья форма — будущее."
+     }
+    ],
+    "words": [
+     "still",
+     "right now",
+     "then",
+     "after that",
+     "within 24 hours",
+     "also",
+     "however"
+    ]
+   }
+  },
+  {
+   "kind": "comic",
+   "key": "day-17",
+   "position": 11,
+   "data": {
+    "id": "day-17",
+    "day": 17,
+    "title": "The Night Shift",
+    "ru": "Ночная смена",
+    "grammar": [
+     "g10"
+    ],
+    "panels": [
+     {
+      "cap": {
+       "en": "The night shift",
+       "ru": "Ночная смена"
+      },
+      "art": "tired",
+      "bg": "night",
+      "add": [],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "Good afternoon! It's sunny in Sydney!",
+        "ru": "Добрый день! В Сиднее солнечно!"
+       }
+      ],
+      "says": [
+       {
+        "how": "think",
+        "en": "Afternoon? It's 3 AM here...",
+        "ru": "День? У меня 3 часа ночи..."
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "A question",
+       "ru": "Вопрос"
+      },
+      "art": "work",
+      "bg": "night",
+      "add": [],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "When will my [refund] arrive?",
+        "ru": "Когда придёт мой возврат?"
+       },
+       {
+        "who": "me",
+        "en": "It will arrive {within} 5 [business days].",
+        "ru": "Он придёт в течение 5 рабочих дней."
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "Today is Monday. So... next Monday!",
+        "ru": "Сегодня понедельник. Значит... в следующий понедельник!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "A little problem",
+       "ru": "Небольшая проблема"
+      },
+      "art": "shock",
+      "bg": "night",
+      "add": [
+       "sweat"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "But I'm going on holiday {on} Friday! I need it {by} Friday!",
+        "ru": "Но я в пятницу уезжаю в отпуск! Он мне нужен до пятницы!"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "I'll ask the money team! They start {at} 4 AM.",
+        "ru": "Я спрошу команду по платежам! Они начинают в 4 утра."
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Good news",
+       "ru": "Хорошие новости"
+      },
+      "art": "phones",
+      "bg": "night",
+      "add": [
+       "spark"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "Good news! You'll get it {in} 2 days!",
+        "ru": "Хорошие новости! Вы получите его через 2 дня!"
+       },
+       {
+        "who": "customer",
+        "en": "Wednesday? Fantastic!",
+        "ru": "В среду? Фантастика!"
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "7:00 AM",
+       "ru": "7 утра"
+      },
+      "art": "hug",
+      "bg": "home",
+      "add": [
+       "cat",
+       "love"
+      ],
+      "chat": [],
+      "says": [
+       {
+        "how": "kid",
+        "en": "Good morning, Mom!",
+        "ru": "Доброе утро, мама!"
+       },
+       {
+        "how": "say",
+        "en": "Good night, honey! I'll sleep {for} ten hours!",
+        "ru": "Спокойной ночи, милая! Я буду спать десять часов!"
+       }
+      ]
+     }
+    ],
+    "phrases": [
+     {
+      "en": "It will arrive within 5 business days.",
+      "ru": "Он придёт в течение 5 рабочих дней."
+     },
+     {
+      "en": "You'll get it in 2 days.",
+      "ru": "Вы получите его через 2 дня."
+     },
+     {
+      "en": "I need it by Friday.",
+      "ru": "Мне это нужно до пятницы."
+     },
+     {
+      "en": "They start at 4 AM.",
+      "ru": "Они начинают в 4 утра."
+     },
+     {
+      "en": "I'm going on holiday on Friday.",
+      "ru": "Я уезжаю в отпуск в пятницу."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What time is it in the first picture?",
+      "options": [
+       "3 PM",
+       "3 AM",
+       "7 AM"
+      ],
+      "a": 1,
+      "why": "It's **3 AM** here: три часа ночи."
+     },
+     {
+      "q": "Когда клиент уезжает в отпуск?",
+      "options": [
+       "в пятницу",
+       "в понедельник",
+       "в среду"
+      ],
+      "a": 0,
+      "why": "I'm going on holiday **on Friday**."
+     },
+     {
+      "q": "Сегодня понедельник. «In 2 days» — это...",
+      "options": [
+       "во вторник",
+       "в пятницу",
+       "в среду"
+      ],
+      "a": 2,
+      "why": "**in 2 days** — через 2 дня: среда."
+     }
+    ],
+    "words": [
+     "refund",
+     "business days"
+    ]
+   }
+  },
+  {
+   "kind": "comic",
+   "key": "day-24",
+   "position": 12,
+   "data": {
+    "id": "day-24",
+    "day": 24,
+    "title": "Turn It On!",
+    "ru": "Включи её!",
+    "grammar": [
+     "g11"
+    ],
+    "panels": [
+     {
+      "cap": {
+       "en": "A dark room",
+       "ru": "Тёмная комната"
+      },
+      "art": "look",
+      "bg": "day",
+      "add": [],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "My new lamp doesn't work!",
+        "ru": "Моя новая лампа не работает!"
+       },
+       {
+        "who": "me",
+        "en": "Thank you for {reaching out}! I'll {look into} it [right now].",
+        "ru": "Спасибо, что обратились! Я сейчас же с этим разберусь."
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "The first idea",
+       "ru": "Первая идея"
+      },
+      "art": "tired",
+      "bg": "day",
+      "add": [
+       "spark"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "Could you {turn it off} and {turn it on} again?",
+        "ru": "Не могли бы вы выключить её и снова включить?"
+       },
+       {
+        "who": "customer",
+        "en": "I did. Nothing!",
+        "ru": "Уже. Ничего!"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "Hmm... Let me {figure it out}.",
+        "ru": "Хм... Дайте-ка я пойму, в чём дело."
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "One more question",
+       "ru": "Ещё один вопрос"
+      },
+      "art": "work",
+      "bg": "day",
+      "add": [],
+      "chat": [
+       {
+        "who": "me",
+        "en": "Is the cable in the wall?",
+        "ru": "Кабель в розетке?"
+       },
+       {
+        "who": "customer",
+        "en": "{Hold on} a second. I'll {find out}.",
+        "ru": "Подождите секунду. Сейчас узнаю."
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "Mystery solved!",
+       "ru": "Тайна раскрыта!"
+      },
+      "art": "laugh",
+      "bg": "day",
+      "add": [
+       "love"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "Oh... The cable is [still] in the box! 🙈",
+        "ru": "Ой... Кабель всё ещё в коробке! 🙈"
+       },
+       {
+        "who": "me",
+        "en": "No problem! We've {sorted it out}!",
+        "ru": "Ничего страшного! Мы всё уладили!"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "I love easy [solutions:solution]!",
+        "ru": "Обожаю простые решения!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "In the evening",
+       "ru": "Вечером"
+      },
+      "art": "oops",
+      "bg": "home",
+      "add": [
+       "cat",
+       "bang"
+      ],
+      "chat": [],
+      "says": [
+       {
+        "how": "say",
+        "en": "Oh no! My laptop won't {turn on}!",
+        "ru": "О нет! Мой ноутбук не включается!"
+       },
+       {
+        "how": "kid",
+        "en": "Mom, is the cable in the wall?",
+        "ru": "Мама, а кабель в розетке?"
+       }
+      ]
+     }
+    ],
+    "phrases": [
+     {
+      "en": "Thank you for reaching out!",
+      "ru": "Спасибо, что обратились!"
+     },
+     {
+      "en": "I'll look into it.",
+      "ru": "Я с этим разберусь."
+     },
+     {
+      "en": "Turn it off and turn it on again.",
+      "ru": "Выключите и снова включите."
+     },
+     {
+      "en": "Hold on a second.",
+      "ru": "Подождите секунду."
+     },
+     {
+      "en": "We've sorted it out!",
+      "ru": "Мы всё уладили!"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why doesn't the lamp work?",
+      "options": [
+       "The lamp is broken.",
+       "The cable is in the box.",
+       "It is too old."
+      ],
+      "a": 1,
+      "why": "The cable is **still in the box**!"
+     },
+     {
+      "q": "«I'll look into it» значит...",
+      "options": [
+       "я посмотрю внутрь",
+       "я поищу это",
+       "я разберусь"
+      ],
+      "a": 2,
+      "why": "**look into** — разобраться."
+     },
+     {
+      "q": "Что смешного в конце?",
+      "options": [
+       "с Me случилось то же, что с клиентом",
+       "дочка купила лампу",
+       "кошка сломала ноутбук"
+      ],
+      "a": 0,
+      "why": "Дочка задаёт тот же вопрос: **is the cable in the wall?**"
+     }
+    ],
+    "words": [
+     "right now",
+     "still",
+     "solution"
+    ]
+   }
+  },
+  {
+   "kind": "comic",
+   "key": "day-25",
+   "position": 13,
+   "data": {
+    "id": "day-25",
+    "day": 25,
+    "title": "The Best Agent",
+    "ru": "Лучший сотрудник",
+    "grammar": [
+     "g12"
+    ],
+    "panels": [
+     {
+      "cap": {
+       "en": "One hundred cups",
+       "ru": "Сто чашек"
+      },
+      "art": "oops",
+      "bg": "day",
+      "add": [
+       "bang"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "en": "I {placed an order} for 100 cups, but I {made a mistake}! I need 10!",
+        "ru": "Я заказал 100 чашек, но ошибся! Мне нужно 10!"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "One hundred cups?!",
+        "ru": "Сто чашек?!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Quick!",
+       "ru": "Быстро!"
+      },
+      "art": "work",
+      "bg": "day",
+      "add": [
+       "spark"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "Don't worry! Let me {take a look}.",
+        "ru": "Не волнуйтесь! Давайте я посмотрю."
+       }
+      ],
+      "says": [
+       {
+        "how": "think",
+        "en": "It's not {on the way} yet. Good!",
+        "ru": "Он ещё не в пути. Хорошо!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "Done!",
+       "ru": "Готово!"
+      },
+      "art": "smile",
+      "bg": "day",
+      "add": [
+       "love"
+      ],
+      "chat": [
+       {
+        "who": "me",
+        "en": "I've changed your order and {processed a refund} for 90 cups.",
+        "ru": "Я изменила ваш заказ и оформила возврат за 90 чашек."
+       },
+       {
+        "who": "customer",
+        "en": "And the price?",
+        "ru": "А сколько это стоит?"
+       },
+       {
+        "who": "me",
+        "en": "It's {free of charge}!",
+        "ru": "Это бесплатно!"
+       }
+      ],
+      "says": []
+     },
+     {
+      "cap": {
+       "en": "A message from Emma",
+       "ru": "Сообщение от Эммы"
+      },
+      "art": "agree",
+      "bg": "day",
+      "add": [
+       "bang",
+       "spark"
+      ],
+      "chat": [
+       {
+        "who": "customer",
+        "name": "Emma",
+        "en": "Aikol, you always {do your best}. You're our best [support agent]!",
+        "ru": "Айкол, ты всегда стараешься изо всех сил. Ты наш лучший сотрудник поддержки!"
+       }
+      ],
+      "says": [
+       {
+        "how": "say",
+        "en": "Me?! Really?!",
+        "ru": "Я?! Правда?!"
+       }
+      ]
+     },
+     {
+      "cap": {
+       "en": "At home",
+       "ru": "Дома"
+      },
+      "art": "hug",
+      "bg": "home",
+      "add": [
+       "cat",
+       "love"
+      ],
+      "chat": [],
+      "says": [
+       {
+        "how": "say",
+        "en": "On my first day, I didn't know the answers. Now I help people every day!",
+        "ru": "В первый день я не знала ответов. А теперь я каждый день помогаю людям!"
+       },
+       {
+        "how": "kid",
+        "en": "Mom, I'm proud of you!",
+        "ru": "Мама, я тобой горжусь!"
+       }
+      ]
+     }
+    ],
+    "phrases": [
+     {
+      "en": "I placed an order.",
+      "ru": "Я сделал заказ."
+     },
+     {
+      "en": "I made a mistake.",
+      "ru": "Я ошибся."
+     },
+     {
+      "en": "Let me take a look.",
+      "ru": "Давайте я посмотрю."
+     },
+     {
+      "en": "I've processed a refund.",
+      "ru": "Я оформила возврат."
+     },
+     {
+      "en": "It's free of charge.",
+      "ru": "Это бесплатно."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "How many cups does the customer need?",
+      "options": [
+       "100",
+       "90",
+       "10"
+      ],
+      "a": 2,
+      "why": "I need **10**! Сто чашек он заказал по ошибке."
+     },
+     {
+      "q": "Заказ уже отправили?",
+      "options": [
+       "нет, ещё не отправили",
+       "да, он в пути",
+       "да, его доставили"
+      ],
+      "a": 0,
+      "why": "It's not **on the way** yet."
+     },
+     {
+      "q": "Who is the best support agent?",
+      "options": [
+       "Emma",
+       "Me",
+       "the customer"
+      ],
+      "a": 1,
+      "why": "Эмма пишет: You're our **best support agent**!"
+     }
+    ],
+    "words": [
+     "support agent"
+    ]
+   }
   }
  ]
 }

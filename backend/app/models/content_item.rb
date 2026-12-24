@@ -15,6 +15,7 @@ class ContentItem < ApplicationRecord
     "ticket" => %w[id num level customer avatar email channel subject facts turns],
     "shift" => %w[levels canned nudges confused leave hold],
     "shift_chat" => %w[id customer avatar topic facts turns],
+    "comic" => %w[id day title ru panels phrases quiz words],
     "exam" => %w[grammar situations writing],
     "plan" => %w[week title goal days],
     "tools" => %w[platforms glossary teamPhrases tips quiz],

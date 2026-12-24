@@ -12,10 +12,12 @@ export function sections() {
   const G = (w.GRAMMAR || []).length, R = (w.ROLEPLAYS || []).length, I = (w.INTERVIEW || []).length, H = (w.TICKETS || []).length, L = (w.SHIFT?.levels || []).length
   const wpm = Math.max(0, ...(S.typing || []).map((t: any) => t.wpm)), exam = Math.max(0, ...(S.exams || []).map((e: any) => e.total))
   const phr = Object.values(S.phrasePractice || {}) as number[]
+  const read = Object.values(S.comics || {}).filter((v: any) => v >= 60).length
   return {
     vocab: { p: pct(known, words.length), t: `${known} из ${words.length} слов` },
     phrases: { p: phr.length ? Math.max(...phr) : 0, t: phr.length ? `Лучший результат ${Math.max(...phr)}%` : 'Готовые фразы для клиента' },
     grammar: { p: pct(passed(S.grammar), G), t: `${passed(S.grammar)} из ${G} тем` },
+    comics: { p: pct(read, (w.COMICS || []).length), t: `${read} из ${(w.COMICS || []).length} историй` },
     tools: { p: S.toolsQuiz || 0, t: S.toolsQuiz !== undefined ? `Квиз: ${S.toolsQuiz}%` : 'Zendesk, Intercom, Gorgias' },
     helpdesk: { p: pct(passed(S.helpdesk), H), t: `${passed(S.helpdesk)} из ${H} тикетов` },
     shift: { p: pct(passed(S.shift), L), t: `${passed(S.shift)} из ${L} уровней` },
@@ -28,7 +30,7 @@ export function sections() {
 
 type Card = [id: string, emoji: string, name: string, tone: string]
 const GROUPS: [string, Card[]][] = [
-  ['Учёба', [['vocab', '🌷', 'Лексика', 'a'], ['phrases', '💌', 'Фразы для чата', 'b'], ['grammar', '🧩', 'Грамматика', 'c'], ['tools', '💻', 'Программы поддержки', 'd']]],
+  ['Учёба', [['vocab', '🌷', 'Лексика', 'a'], ['phrases', '💌', 'Фразы для чата', 'b'], ['grammar', '🧩', 'Грамматика', 'c'], ['comics', '💬', 'Комиксы', 'a'], ['tools', '💻', 'Программы поддержки', 'd']]],
   ['Практика', [['helpdesk', '🎫', 'Тренажёр хелпдеска', 'b'], ['shift', '⏱️', 'Смена под давлением', 'a'], ['roleplay', '🐾', 'Ролевые чаты', 'c'], ['interview', '🎀', 'Собеседование', 'a'], ['typing', '⌨️', 'Скорость печати', 'd'], ['upwork', '💼', 'Upwork: профиль и отклики', 'b']]],
   ['Ещё', [['feed', '📸', 'Лента', 'b'], ['plan', '🗓️', 'План на 4 недели', 'd'], ['exam', '🎓', 'Финальный экзамен', 'a']]],
 ]

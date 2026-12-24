@@ -23,7 +23,7 @@ function personalize(c: Content): Content {
 }
 
 // Every trainer event also reaches Mimi; the "pet." ones are only for her and are not sent to the server.
-function report(name: string, props: Record<string, unknown> = {}) {
+export function report(name: string, props: Record<string, unknown> = {}) {
   if (!name.startsWith('pet.')) track(name, props)
   petEvent(name, props)
 }
